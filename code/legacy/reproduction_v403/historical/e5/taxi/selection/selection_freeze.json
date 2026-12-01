@@ -1,0 +1,822 @@
+{
+  "status": "PUBLIC_COVERAGE_POLICY_SELECTION_FROZEN",
+  "epsilon": 0.5,
+  "gaussian_calibration": "original sufficient-zCDP",
+  "laplace_calibration": "unchanged pure epsilon-DP",
+  "alpha_grid": [
+    0.0,
+    0.01
+  ],
+  "budget_grid_mib": [
+    2,
+    3,
+    4,
+    8
+  ],
+  "policies": [
+    "TunedBF",
+    "TunedGeneric",
+    "Combined"
+  ],
+  "objective": "(1-alpha)*mean Public128 J + alpha*mean Uniform512 J",
+  "layout_tie_rule": "minimum (J_alpha, measurement_id)",
+  "execution_tie_rule": "within selected feasible layout: warm median, charge, physical_plan_id",
+  "sources": {
+    "results/physical_plan_v175/measurements.json": "1a62b64f7086ec3c39909b0f7c1793e76b9bf0e65f67ef45e816f89c4ffbc1fc",
+    "results/joint_plan_latency_r234/timing.json": "08c520fa976488a6518b5d7c79ff81c697c44b82aa33c1e5f488b99acc2852ba",
+    "results/fresh_batches_r221/selected_before_queries.json": "f79f4dd7a962c84a326ac0aa4300be63b32a79e58bf74a55176fb70b06e5a2c7",
+    "results/fresh_batches_r221/public_design.json": "9fedee5d9985ca2ced87a82dd57df30895db68022bb36ebf68d442e515df7043",
+    "results/fresh_batches_r221/fresh_service.json": "7537774e557aef3145aebc319b8dc76596dacacce985d9e56342c7b4057d6459",
+    "results/fresh_batches_r221/fresh_queries.json": "f774cde7642f06705d15f4da5247ef85b19d3c846f9b2e8ffcaebd28dc0400ed",
+    "results/fresh_batches_r221/protocol.json": "888841562791e0f620dbb1498a8060316321d8ccd4e86289d35f3fb00e3d6fcb",
+    "results/fresh_batches_r221/result.json": "1f4ff2f531208ef04d0813830ab1dab9614910816a41e7a50b2edc2f033fc042"
+  },
+  "source_gate_sha256": "c27291723489339b96a8412b24dca208d110215a1950b8cbdc6f646baa90bd28",
+  "script_sha256": "6228e69c8a65699022ca0fb8fd0793cc731e3dc26e0c7c41987e7ea3d6e885cd",
+  "original_deadline_epoch": 1795847389.9161437,
+  "reanalysis_max_seconds": 300,
+  "fresh_error_read": false,
+  "protected_counts_read": false,
+  "certificate_extended": false,
+  "reuse_disclosure": "Reanalysis of existing public designs and previously evaluated frozen fresh batches; no new held-out cohort is claimed.",
+  "public_scores": [
+    {
+      "id": "Identity_identity",
+      "J": {
+        "public128": 4230.441466406689,
+        "uniform512": 4615.797985720798,
+        "mixture512": 5914.325745154998
+      },
+      "physical_plan_id": "Identity_identity__BF_cache0_b1",
+      "charged_peak_bytes": 3008176,
+      "feasible3": true
+    },
+    {
+      "id": "Identity_Sother",
+      "J": {
+        "public128": 3687.8857811706885,
+        "uniform512": 1394847.0605713723,
+        "mixture512": 6021438.5899787005
+      },
+      "physical_plan_id": "Identity_Sother__Generic_b1",
+      "charged_peak_bytes": 2224320,
+      "feasible3": true
+    },
+    {
+      "id": "ExactTime_identity",
+      "J": {
+        "public128": 1194.3052827075003,
+        "uniform512": 1418.1318946363854,
+        "mixture512": 1908.1847622229868
+      },
+      "physical_plan_id": "ExactTime_identity__BF_cache0_b1",
+      "charged_peak_bytes": 3008172,
+      "feasible3": true
+    },
+    {
+      "id": "ExactTime_Sother",
+      "J": {
+        "public128": 1026.1492184698016,
+        "uniform512": 1394743.7521632935,
+        "mixture512": 6021384.937159846
+      },
+      "physical_plan_id": "ExactTime_Sother__Generic_b1",
+      "charged_peak_bytes": 2224222,
+      "feasible3": true
+    },
+    {
+      "id": "HashTime8_identity",
+      "J": {
+        "public128": 4427.830881438925,
+        "uniform512": 61426.272520496714,
+        "mixture512": 219466.39647195622
+      },
+      "physical_plan_id": "HashTime8_identity__BF_cache0_b1",
+      "charged_peak_bytes": 2239348,
+      "feasible3": true
+    },
+    {
+      "id": "HashTime8_Sother",
+      "J": {
+        "public128": 4231.425798272701,
+        "uniform512": 1394916.376490327,
+        "mixture512": 6021522.356273818
+      },
+      "physical_plan_id": "HashTime8_Sother__Generic_b1",
+      "charged_peak_bytes": 1777247,
+      "feasible3": true
+    },
+    {
+      "id": "HashTime64_identity",
+      "J": {
+        "public128": 1629.754387314028,
+        "uniform512": 3397.0412407362583,
+        "mixture512": 7873.143747228727
+      },
+      "physical_plan_id": "HashTime64_identity__BF_cache0_b8",
+      "charged_peak_bytes": 3008061,
+      "feasible3": true
+    },
+    {
+      "id": "HashTime64_Sother",
+      "J": {
+        "public128": 1398.8105845564835,
+        "uniform512": 1394759.145007845,
+        "mixture512": 6021395.298266055
+      },
+      "physical_plan_id": "HashTime64_Sother__Generic_b8",
+      "charged_peak_bytes": 2224217,
+      "feasible3": true
+    },
+    {
+      "id": "HDMM_gaussian_identity",
+      "J": {
+        "public128": 782.2257267549122,
+        "uniform512": 1620.86624767677,
+        "mixture512": 2744.827564079921
+      },
+      "physical_plan_id": "HDMM_gaussian_identity__BF_cache0_b1",
+      "charged_peak_bytes": 3008131,
+      "feasible3": true
+    },
+    {
+      "id": "HDMM_gaussian_Sother",
+      "J": {
+        "public128": 685.7549711309126,
+        "uniform512": 1394752.502168091,
+        "mixture512": 6021387.240129912
+      },
+      "physical_plan_id": "HDMM_gaussian_Sother__Generic_b8",
+      "charged_peak_bytes": 2224275,
+      "feasible3": true
+    },
+    {
+      "id": "HDMM_laplace_identity",
+      "J": {
+        "public128": 381.4538214078002,
+        "uniform512": 3080.109459018284,
+        "mixture512": 5424.545582194658
+      },
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache0_b1",
+      "charged_peak_bytes": 3008172,
+      "feasible3": true
+    },
+    {
+      "id": "HDMM_laplace_Sother",
+      "J": {
+        "public128": 335.1019266097867,
+        "uniform512": 1394801.7673058808,
+        "mixture512": 6021408.386666838
+      },
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b8",
+      "charged_peak_bytes": 2224226,
+      "feasible3": true
+    }
+  ],
+  "choices": [
+    {
+      "alpha": 0.0,
+      "budget_mib": 2,
+      "policy": "TunedBF",
+      "feasible_plan_count": 0,
+      "feasible_layouts": [],
+      "selected": null
+    },
+    {
+      "alpha": 0.0,
+      "budget_mib": 2,
+      "policy": "TunedGeneric",
+      "feasible_plan_count": 3,
+      "feasible_layouts": [
+        "HashTime8_Sother"
+      ],
+      "selected": {
+        "measurement_id": "HashTime8_Sother",
+        "physical_plan_id": "HashTime8_Sother__Generic_b32",
+        "backend": "Generic",
+        "cache": null,
+        "block_rows": 32,
+        "charged_peak_bytes": 1777247,
+        "J_alpha": 4231.425798272701,
+        "J_public128": 4231.425798272701,
+        "J_uniform512": 1394916.376490327,
+        "warm_seconds": 0.007167920004576445
+      }
+    },
+    {
+      "alpha": 0.0,
+      "budget_mib": 2,
+      "policy": "Combined",
+      "feasible_plan_count": 3,
+      "feasible_layouts": [
+        "HashTime8_Sother"
+      ],
+      "selected": {
+        "measurement_id": "HashTime8_Sother",
+        "physical_plan_id": "HashTime8_Sother__Generic_b32",
+        "backend": "Generic",
+        "cache": null,
+        "block_rows": 32,
+        "charged_peak_bytes": 1777247,
+        "J_alpha": 4231.425798272701,
+        "J_public128": 4231.425798272701,
+        "J_uniform512": 1394916.376490327,
+        "warm_seconds": 0.007167920004576445
+      }
+    },
+    {
+      "alpha": 0.0,
+      "budget_mib": 3,
+      "policy": "TunedBF",
+      "feasible_plan_count": 54,
+      "feasible_layouts": [
+        "ExactTime_identity",
+        "HDMM_gaussian_identity",
+        "HDMM_laplace_identity",
+        "HashTime64_identity",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_identity"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_identity",
+        "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+        "backend": "BF",
+        "cache": true,
+        "block_rows": 128,
+        "charged_peak_bytes": 3017593,
+        "J_alpha": 381.4538214078002,
+        "J_public128": 381.4538214078002,
+        "J_uniform512": 3080.109459018284,
+        "warm_seconds": 0.028581300983205438
+      }
+    },
+    {
+      "alpha": 0.0,
+      "budget_mib": 3,
+      "policy": "TunedGeneric",
+      "feasible_plan_count": 19,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "HDMM_gaussian_Sother",
+        "HDMM_laplace_Sother",
+        "HashTime64_Sother",
+        "HashTime8_Sother",
+        "Identity_Sother"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_Sother",
+        "physical_plan_id": "HDMM_laplace_Sother__Generic_b32",
+        "backend": "Generic",
+        "cache": null,
+        "block_rows": 32,
+        "charged_peak_bytes": 2238789,
+        "J_alpha": 335.1019266097867,
+        "J_public128": 335.1019266097867,
+        "J_uniform512": 1394801.7673058808,
+        "warm_seconds": 0.012044908944517374
+      }
+    },
+    {
+      "alpha": 0.0,
+      "budget_mib": 3,
+      "policy": "Combined",
+      "feasible_plan_count": 73,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "ExactTime_identity",
+        "HDMM_gaussian_Sother",
+        "HDMM_gaussian_identity",
+        "HDMM_laplace_Sother",
+        "HDMM_laplace_identity",
+        "HashTime64_Sother",
+        "HashTime64_identity",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_Sother",
+        "Identity_identity"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_Sother",
+        "physical_plan_id": "HDMM_laplace_Sother__Generic_b32",
+        "backend": "Generic",
+        "cache": null,
+        "block_rows": 32,
+        "charged_peak_bytes": 2238789,
+        "J_alpha": 335.1019266097867,
+        "J_public128": 335.1019266097867,
+        "J_uniform512": 1394801.7673058808,
+        "warm_seconds": 0.012044908944517374
+      }
+    },
+    {
+      "alpha": 0.0,
+      "budget_mib": 4,
+      "policy": "TunedBF",
+      "feasible_plan_count": 96,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "ExactTime_identity",
+        "HDMM_gaussian_Sother",
+        "HDMM_gaussian_identity",
+        "HDMM_laplace_Sother",
+        "HDMM_laplace_identity",
+        "HashTime64_Sother",
+        "HashTime64_identity",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_Sother",
+        "Identity_identity"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_Sother",
+        "physical_plan_id": "HDMM_laplace_Sother__BF_cache1_b128",
+        "backend": "BF",
+        "cache": true,
+        "block_rows": 128,
+        "charged_peak_bytes": 3640359,
+        "J_alpha": 335.1019266097867,
+        "J_public128": 335.1019266097867,
+        "J_uniform512": 1394801.7673058808,
+        "warm_seconds": 0.02858065883629024
+      }
+    },
+    {
+      "alpha": 0.0,
+      "budget_mib": 4,
+      "policy": "TunedGeneric",
+      "feasible_plan_count": 28,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "HDMM_gaussian_Sother",
+        "HDMM_laplace_Sother",
+        "HashTime64_Sother",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_Sother"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_Sother",
+        "physical_plan_id": "HDMM_laplace_Sother__Generic_b128",
+        "backend": "Generic",
+        "cache": null,
+        "block_rows": 128,
+        "charged_peak_bytes": 3271960,
+        "J_alpha": 335.1019266097867,
+        "J_public128": 335.1019266097867,
+        "J_uniform512": 1394801.7673058808,
+        "warm_seconds": 0.010054935002699494
+      }
+    },
+    {
+      "alpha": 0.0,
+      "budget_mib": 4,
+      "policy": "Combined",
+      "feasible_plan_count": 124,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "ExactTime_identity",
+        "HDMM_gaussian_Sother",
+        "HDMM_gaussian_identity",
+        "HDMM_laplace_Sother",
+        "HDMM_laplace_identity",
+        "HashTime64_Sother",
+        "HashTime64_identity",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_Sother",
+        "Identity_identity"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_Sother",
+        "physical_plan_id": "HDMM_laplace_Sother__Generic_b128",
+        "backend": "Generic",
+        "cache": null,
+        "block_rows": 128,
+        "charged_peak_bytes": 3271960,
+        "J_alpha": 335.1019266097867,
+        "J_public128": 335.1019266097867,
+        "J_uniform512": 1394801.7673058808,
+        "warm_seconds": 0.010054935002699494
+      }
+    },
+    {
+      "alpha": 0.0,
+      "budget_mib": 8,
+      "policy": "TunedBF",
+      "feasible_plan_count": 96,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "ExactTime_identity",
+        "HDMM_gaussian_Sother",
+        "HDMM_gaussian_identity",
+        "HDMM_laplace_Sother",
+        "HDMM_laplace_identity",
+        "HashTime64_Sother",
+        "HashTime64_identity",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_Sother",
+        "Identity_identity"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_Sother",
+        "physical_plan_id": "HDMM_laplace_Sother__BF_cache1_b128",
+        "backend": "BF",
+        "cache": true,
+        "block_rows": 128,
+        "charged_peak_bytes": 3640359,
+        "J_alpha": 335.1019266097867,
+        "J_public128": 335.1019266097867,
+        "J_uniform512": 1394801.7673058808,
+        "warm_seconds": 0.02858065883629024
+      }
+    },
+    {
+      "alpha": 0.0,
+      "budget_mib": 8,
+      "policy": "TunedGeneric",
+      "feasible_plan_count": 48,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "ExactTime_identity",
+        "HDMM_gaussian_Sother",
+        "HDMM_gaussian_identity",
+        "HDMM_laplace_Sother",
+        "HDMM_laplace_identity",
+        "HashTime64_Sother",
+        "HashTime64_identity",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_Sother",
+        "Identity_identity"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_Sother",
+        "physical_plan_id": "HDMM_laplace_Sother__Generic_b128",
+        "backend": "Generic",
+        "cache": null,
+        "block_rows": 128,
+        "charged_peak_bytes": 3271960,
+        "J_alpha": 335.1019266097867,
+        "J_public128": 335.1019266097867,
+        "J_uniform512": 1394801.7673058808,
+        "warm_seconds": 0.010054935002699494
+      }
+    },
+    {
+      "alpha": 0.0,
+      "budget_mib": 8,
+      "policy": "Combined",
+      "feasible_plan_count": 144,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "ExactTime_identity",
+        "HDMM_gaussian_Sother",
+        "HDMM_gaussian_identity",
+        "HDMM_laplace_Sother",
+        "HDMM_laplace_identity",
+        "HashTime64_Sother",
+        "HashTime64_identity",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_Sother",
+        "Identity_identity"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_Sother",
+        "physical_plan_id": "HDMM_laplace_Sother__Generic_b128",
+        "backend": "Generic",
+        "cache": null,
+        "block_rows": 128,
+        "charged_peak_bytes": 3271960,
+        "J_alpha": 335.1019266097867,
+        "J_public128": 335.1019266097867,
+        "J_uniform512": 1394801.7673058808,
+        "warm_seconds": 0.010054935002699494
+      }
+    },
+    {
+      "alpha": 0.01,
+      "budget_mib": 2,
+      "policy": "TunedBF",
+      "feasible_plan_count": 0,
+      "feasible_layouts": [],
+      "selected": null
+    },
+    {
+      "alpha": 0.01,
+      "budget_mib": 2,
+      "policy": "TunedGeneric",
+      "feasible_plan_count": 3,
+      "feasible_layouts": [
+        "HashTime8_Sother"
+      ],
+      "selected": {
+        "measurement_id": "HashTime8_Sother",
+        "physical_plan_id": "HashTime8_Sother__Generic_b32",
+        "backend": "Generic",
+        "cache": null,
+        "block_rows": 32,
+        "charged_peak_bytes": 1777247,
+        "J_alpha": 18138.275305193245,
+        "J_public128": 4231.425798272701,
+        "J_uniform512": 1394916.376490327,
+        "warm_seconds": 0.007167920004576445
+      }
+    },
+    {
+      "alpha": 0.01,
+      "budget_mib": 2,
+      "policy": "Combined",
+      "feasible_plan_count": 3,
+      "feasible_layouts": [
+        "HashTime8_Sother"
+      ],
+      "selected": {
+        "measurement_id": "HashTime8_Sother",
+        "physical_plan_id": "HashTime8_Sother__Generic_b32",
+        "backend": "Generic",
+        "cache": null,
+        "block_rows": 32,
+        "charged_peak_bytes": 1777247,
+        "J_alpha": 18138.275305193245,
+        "J_public128": 4231.425798272701,
+        "J_uniform512": 1394916.376490327,
+        "warm_seconds": 0.007167920004576445
+      }
+    },
+    {
+      "alpha": 0.01,
+      "budget_mib": 3,
+      "policy": "TunedBF",
+      "feasible_plan_count": 54,
+      "feasible_layouts": [
+        "ExactTime_identity",
+        "HDMM_gaussian_identity",
+        "HDMM_laplace_identity",
+        "HashTime64_identity",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_identity"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_identity",
+        "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+        "backend": "BF",
+        "cache": true,
+        "block_rows": 128,
+        "charged_peak_bytes": 3017593,
+        "J_alpha": 408.44037778390503,
+        "J_public128": 381.4538214078002,
+        "J_uniform512": 3080.109459018284,
+        "warm_seconds": 0.028581300983205438
+      }
+    },
+    {
+      "alpha": 0.01,
+      "budget_mib": 3,
+      "policy": "TunedGeneric",
+      "feasible_plan_count": 19,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "HDMM_gaussian_Sother",
+        "HDMM_laplace_Sother",
+        "HashTime64_Sother",
+        "HashTime8_Sother",
+        "Identity_Sother"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_Sother",
+        "physical_plan_id": "HDMM_laplace_Sother__Generic_b32",
+        "backend": "Generic",
+        "cache": null,
+        "block_rows": 32,
+        "charged_peak_bytes": 2238789,
+        "J_alpha": 14279.768580402497,
+        "J_public128": 335.1019266097867,
+        "J_uniform512": 1394801.7673058808,
+        "warm_seconds": 0.012044908944517374
+      }
+    },
+    {
+      "alpha": 0.01,
+      "budget_mib": 3,
+      "policy": "Combined",
+      "feasible_plan_count": 73,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "ExactTime_identity",
+        "HDMM_gaussian_Sother",
+        "HDMM_gaussian_identity",
+        "HDMM_laplace_Sother",
+        "HDMM_laplace_identity",
+        "HashTime64_Sother",
+        "HashTime64_identity",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_Sother",
+        "Identity_identity"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_identity",
+        "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+        "backend": "BF",
+        "cache": true,
+        "block_rows": 128,
+        "charged_peak_bytes": 3017593,
+        "J_alpha": 408.44037778390503,
+        "J_public128": 381.4538214078002,
+        "J_uniform512": 3080.109459018284,
+        "warm_seconds": 0.028581300983205438
+      }
+    },
+    {
+      "alpha": 0.01,
+      "budget_mib": 4,
+      "policy": "TunedBF",
+      "feasible_plan_count": 96,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "ExactTime_identity",
+        "HDMM_gaussian_Sother",
+        "HDMM_gaussian_identity",
+        "HDMM_laplace_Sother",
+        "HDMM_laplace_identity",
+        "HashTime64_Sother",
+        "HashTime64_identity",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_Sother",
+        "Identity_identity"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_identity",
+        "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+        "backend": "BF",
+        "cache": true,
+        "block_rows": 128,
+        "charged_peak_bytes": 3017593,
+        "J_alpha": 408.44037778390503,
+        "J_public128": 381.4538214078002,
+        "J_uniform512": 3080.109459018284,
+        "warm_seconds": 0.028581300983205438
+      }
+    },
+    {
+      "alpha": 0.01,
+      "budget_mib": 4,
+      "policy": "TunedGeneric",
+      "feasible_plan_count": 28,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "HDMM_gaussian_Sother",
+        "HDMM_laplace_Sother",
+        "HashTime64_Sother",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_Sother"
+      ],
+      "selected": {
+        "measurement_id": "HashTime8_identity",
+        "physical_plan_id": "HashTime8_identity__Generic_b128",
+        "backend": "Generic",
+        "cache": null,
+        "block_rows": 128,
+        "charged_peak_bytes": 3449029,
+        "J_alpha": 4997.815297829502,
+        "J_public128": 4427.830881438925,
+        "J_uniform512": 61426.272520496714,
+        "warm_seconds": 0.03297356003895402
+      }
+    },
+    {
+      "alpha": 0.01,
+      "budget_mib": 4,
+      "policy": "Combined",
+      "feasible_plan_count": 124,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "ExactTime_identity",
+        "HDMM_gaussian_Sother",
+        "HDMM_gaussian_identity",
+        "HDMM_laplace_Sother",
+        "HDMM_laplace_identity",
+        "HashTime64_Sother",
+        "HashTime64_identity",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_Sother",
+        "Identity_identity"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_identity",
+        "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+        "backend": "BF",
+        "cache": true,
+        "block_rows": 128,
+        "charged_peak_bytes": 3017593,
+        "J_alpha": 408.44037778390503,
+        "J_public128": 381.4538214078002,
+        "J_uniform512": 3080.109459018284,
+        "warm_seconds": 0.028581300983205438
+      }
+    },
+    {
+      "alpha": 0.01,
+      "budget_mib": 8,
+      "policy": "TunedBF",
+      "feasible_plan_count": 96,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "ExactTime_identity",
+        "HDMM_gaussian_Sother",
+        "HDMM_gaussian_identity",
+        "HDMM_laplace_Sother",
+        "HDMM_laplace_identity",
+        "HashTime64_Sother",
+        "HashTime64_identity",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_Sother",
+        "Identity_identity"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_identity",
+        "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+        "backend": "BF",
+        "cache": true,
+        "block_rows": 128,
+        "charged_peak_bytes": 3017593,
+        "J_alpha": 408.44037778390503,
+        "J_public128": 381.4538214078002,
+        "J_uniform512": 3080.109459018284,
+        "warm_seconds": 0.028581300983205438
+      }
+    },
+    {
+      "alpha": 0.01,
+      "budget_mib": 8,
+      "policy": "TunedGeneric",
+      "feasible_plan_count": 48,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "ExactTime_identity",
+        "HDMM_gaussian_Sother",
+        "HDMM_gaussian_identity",
+        "HDMM_laplace_Sother",
+        "HDMM_laplace_identity",
+        "HashTime64_Sother",
+        "HashTime64_identity",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_Sother",
+        "Identity_identity"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_identity",
+        "physical_plan_id": "HDMM_laplace_identity__Generic_b128",
+        "backend": "Generic",
+        "cache": null,
+        "block_rows": 128,
+        "charged_peak_bytes": 4835845,
+        "J_alpha": 408.44037778390503,
+        "J_public128": 381.4538214078002,
+        "J_uniform512": 3080.109459018284,
+        "warm_seconds": 0.05606111604720354
+      }
+    },
+    {
+      "alpha": 0.01,
+      "budget_mib": 8,
+      "policy": "Combined",
+      "feasible_plan_count": 144,
+      "feasible_layouts": [
+        "ExactTime_Sother",
+        "ExactTime_identity",
+        "HDMM_gaussian_Sother",
+        "HDMM_gaussian_identity",
+        "HDMM_laplace_Sother",
+        "HDMM_laplace_identity",
+        "HashTime64_Sother",
+        "HashTime64_identity",
+        "HashTime8_Sother",
+        "HashTime8_identity",
+        "Identity_Sother",
+        "Identity_identity"
+      ],
+      "selected": {
+        "measurement_id": "HDMM_laplace_identity",
+        "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+        "backend": "BF",
+        "cache": true,
+        "block_rows": 128,
+        "charged_peak_bytes": 3017593,
+        "J_alpha": 408.44037778390503,
+        "J_public128": 381.4538214078002,
+        "J_uniform512": 3080.109459018284,
+        "warm_seconds": 0.028581300983205438
+      }
+    }
+  ]
+}

@@ -1,0 +1,2366 @@
+{
+  "status": "SUPPLEMENTARY_PUBLIC_SELECTION_FROZEN",
+  "created_utc": "2026-11-27T08:15:05.556613+00:00",
+  "inputs_sha256": "6272f2359985d18dce7b52bea8390029ec1465867bcc1146d969e10c3515776f",
+  "script_sha256": "69809b5243bea8adebada976e271b8f89f5771bf860fae17d9201e422ded0146",
+  "epsilon_grid": [
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "alpha_grid": [
+    0.0,
+    1e-06,
+    0.0001,
+    0.01,
+    1.0
+  ],
+  "budget_bytes": 4194304,
+  "objective": "J_alpha=(1-alpha)*mean_J(public128)+alpha*mean_J(uniform512)",
+  "normalization": "each cohort is first averaged separately; never unweighted concatenation of 128 and 512 rows",
+  "tie_rule": "minimum (numerical public J_alpha, fixed candidate id)",
+  "selection_kind": "numerical public-objective ranking; no new interval certificate is claimed",
+  "candidate_family": [
+    "Identity_identity",
+    "Identity_Sother",
+    "ExactTime_identity",
+    "ExactTime_Sother",
+    "HashTime8_identity",
+    "HashTime8_Sother",
+    "HashTime64_identity",
+    "HashTime64_Sother"
+  ],
+  "fixed_controls": [
+    "ExactTime_identity",
+    "ExactTime_Sother"
+  ],
+  "roles_in_supplement": {
+    "public128": "original_design_cohort",
+    "uniform512": "supplementary_public_coverage_design_cohort",
+    "mixture512": "out_of_design_serving_cohort"
+  },
+  "disclosure": "This supplementary analysis was specified after the initial experimental outcomes were inspected; it is not a private-blind or newly blinded validation. All five predeclared alpha values are reported. Selection uses only existing public working-model J values and measured public service charges. Uniform512 is reassigned to a public coverage-design role only in this supplement; it is not held out here. Mixture512 is absent from the selection objective and is called an out-of-design serving cohort. The original experiments and their cohort labels/results remain unchanged.",
+  "source_private_blind_claim": false,
+  "private_mse_used_for_selection": false,
+  "conditional_csv_content_accessed": false,
+  "raw_H_accessed": false,
+  "service_budget_scope": "original declared q128 answers/full covariance/eight contrasts service; 512-query accuracy means do not certify a 512-by-512 covariance service under 4 MiB",
+  "runs": [
+    {
+      "epsilon": 0.1,
+      "public_design": {
+        "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p1_v87/public_design.json",
+        "sha256": "4167b1c8246e4a22cf0c0838adbe21d1d91b2a3967b63c200b0185cc7d12b2bc"
+      },
+      "candidates": [
+        {
+          "id": "Identity_identity",
+          "epsilon": 0.1,
+          "J": {
+            "public128": 29560.511793833844,
+            "uniform512": 51455.44217028911,
+            "mixture512": 112756.96201102516
+          },
+          "charged_peak_bytes": 3036962,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "Identity_Sother",
+          "epsilon": 0.1,
+          "J": {
+            "public128": 23741.219952677187,
+            "uniform512": 1395527.9545071963,
+            "mixture512": 6022193.660861348
+          },
+          "charged_peak_bytes": 3827053,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "ExactTime_identity",
+          "epsilon": 0.1,
+          "J": {
+            "public128": 9741.423291720766,
+            "uniform512": 17628.340041384727,
+            "mixture512": 35524.64135129965
+          },
+          "charged_peak_bytes": 3036922,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "ExactTime_Sother",
+          "epsilon": 0.1,
+          "J": {
+            "public128": 8179.006509743763,
+            "uniform512": 1395056.0668571682,
+            "mixture512": 6021605.987792482
+          },
+          "charged_peak_bytes": 3826889,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime8_identity",
+          "epsilon": 0.1,
+          "J": {
+            "public128": 12358.923531012413,
+            "uniform512": 83661.8694385423,
+            "mixture512": 275755.152703319
+          },
+          "charged_peak_bytes": 2258405,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime8_Sother",
+          "epsilon": 0.1,
+          "J": {
+            "public128": 10933.75328168055,
+            "uniform512": 1395228.1566338944,
+            "mixture512": 6021778.200622534
+          },
+          "charged_peak_bytes": 3357219,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime64_identity",
+          "epsilon": 0.1,
+          "J": {
+            "public128": 10199.707796459372,
+            "uniform512": 24746.27387288021,
+            "mixture512": 61052.94804232249
+          },
+          "charged_peak_bytes": 3036964,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime64_Sother",
+          "epsilon": 0.1,
+          "J": {
+            "public128": 8659.066981895952,
+            "uniform512": 1395075.853230545,
+            "mixture512": 6021623.685278464
+          },
+          "charged_peak_bytes": 3826951,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        }
+      ],
+      "expected_conditional_csv": {
+        "Identity_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p1_v87/Identity_identity_conditional.csv",
+          "sha256": "f7a681a6b2bd6e474725afb177a27771711473d4f633d8fcad900264e277b6fd"
+        },
+        "Identity_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p1_v87/Identity_Sother_conditional.csv",
+          "sha256": "034a27c7fad7e0de483c31520a1550da439bb13fc5080f08e90258045a5a37d3"
+        },
+        "ExactTime_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p1_v87/ExactTime_identity_conditional.csv",
+          "sha256": "782f68a57b83370361985d43cb4cb058d8a0fb44328f89dffac5b0d66f4f7f31"
+        },
+        "ExactTime_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p1_v87/ExactTime_Sother_conditional.csv",
+          "sha256": "2a72d05b287536bc77b68967abcbd614723e9fae19863c03fc67a4b340a8d850"
+        },
+        "HashTime8_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p1_v87/HashTime8_identity_conditional.csv",
+          "sha256": "c5c52f48460a06495df8993ef3cf35b423d922b834b45404204a470c56b10916"
+        },
+        "HashTime8_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p1_v87/HashTime8_Sother_conditional.csv",
+          "sha256": "844fc2cf7f33ba82abda4bba9eed297ac9debbb047ba33efb2e5772f3a34bf87"
+        },
+        "HashTime64_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p1_v87/HashTime64_identity_conditional.csv",
+          "sha256": "c1589b5d193d639b79acf7cc4c9d877cd0e1cc1dcd4c4ec4afa4d222e716943b"
+        },
+        "HashTime64_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p1_v87/HashTime64_Sother_conditional.csv",
+          "sha256": "16fb27bf952bdb5d29b201e7fa07583b0dcef3773f9d47fd665d833f4b73edd9"
+        }
+      },
+      "source_metadata": {}
+    },
+    {
+      "epsilon": 0.25,
+      "public_design": {
+        "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p25_v87/public_design.json",
+        "sha256": "46c83ccf62e0725abded0be0f4e3a4a9a23067c24ee9d77c8724c79b39391066"
+      },
+      "candidates": [
+        {
+          "id": "Identity_identity",
+          "epsilon": 0.25,
+          "J": {
+            "public128": 10775.441797743759,
+            "uniform512": 13325.42266083085,
+            "mixture512": 20971.512288166017
+          },
+          "charged_peak_bytes": 3036722,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "Identity_Sother",
+          "epsilon": 0.25,
+          "J": {
+            "public128": 9124.583745961934,
+            "uniform512": 1395049.032503273,
+            "mixture512": 6021588.75521308
+          },
+          "charged_peak_bytes": 3827059,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "ExactTime_identity",
+          "epsilon": 0.25,
+          "J": {
+            "public128": 3189.634098668597,
+            "uniform512": 4326.800050523929,
+            "mixture512": 6811.660003387317
+          },
+          "charged_peak_bytes": 3036913,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "ExactTime_Sother",
+          "epsilon": 0.25,
+          "J": {
+            "public128": 2699.4902446563246,
+            "uniform512": 1394814.8593377115,
+            "mixture512": 6021429.287764762
+          },
+          "charged_peak_bytes": 3826470,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime8_identity",
+          "epsilon": 0.25,
+          "J": {
+            "public128": 6319.299574028894,
+            "uniform512": 66685.65229254938,
+            "mixture512": 233072.3737039926
+          },
+          "charged_peak_bytes": 2258541,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime8_Sother",
+          "epsilon": 0.25,
+          "J": {
+            "public128": 5848.568338203424,
+            "uniform512": 1394996.7624513444,
+            "mixture512": 6021584.991996301
+          },
+          "charged_peak_bytes": 3357073,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime64_identity",
+          "epsilon": 0.25,
+          "J": {
+            "public128": 3714.4099878445227,
+            "uniform512": 8126.582908587183,
+            "mixture512": 19210.466702338083
+          },
+          "charged_peak_bytes": 3036914,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime64_Sother",
+          "epsilon": 0.25,
+          "J": {
+            "public128": 3184.1630538160475,
+            "uniform512": 1394835.2731855675,
+            "mixture512": 6021444.090090618
+          },
+          "charged_peak_bytes": 3826691,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        }
+      ],
+      "expected_conditional_csv": {
+        "Identity_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p25_v87/Identity_identity_conditional.csv",
+          "sha256": "7252567dba29a80ead46a4ff435b414bea11716068768cf1e2d99694448ecd90"
+        },
+        "Identity_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p25_v87/Identity_Sother_conditional.csv",
+          "sha256": "2452f6d40d8eb247f7f4612ab2abafc594ade5308d286a87d0294d4f3e7d5e1b"
+        },
+        "ExactTime_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p25_v87/ExactTime_identity_conditional.csv",
+          "sha256": "4c9ca6d1871bbf356f9ddf67680a042ad5485c05a6b950982bd9a7fc44cd36a1"
+        },
+        "ExactTime_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p25_v87/ExactTime_Sother_conditional.csv",
+          "sha256": "61ba67e8469e748889fbe6558dcf2add358d6bae68b9149431d290498882bfaf"
+        },
+        "HashTime8_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p25_v87/HashTime8_identity_conditional.csv",
+          "sha256": "aa5dc147bee47b98d3772acdbd3092497a163b2031d30f9a2b73c4de470db670"
+        },
+        "HashTime8_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p25_v87/HashTime8_Sother_conditional.csv",
+          "sha256": "90291f932dd461f4f78b4b16b010d6bfbda63641fb6919742f09c75453840727"
+        },
+        "HashTime64_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p25_v87/HashTime64_identity_conditional.csv",
+          "sha256": "88bd87f69beb9b7f5d4320997f8eeafcedf9f6b409b105b189485a88f7255e77"
+        },
+        "HashTime64_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-fuyue/results/taxi_core_e0p25_v87/HashTime64_Sother_conditional.csv",
+          "sha256": "0daa537548181ee2697fba65667607418865dd344a4da4e14daa548f968e2e6e"
+        }
+      },
+      "source_metadata": {}
+    },
+    {
+      "epsilon": 0.5,
+      "public_design": {
+        "path": "/home/fuyue_spark2/association_vldb_20261127/results/taxi_core_e05_v78/public_design.json",
+        "sha256": "57f5601ae07ed57ca854a34f95507259a344be767aad62f8dc31ac95821c8eef"
+      },
+      "candidates": [
+        {
+          "id": "Identity_identity",
+          "epsilon": 0.5,
+          "J": {
+            "public128": 4230.441466406689,
+            "uniform512": 4615.797985720798,
+            "mixture512": 5914.325745154998
+          },
+          "charged_peak_bytes": 3037082,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "Identity_Sother",
+          "epsilon": 0.5,
+          "J": {
+            "public128": 3687.8857811706885,
+            "uniform512": 1394847.0605713723,
+            "mixture512": 6021438.5899787005
+          },
+          "charged_peak_bytes": 3827369,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "ExactTime_identity",
+          "epsilon": 0.5,
+          "J": {
+            "public128": 1194.3052827075003,
+            "uniform512": 1418.1318946363854,
+            "mixture512": 1908.1847622229868
+          },
+          "charged_peak_bytes": 3037124,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "ExactTime_Sother",
+          "epsilon": 0.5,
+          "J": {
+            "public128": 1026.1492184698016,
+            "uniform512": 1394743.7521632935,
+            "mixture512": 6021384.937159846
+          },
+          "charged_peak_bytes": 3826879,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime8_identity",
+          "epsilon": 0.5,
+          "J": {
+            "public128": 4427.830881438925,
+            "uniform512": 61426.272520496714,
+            "mixture512": 219466.39647195622
+          },
+          "charged_peak_bytes": 2258595,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime8_Sother",
+          "epsilon": 0.5,
+          "J": {
+            "public128": 4231.425798272701,
+            "uniform512": 1394916.376490327,
+            "mixture512": 6021522.356273818
+          },
+          "charged_peak_bytes": 3357471,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime64_identity",
+          "epsilon": 0.5,
+          "J": {
+            "public128": 1629.754387314028,
+            "uniform512": 3397.0412407362583,
+            "mixture512": 7873.143747228727
+          },
+          "charged_peak_bytes": 3037229,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime64_Sother",
+          "epsilon": 0.5,
+          "J": {
+            "public128": 1398.8105845564835,
+            "uniform512": 1394759.145007845,
+            "mixture512": 6021395.298266055
+          },
+          "charged_peak_bytes": 3827264,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        }
+      ],
+      "expected_conditional_csv": {
+        "Identity_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/taxi_core_e05_v78/Identity_identity_conditional.csv",
+          "sha256": "886de58cdaba1fbcdff1b3c7b857408b3cdbfdf88900d2b747344df5001b25b2"
+        },
+        "Identity_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/taxi_core_e05_v78/Identity_Sother_conditional.csv",
+          "sha256": "514479e4ea3988c0e513d24eac93e24d00f10d91d9e9a5d0ac6389ec1638ab57"
+        },
+        "ExactTime_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/taxi_core_e05_v78/ExactTime_identity_conditional.csv",
+          "sha256": "848f28d18b627579e72886db404160712ff963d29b0cfdc7e8e4e9d37bf00bcf"
+        },
+        "ExactTime_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/taxi_core_e05_v78/ExactTime_Sother_conditional.csv",
+          "sha256": "7cadc59975271efa0351313dfedc23090c259bfaf62bdeff5895ef7975c31c6f"
+        },
+        "HashTime8_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/taxi_core_e05_v78/HashTime8_identity_conditional.csv",
+          "sha256": "c34f782d37125d5db9ab7ddefcdeed9885a264317e29fc37f0b439be3c9f5459"
+        },
+        "HashTime8_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/taxi_core_e05_v78/HashTime8_Sother_conditional.csv",
+          "sha256": "90d35ca3d67aaa1189552372d2489453a48198d021465c13229e57bbbe99fcdb"
+        },
+        "HashTime64_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/taxi_core_e05_v78/HashTime64_identity_conditional.csv",
+          "sha256": "c3325f456dabab8ccb73e26d887eb23b4315a53362af5fc908f7cdacb2735aed"
+        },
+        "HashTime64_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/taxi_core_e05_v78/HashTime64_Sother_conditional.csv",
+          "sha256": "867668785c2182dc562aa07217181d6703f405ce09d77c4e1ab337f060aea7ff"
+        }
+      },
+      "source_metadata": {}
+    },
+    {
+      "epsilon": 1.0,
+      "public_design": {
+        "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-theta/results/taxi_core_e1p0_v87/public_design.json",
+        "sha256": "5ece90db7dbd14a180f74a58251c6b7d99d741ea4696bfcc2e2d1c7b9c9d9f6b"
+      },
+      "candidates": [
+        {
+          "id": "Identity_identity",
+          "epsilon": 1.0,
+          "J": {
+            "public128": 1377.7474990762944,
+            "uniform512": 1439.4473301418673,
+            "mixture512": 1635.4174949543585
+          },
+          "charged_peak_bytes": 3037006,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "Identity_Sother",
+          "epsilon": 1.0,
+          "J": {
+            "public128": 1209.9255274678499,
+            "uniform512": 1394750.1544259903,
+            "mixture512": 6021386.100203532
+          },
+          "charged_peak_bytes": 3826574,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "ExactTime_identity",
+          "epsilon": 1.0,
+          "J": {
+            "public128": 406.69089685868204,
+            "uniform512": 445.76955493450595,
+            "mixture512": 532.4531102245238
+          },
+          "charged_peak_bytes": 3036954,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "ExactTime_Sother",
+          "epsilon": 1.0,
+          "J": {
+            "public128": 354.4903163258151,
+            "uniform512": 1394716.568040112,
+            "mixture512": 6021369.866239113
+          },
+          "charged_peak_bytes": 3826675,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime8_identity",
+          "epsilon": 1.0,
+          "J": {
+            "public128": 3612.134250329411,
+            "uniform512": 59042.64945090345,
+            "mixture512": 213314.2421095969
+          },
+          "charged_peak_bytes": 2258584,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime8_Sother",
+          "epsilon": 1.0,
+          "J": {
+            "public128": 3521.4939109289303,
+            "uniform512": 1394876.1923047279,
+            "mixture512": 6021492.157724693
+          },
+          "charged_peak_bytes": 3356632,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime64_identity",
+          "epsilon": 1.0,
+          "J": {
+            "public128": 698.7832456826415,
+            "uniform512": 1366.2745544099082,
+            "mixture512": 3052.422730913022
+          },
+          "charged_peak_bytes": 3036959,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime64_Sother",
+          "epsilon": 1.0,
+          "J": {
+            "public128": 598.4576433993543,
+            "uniform512": 1394726.4368376902,
+            "mixture512": 6021375.828448665
+          },
+          "charged_peak_bytes": 3826934,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        }
+      ],
+      "expected_conditional_csv": {
+        "Identity_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-theta/results/taxi_core_e1p0_v87/Identity_identity_conditional.csv",
+          "sha256": "75c02cdc91e33b2a2eb91e4b8831373795087186f710802168d1bcf3c38da168"
+        },
+        "Identity_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-theta/results/taxi_core_e1p0_v87/Identity_Sother_conditional.csv",
+          "sha256": "ba459523f3fcf563170284feaf0facc0f44fb6bb327bc4accd2c87afdc5b5e2a"
+        },
+        "ExactTime_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-theta/results/taxi_core_e1p0_v87/ExactTime_identity_conditional.csv",
+          "sha256": "c2e08d704f9927299d5271aac25f8f62e6fe7dabba979fea37e8826e8fa87539"
+        },
+        "ExactTime_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-theta/results/taxi_core_e1p0_v87/ExactTime_Sother_conditional.csv",
+          "sha256": "977fbd34d7d878d9fe5ddfeb45e6e64766a343201e14aa27f796d8e5ed18e423"
+        },
+        "HashTime8_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-theta/results/taxi_core_e1p0_v87/HashTime8_identity_conditional.csv",
+          "sha256": "466705bc85f87f8e7791db5e62c43f9fd1c424532f0a722e1173b06116ce90f0"
+        },
+        "HashTime8_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-theta/results/taxi_core_e1p0_v87/HashTime8_Sother_conditional.csv",
+          "sha256": "f9c0a469f8024e8cec8bdc88c3f67498f96be19c86e3ee27db991b4a350d2bff"
+        },
+        "HashTime64_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-theta/results/taxi_core_e1p0_v87/HashTime64_identity_conditional.csv",
+          "sha256": "f43c30be57a5ddce69e34b01a716725509f1b7f6d76644c0c988ec576104d9b3"
+        },
+        "HashTime64_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-theta/results/taxi_core_e1p0_v87/HashTime64_Sother_conditional.csv",
+          "sha256": "7021a19adfce75fd6b251ad85c8ef28ea8dfa5fa50b73c92ac9be13fc81d3fe2"
+        }
+      },
+      "source_metadata": {}
+    },
+    {
+      "epsilon": 2.0,
+      "public_design": {
+        "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-ebaf/results/taxi_core_e2p0_v87/public_design.json",
+        "sha256": "da5d57ec9ca25cc5cbc74279af04afbbde05b4af592d885c570343c0f8e36d83"
+      },
+      "candidates": [
+        {
+          "id": "Identity_identity",
+          "epsilon": 2.0,
+          "J": {
+            "public128": 392.4684428018344,
+            "uniform512": 414.98010146819087,
+            "mixture512": 442.39756438091274
+          },
+          "charged_peak_bytes": 3036961,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "Identity_Sother",
+          "epsilon": 2.0,
+          "J": {
+            "public128": 344.87829675561863,
+            "uniform512": 1394716.0700748584,
+            "mixture512": 6021369.72984523
+          },
+          "charged_peak_bytes": 3826918,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "ExactTime_identity",
+          "epsilon": 2.0,
+          "J": {
+            "public128": 126.88753077838503,
+            "uniform512": 133.46670592305975,
+            "mixture512": 147.5854419867872
+          },
+          "charged_peak_bytes": 3036962,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "ExactTime_Sother",
+          "epsilon": 2.0,
+          "J": {
+            "public128": 111.33780108798608,
+            "uniform512": 1394706.955900792,
+            "mixture512": 6021365.255424878
+          },
+          "charged_peak_bytes": 3826818,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime8_identity",
+          "epsilon": 2.0,
+          "J": {
+            "public128": 3257.1035166363076,
+            "uniform512": 58107.88180576844,
+            "mixture512": 211055.0712016665
+          },
+          "charged_peak_bytes": 2258494,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime8_Sother",
+          "epsilon": 2.0,
+          "J": {
+            "public128": 3214.74551922648,
+            "uniform512": 1394855.5729031784,
+            "mixture512": 6021476.9128129985
+          },
+          "charged_peak_bytes": 3356882,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime64_identity",
+          "epsilon": 2.0,
+          "J": {
+            "public128": 297.45102363269234,
+            "uniform512": 520.770200958793,
+            "mixture512": 1080.2508048333384
+          },
+          "charged_peak_bytes": 3036918,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        },
+        {
+          "id": "HashTime64_Sother",
+          "epsilon": 2.0,
+          "J": {
+            "public128": 253.5992563958443,
+            "uniform512": 1394712.7747545638,
+            "mixture512": 6021368.197499554
+          },
+          "charged_peak_bytes": 3826636,
+          "measured": true,
+          "eligible_at_4MiB": true,
+          "source_gate_status": "MEASURED_PUBLIC_SERVICE",
+          "source_budget_status": "PASS",
+          "source_contract_id": "22ae28d0aed58c002204c03690966f4544087640581fd472e8123446e462c672",
+          "source_contract": {
+            "q": 128,
+            "interfaces": [
+              "answers",
+              "full_cov",
+              "contrasts8"
+            ],
+            "r": 8,
+            "block_rows": 8,
+            "coefficients": "column j=e_(2j)-e_(2j+1), j=0..7; original public128 row order",
+            "all_outputs_resident": true,
+            "cold_loading_through_serialization": true,
+            "threads": 1,
+            "native_reserve_bytes": 262144,
+            "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+            "budget_bytes": 4194304,
+            "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+            "strict_less": true,
+            "process_RSS_is_separate": true
+          },
+          "public_model": {
+            "p_sha": "deaed7e6049ac56f136173169a39aa4e7683688757193beb9a81f517706a911e",
+            "w_sha": "4140d7898a57c5cba69bb7b2c115118dd8ad1537cb110a5dc107bbe713c47ab3",
+            "t_sha": "6fd21b5a6bba92bf36166e5750663ab13ea136e4cf8d7e9d769bf873f22c9f14",
+            "beta": 0.0010908085393243137
+          },
+          "query_sha": {
+            "public128": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+            "uniform512": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+            "mixture512": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27"
+          }
+        }
+      ],
+      "expected_conditional_csv": {
+        "Identity_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-ebaf/results/taxi_core_e2p0_v87/Identity_identity_conditional.csv",
+          "sha256": "23b672e71e8f1493fb3696f5663c01b639a4ff25ea58c9bdc236f9a0b26066cd"
+        },
+        "Identity_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-ebaf/results/taxi_core_e2p0_v87/Identity_Sother_conditional.csv",
+          "sha256": "963894065b5c89a8bbcfdbff083f859c666e4c256954e6ec8c1f94172aadfbbf"
+        },
+        "ExactTime_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-ebaf/results/taxi_core_e2p0_v87/ExactTime_identity_conditional.csv",
+          "sha256": "2fcec7e09ea861fc3fd06a2b9dbd8b25c6aed22401e70fc80954c7a235bc402d"
+        },
+        "ExactTime_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-ebaf/results/taxi_core_e2p0_v87/ExactTime_Sother_conditional.csv",
+          "sha256": "20be026f44489ef73d6d3f0671b1e2d226a121454cc63a9f88f9b1b701411ea7"
+        },
+        "HashTime8_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-ebaf/results/taxi_core_e2p0_v87/HashTime8_identity_conditional.csv",
+          "sha256": "91fd2bc09bbd5013069021f4f0db1a555a2fd62b0936df135fb4c440fb3283b2"
+        },
+        "HashTime8_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-ebaf/results/taxi_core_e2p0_v87/HashTime8_Sother_conditional.csv",
+          "sha256": "5ebda2b8f89507f0f2ec7e0f90e17acfdf762c82408a101234dae8df2bcaab4b"
+        },
+        "HashTime64_identity": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-ebaf/results/taxi_core_e2p0_v87/HashTime64_identity_conditional.csv",
+          "sha256": "67f6d8b419e354a3f02cb93246b8177373a3b9ec5db0c7fa409159238cfaf6e7"
+        },
+        "HashTime64_Sother": {
+          "path": "/home/fuyue_spark2/association_vldb_20261127/results/collected_v97/spark-ebaf/results/taxi_core_e2p0_v87/HashTime64_Sother_conditional.csv",
+          "sha256": "b78c242065d4cff46d9c42ff002c53dd0a0465e682d0c6b6fd3dd5f1e1e68024"
+        }
+      },
+      "source_metadata": {}
+    }
+  ],
+  "policies": [
+    {
+      "epsilon": 0.1,
+      "alpha": 0.0,
+      "selected_candidate": "ExactTime_Sother",
+      "J_alpha": 8179.006509743763,
+      "J_public128": 8179.006509743763,
+      "J_uniform512": 1395056.0668571682,
+      "charged_peak_bytes": 3826889,
+      "public_design_sha256": "4167b1c8246e4a22cf0c0838adbe21d1d91b2a3967b63c200b0185cc7d12b2bc"
+    },
+    {
+      "epsilon": 0.1,
+      "alpha": 1e-06,
+      "selected_candidate": "ExactTime_Sother",
+      "J_alpha": 8180.39338680411,
+      "J_public128": 8179.006509743763,
+      "J_uniform512": 1395056.0668571682,
+      "charged_peak_bytes": 3826889,
+      "public_design_sha256": "4167b1c8246e4a22cf0c0838adbe21d1d91b2a3967b63c200b0185cc7d12b2bc"
+    },
+    {
+      "epsilon": 0.1,
+      "alpha": 0.0001,
+      "selected_candidate": "ExactTime_Sother",
+      "J_alpha": 8317.694215778505,
+      "J_public128": 8179.006509743763,
+      "J_uniform512": 1395056.0668571682,
+      "charged_peak_bytes": 3826889,
+      "public_design_sha256": "4167b1c8246e4a22cf0c0838adbe21d1d91b2a3967b63c200b0185cc7d12b2bc"
+    },
+    {
+      "epsilon": 0.1,
+      "alpha": 0.01,
+      "selected_candidate": "ExactTime_identity",
+      "J_alpha": 9820.292459217406,
+      "J_public128": 9741.423291720766,
+      "J_uniform512": 17628.340041384727,
+      "charged_peak_bytes": 3036922,
+      "public_design_sha256": "4167b1c8246e4a22cf0c0838adbe21d1d91b2a3967b63c200b0185cc7d12b2bc"
+    },
+    {
+      "epsilon": 0.1,
+      "alpha": 1.0,
+      "selected_candidate": "ExactTime_identity",
+      "J_alpha": 17628.340041384727,
+      "J_public128": 9741.423291720766,
+      "J_uniform512": 17628.340041384727,
+      "charged_peak_bytes": 3036922,
+      "public_design_sha256": "4167b1c8246e4a22cf0c0838adbe21d1d91b2a3967b63c200b0185cc7d12b2bc"
+    },
+    {
+      "epsilon": 0.25,
+      "alpha": 0.0,
+      "selected_candidate": "ExactTime_Sother",
+      "J_alpha": 2699.4902446563246,
+      "J_public128": 2699.4902446563246,
+      "J_uniform512": 1394814.8593377115,
+      "charged_peak_bytes": 3826470,
+      "public_design_sha256": "46c83ccf62e0725abded0be0f4e3a4a9a23067c24ee9d77c8724c79b39391066"
+    },
+    {
+      "epsilon": 0.25,
+      "alpha": 1e-06,
+      "selected_candidate": "ExactTime_Sother",
+      "J_alpha": 2700.8823600254177,
+      "J_public128": 2699.4902446563246,
+      "J_uniform512": 1394814.8593377115,
+      "charged_peak_bytes": 3826470,
+      "public_design_sha256": "46c83ccf62e0725abded0be0f4e3a4a9a23067c24ee9d77c8724c79b39391066"
+    },
+    {
+      "epsilon": 0.25,
+      "alpha": 0.0001,
+      "selected_candidate": "ExactTime_Sother",
+      "J_alpha": 2838.7017815656304,
+      "J_public128": 2699.4902446563246,
+      "J_uniform512": 1394814.8593377115,
+      "charged_peak_bytes": 3826470,
+      "public_design_sha256": "46c83ccf62e0725abded0be0f4e3a4a9a23067c24ee9d77c8724c79b39391066"
+    },
+    {
+      "epsilon": 0.25,
+      "alpha": 0.01,
+      "selected_candidate": "ExactTime_identity",
+      "J_alpha": 3201.00575818715,
+      "J_public128": 3189.634098668597,
+      "J_uniform512": 4326.800050523929,
+      "charged_peak_bytes": 3036913,
+      "public_design_sha256": "46c83ccf62e0725abded0be0f4e3a4a9a23067c24ee9d77c8724c79b39391066"
+    },
+    {
+      "epsilon": 0.25,
+      "alpha": 1.0,
+      "selected_candidate": "ExactTime_identity",
+      "J_alpha": 4326.800050523929,
+      "J_public128": 3189.634098668597,
+      "J_uniform512": 4326.800050523929,
+      "charged_peak_bytes": 3036913,
+      "public_design_sha256": "46c83ccf62e0725abded0be0f4e3a4a9a23067c24ee9d77c8724c79b39391066"
+    },
+    {
+      "epsilon": 0.5,
+      "alpha": 0.0,
+      "selected_candidate": "ExactTime_Sother",
+      "J_alpha": 1026.1492184698016,
+      "J_public128": 1026.1492184698016,
+      "J_uniform512": 1394743.7521632935,
+      "charged_peak_bytes": 3826879,
+      "public_design_sha256": "57f5601ae07ed57ca854a34f95507259a344be767aad62f8dc31ac95821c8eef"
+    },
+    {
+      "epsilon": 0.5,
+      "alpha": 1e-06,
+      "selected_candidate": "ExactTime_Sother",
+      "J_alpha": 1027.5429360727464,
+      "J_public128": 1026.1492184698016,
+      "J_uniform512": 1394743.7521632935,
+      "charged_peak_bytes": 3826879,
+      "public_design_sha256": "57f5601ae07ed57ca854a34f95507259a344be767aad62f8dc31ac95821c8eef"
+    },
+    {
+      "epsilon": 0.5,
+      "alpha": 0.0001,
+      "selected_candidate": "ExactTime_Sother",
+      "J_alpha": 1165.5209787642839,
+      "J_public128": 1026.1492184698016,
+      "J_uniform512": 1394743.7521632935,
+      "charged_peak_bytes": 3826879,
+      "public_design_sha256": "57f5601ae07ed57ca854a34f95507259a344be767aad62f8dc31ac95821c8eef"
+    },
+    {
+      "epsilon": 0.5,
+      "alpha": 0.01,
+      "selected_candidate": "ExactTime_identity",
+      "J_alpha": 1196.5435488267892,
+      "J_public128": 1194.3052827075003,
+      "J_uniform512": 1418.1318946363854,
+      "charged_peak_bytes": 3037124,
+      "public_design_sha256": "57f5601ae07ed57ca854a34f95507259a344be767aad62f8dc31ac95821c8eef"
+    },
+    {
+      "epsilon": 0.5,
+      "alpha": 1.0,
+      "selected_candidate": "ExactTime_identity",
+      "J_alpha": 1418.1318946363854,
+      "J_public128": 1194.3052827075003,
+      "J_uniform512": 1418.1318946363854,
+      "charged_peak_bytes": 3037124,
+      "public_design_sha256": "57f5601ae07ed57ca854a34f95507259a344be767aad62f8dc31ac95821c8eef"
+    },
+    {
+      "epsilon": 1.0,
+      "alpha": 0.0,
+      "selected_candidate": "ExactTime_Sother",
+      "J_alpha": 354.4903163258151,
+      "J_public128": 354.4903163258151,
+      "J_uniform512": 1394716.568040112,
+      "charged_peak_bytes": 3826675,
+      "public_design_sha256": "5ece90db7dbd14a180f74a58251c6b7d99d741ea4696bfcc2e2d1c7b9c9d9f6b"
+    },
+    {
+      "epsilon": 1.0,
+      "alpha": 1e-06,
+      "selected_candidate": "ExactTime_Sother",
+      "J_alpha": 355.8846784035389,
+      "J_public128": 354.4903163258151,
+      "J_uniform512": 1394716.568040112,
+      "charged_peak_bytes": 3826675,
+      "public_design_sha256": "5ece90db7dbd14a180f74a58251c6b7d99d741ea4696bfcc2e2d1c7b9c9d9f6b"
+    },
+    {
+      "epsilon": 1.0,
+      "alpha": 0.0001,
+      "selected_candidate": "ExactTime_identity",
+      "J_alpha": 406.6948047244896,
+      "J_public128": 406.69089685868204,
+      "J_uniform512": 445.76955493450595,
+      "charged_peak_bytes": 3036954,
+      "public_design_sha256": "5ece90db7dbd14a180f74a58251c6b7d99d741ea4696bfcc2e2d1c7b9c9d9f6b"
+    },
+    {
+      "epsilon": 1.0,
+      "alpha": 0.01,
+      "selected_candidate": "ExactTime_identity",
+      "J_alpha": 407.08168343944027,
+      "J_public128": 406.69089685868204,
+      "J_uniform512": 445.76955493450595,
+      "charged_peak_bytes": 3036954,
+      "public_design_sha256": "5ece90db7dbd14a180f74a58251c6b7d99d741ea4696bfcc2e2d1c7b9c9d9f6b"
+    },
+    {
+      "epsilon": 1.0,
+      "alpha": 1.0,
+      "selected_candidate": "ExactTime_identity",
+      "J_alpha": 445.76955493450595,
+      "J_public128": 406.69089685868204,
+      "J_uniform512": 445.76955493450595,
+      "charged_peak_bytes": 3036954,
+      "public_design_sha256": "5ece90db7dbd14a180f74a58251c6b7d99d741ea4696bfcc2e2d1c7b9c9d9f6b"
+    },
+    {
+      "epsilon": 2.0,
+      "alpha": 0.0,
+      "selected_candidate": "ExactTime_Sother",
+      "J_alpha": 111.33780108798608,
+      "J_public128": 111.33780108798608,
+      "J_uniform512": 1394706.955900792,
+      "charged_peak_bytes": 3826818,
+      "public_design_sha256": "da5d57ec9ca25cc5cbc74279af04afbbde05b4af592d885c570343c0f8e36d83"
+    },
+    {
+      "epsilon": 2.0,
+      "alpha": 1e-06,
+      "selected_candidate": "ExactTime_Sother",
+      "J_alpha": 112.73239670608578,
+      "J_public128": 111.33780108798608,
+      "J_uniform512": 1394706.955900792,
+      "charged_peak_bytes": 3826818,
+      "public_design_sha256": "da5d57ec9ca25cc5cbc74279af04afbbde05b4af592d885c570343c0f8e36d83"
+    },
+    {
+      "epsilon": 2.0,
+      "alpha": 0.0001,
+      "selected_candidate": "ExactTime_identity",
+      "J_alpha": 126.8881886958995,
+      "J_public128": 126.88753077838503,
+      "J_uniform512": 133.46670592305975,
+      "charged_peak_bytes": 3036962,
+      "public_design_sha256": "da5d57ec9ca25cc5cbc74279af04afbbde05b4af592d885c570343c0f8e36d83"
+    },
+    {
+      "epsilon": 2.0,
+      "alpha": 0.01,
+      "selected_candidate": "ExactTime_identity",
+      "J_alpha": 126.95332252983177,
+      "J_public128": 126.88753077838503,
+      "J_uniform512": 133.46670592305975,
+      "charged_peak_bytes": 3036962,
+      "public_design_sha256": "da5d57ec9ca25cc5cbc74279af04afbbde05b4af592d885c570343c0f8e36d83"
+    },
+    {
+      "epsilon": 2.0,
+      "alpha": 1.0,
+      "selected_candidate": "ExactTime_identity",
+      "J_alpha": 133.46670592305975,
+      "J_public128": 126.88753077838503,
+      "J_uniform512": 133.46670592305975,
+      "charged_peak_bytes": 3036962,
+      "public_design_sha256": "da5d57ec9ca25cc5cbc74279af04afbbde05b4af592d885c570343c0f8e36d83"
+    }
+  ],
+  "shared_deadline_epoch": 1795801352.024766,
+  "additional_wall_limit_seconds": 900
+}

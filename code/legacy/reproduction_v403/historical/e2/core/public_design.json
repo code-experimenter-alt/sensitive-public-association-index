@@ -1,0 +1,1107 @@
+{
+  "status": "PUBLIC_DESIGN_FROZEN",
+  "candidates": [
+    {
+      "id": "Identity_identity_e0.1",
+      "kind": "Identity",
+      "partition": "identity",
+      "epsilon": 0.1,
+      "global_scale": 0.29217486641215834,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.000758707756903021,
+      "mu": 0.027544650241072617,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 20255.60559930979,
+        "uniform512": 29589.147059807263,
+        "mixture512": 56743.742342184225
+      },
+      "public_state_sha256": "2c02345d2fd867cc77a66acbed085b864906b03203bb9586f95b98e84553cfaf"
+    },
+    {
+      "id": "Identity_Sother_e0.1",
+      "kind": "Identity",
+      "partition": "Sother",
+      "epsilon": 0.1,
+      "global_scale": 0.29217486641215834,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.000758707756903021,
+      "mu": 0.027544650241072617,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 16524.11522620511,
+        "uniform512": 1395301.0006586667,
+        "mixture512": 6021865.557871001
+      },
+      "public_state_sha256": "8ff457025cafce9035fe0b8697af5e3a1746b27ff877e6b69678fb3f8a280bc7"
+    },
+    {
+      "id": "ExactTime_identity_e0.1",
+      "kind": "ExactTime",
+      "partition": "identity",
+      "epsilon": 0.1,
+      "global_scale": 0.29217486641215834,
+      "raw_kappa_squared_upper": 0.008887688318194146,
+      "scaled_kappa_squared_upper": 0.0007587077569030214,
+      "mu": 0.027544650241072617,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 6354.9802894295435,
+        "uniform512": 10069.080092815468,
+        "mixture512": 18304.188278713304
+      },
+      "public_state_sha256": "c5ef676e85ad8cb6fc414ce42a47c06a7ce6f60239c961099f99dafcf1d90880"
+    },
+    {
+      "id": "ExactTime_Sother_e0.1",
+      "kind": "ExactTime",
+      "partition": "Sother",
+      "epsilon": 0.1,
+      "global_scale": 0.29217486641215834,
+      "raw_kappa_squared_upper": 0.008887688318194146,
+      "scaled_kappa_squared_upper": 0.0007587077569030214,
+      "mu": 0.027544650241072617,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 5348.125337585003,
+        "uniform512": 1394931.2132833765,
+        "mixture512": 6021509.917281853
+      },
+      "public_state_sha256": "401c0a41e8929214a55bfe1370d448f984382341f9439627b5535d8bd8768a35"
+    },
+    {
+      "id": "HashTime8_identity_e0.1",
+      "kind": "HashTime8",
+      "partition": "identity",
+      "epsilon": 0.1,
+      "global_scale": 0.29217486641215845,
+      "raw_kappa_squared_upper": 0.008887688318194139,
+      "scaled_kappa_squared_upper": 0.0007587077569030216,
+      "mu": 0.027544650241072617,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 9242.33758840527,
+        "uniform512": 74672.44484828383,
+        "mixture512": 253174.89934962767
+      },
+      "public_state_sha256": "a3c90f3c7dcf5ae300720ab88b4554b307e5054f5d254e40c5029b2f96503daa"
+    },
+    {
+      "id": "HashTime8_Sother_e0.1",
+      "kind": "HashTime8",
+      "partition": "Sother",
+      "epsilon": 0.1,
+      "global_scale": 0.29217486641215845,
+      "raw_kappa_squared_upper": 0.008887688318194139,
+      "scaled_kappa_squared_upper": 0.0007587077569030216,
+      "mu": 0.027544650241072617,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 8319.403993779604,
+        "uniform512": 1395111.7555806704,
+        "mixture512": 6021677.856522166
+      },
+      "public_state_sha256": "15b2f20da25b915ac6606de7ac84b9fb5ef05dae0269ffe4a6954d7c2a29e983"
+    },
+    {
+      "id": "HashTime64_identity_e0.1",
+      "kind": "HashTime64",
+      "partition": "identity",
+      "epsilon": 0.1,
+      "global_scale": 0.29217486641215834,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.0007587077569030211,
+      "mu": 0.027544650241072617,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 6861.677204537713,
+        "uniform512": 15805.581034711224,
+        "mixture512": 38155.65298087125
+      },
+      "public_state_sha256": "95398826f50638e5bb86b2b3757361c9c9515bc283b60fe5ef1523d0c954462d"
+    },
+    {
+      "id": "HashTime64_Sother_e0.1",
+      "kind": "HashTime64",
+      "partition": "Sother",
+      "epsilon": 0.1,
+      "global_scale": 0.29217486641215834,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.0007587077569030211,
+      "mu": 0.027544650241072617,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 5855.952812711211,
+        "uniform512": 1394952.559796065,
+        "mixture512": 6021527.040141162
+      },
+      "public_state_sha256": "b7a4adbc62f6071cecb1cda431c5f74272dd75339ffdd111df4d98d0989f77a9"
+    },
+    {
+      "id": "HDMM_Gaussian_identity_e0.1",
+      "kind": "HDMM_Gaussian",
+      "partition": "identity",
+      "epsilon": 0.1,
+      "global_scale": 0.2921748664121588,
+      "raw_kappa_squared_upper": 0.00888768831819412,
+      "scaled_kappa_squared_upper": 0.0007587077569030218,
+      "mu": 0.027544650241072617,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 5545.951812227243,
+        "uniform512": 11140.18953588714,
+        "mixture512": 21220.386494736693
+      },
+      "public_state_sha256": "1b811615bb6ce3283c2717be48dedc113fadadad3ff978c8a5764b13e75747d6"
+    },
+    {
+      "id": "HDMM_Gaussian_Sother_e0.1",
+      "kind": "HDMM_Gaussian",
+      "partition": "Sother",
+      "epsilon": 0.1,
+      "global_scale": 0.2921748664121588,
+      "raw_kappa_squared_upper": 0.00888768831819412,
+      "scaled_kappa_squared_upper": 0.0007587077569030218,
+      "mu": 0.027544650241072617,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 4761.881287157366,
+        "uniform512": 1394982.0432467805,
+        "mixture512": 6021529.184215689
+      },
+      "public_state_sha256": "2120112dc43379351d4f6698665a62309a1520a0cab590e6b2a00bb21c45e5e4"
+    },
+    {
+      "id": "HDMM_Laplace_identity_e0.1",
+      "kind": "HDMM_Laplace",
+      "partition": "identity",
+      "epsilon": 0.1,
+      "privacy": "pure_epsilon_DP",
+      "calibration": "unchanged pure-DP Laplace strategy",
+      "delta": 0.0,
+      "public_J_mean": {
+        "public128": 5101.160490581271,
+        "uniform512": 30640.293753586287,
+        "mixture512": 77820.38630176899
+      },
+      "public_state_sha256": "ab3693dc3c6773436fe6b6e5a2c8398b8bd9a93a5a4bad4aaee49322ffac9787"
+    },
+    {
+      "id": "HDMM_Laplace_Sother_e0.1",
+      "kind": "HDMM_Laplace",
+      "partition": "Sother",
+      "epsilon": 0.1,
+      "privacy": "pure_epsilon_DP",
+      "calibration": "unchanged pure-DP Laplace strategy",
+      "delta": 0.0,
+      "public_J_mean": {
+        "public128": 4351.882220362284,
+        "uniform512": 1395179.7160504018,
+        "mixture512": 6021597.029113216
+      },
+      "public_state_sha256": "1b50b416ab473a09300244bcdc0fc3892cca9d18d4ddc0ddf9051cda7fc0fc51"
+    },
+    {
+      "id": "Identity_identity_e0.25",
+      "kind": "Identity",
+      "partition": "identity",
+      "epsilon": 0.25,
+      "global_scale": 0.6883482288552373,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.004211193667589581,
+      "mu": 0.06489371053953982,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 7178.374515350129,
+        "uniform512": 8297.413192046903,
+        "mixture512": 11768.315315151356
+      },
+      "public_state_sha256": "71567d399d1716fd0f4a052ad3605e94c0baeeb331438ae066095c4a36525f2a"
+    },
+    {
+      "id": "Identity_Sother_e0.25",
+      "kind": "Identity",
+      "partition": "Sother",
+      "epsilon": 0.25,
+      "global_scale": 0.6883482288552373,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.004211193667589581,
+      "mu": 0.06489371053953982,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 6182.676832391562,
+        "uniform512": 1394941.7359471554,
+        "mixture512": 6021501.241809189
+      },
+      "public_state_sha256": "d6bc979da5a0095acd231cd564742f4d7ff6dfaaf649b3d47e7bf6dd7eec1550"
+    },
+    {
+      "id": "ExactTime_identity_e0.25",
+      "kind": "ExactTime",
+      "partition": "identity",
+      "epsilon": 0.25,
+      "global_scale": 0.6883482288552373,
+      "raw_kappa_squared_upper": 0.008887688318194146,
+      "scaled_kappa_squared_upper": 0.0042111936675895785,
+      "mu": 0.06489371053953982,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 2062.254990170496,
+        "uniform512": 2610.9956431043793,
+        "mixture512": 3809.5580119320316
+      },
+      "public_state_sha256": "4d498095a7d70efe4b068b4cde61f625085c95e8b9f0921c9fa92ccb0f0e4530"
+    },
+    {
+      "id": "ExactTime_Sother_e0.25",
+      "kind": "ExactTime",
+      "partition": "Sother",
+      "epsilon": 0.25,
+      "global_scale": 0.6883482288552373,
+      "raw_kappa_squared_upper": 0.008887688318194146,
+      "scaled_kappa_squared_upper": 0.0042111936675895785,
+      "mu": 0.06489371053953982,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 1756.181161138696,
+        "uniform512": 1394774.3339645902,
+        "mixture512": 6021403.419442459
+      },
+      "public_state_sha256": "c46c116aab06260fe416b6381665a23aa8b949cc6dac906f8dddcd959447e95e"
+    },
+    {
+      "id": "HashTime8_identity_e0.25",
+      "kind": "HashTime8",
+      "partition": "identity",
+      "epsilon": 0.25,
+      "global_scale": 0.6883482288552374,
+      "raw_kappa_squared_upper": 0.008887688318194139,
+      "scaled_kappa_squared_upper": 0.004211193667589581,
+      "mu": 0.06489371053953982,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 5262.626769247689,
+        "uniform512": 63792.16956390792,
+        "mixture512": 225628.43672108505
+      },
+      "public_state_sha256": "aed5526bd0c36af2dcf2720df687e4b793a344df368ac4962159d1555f531d4e"
+    },
+    {
+      "id": "HashTime8_Sother_e0.25",
+      "kind": "HashTime8",
+      "partition": "Sother",
+      "epsilon": 0.25,
+      "global_scale": 0.6883482288552374,
+      "raw_kappa_squared_upper": 0.008887688318194139,
+      "scaled_kappa_squared_upper": 0.004211193667589581,
+      "mu": 0.06489371053953982,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 4948.47398182206,
+        "uniform512": 1394952.9798586287,
+        "mixture512": 6021550.641079087
+      },
+      "public_state_sha256": "3d8948eef1ab75976e91fa99406047b88c480fd4616222ae0748c2a33b7701e6"
+    },
+    {
+      "id": "HashTime64_identity_e0.25",
+      "kind": "HashTime64",
+      "partition": "identity",
+      "epsilon": 0.25,
+      "global_scale": 0.6883482288552373,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.004211193667589581,
+      "mu": 0.06489371053953982,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 2559.6343053803075,
+        "uniform512": 5474.410234139936,
+        "mixture512": 12827.973715413966
+      },
+      "public_state_sha256": "ca46ebb746638e62faeaedc628844af05353786a36136ee1ff044f64f2ebb7bd"
+    },
+    {
+      "id": "HashTime64_Sother_e0.25",
+      "kind": "HashTime64",
+      "partition": "Sother",
+      "epsilon": 0.25,
+      "global_scale": 0.6883482288552373,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.004211193667589581,
+      "mu": 0.06489371053953982,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 2196.598019101751,
+        "uniform512": 1394792.756107035,
+        "mixture512": 6021416.3063429985
+      },
+      "public_state_sha256": "4cde71299d02ec150ab9ad13a045bd12f36e73a32f12b371be311fa7db32612c"
+    },
+    {
+      "id": "HDMM_Gaussian_identity_e0.25",
+      "kind": "HDMM_Gaussian",
+      "partition": "identity",
+      "epsilon": 0.25,
+      "global_scale": 0.6883482288552382,
+      "raw_kappa_squared_upper": 0.00888768831819412,
+      "scaled_kappa_squared_upper": 0.004211193667589581,
+      "mu": 0.06489371053953982,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 1487.2921241127024,
+        "uniform512": 2975.3862877532156,
+        "mixture512": 5027.520732688863
+      },
+      "public_state_sha256": "1ba38a631312203f291069af02b93c354baf923c5b19e67a19439fd5b44d06fc"
+    },
+    {
+      "id": "HDMM_Gaussian_Sother_e0.25",
+      "kind": "HDMM_Gaussian",
+      "partition": "Sother",
+      "epsilon": 0.25,
+      "global_scale": 0.6883482288552382,
+      "raw_kappa_squared_upper": 0.00888768831819412,
+      "scaled_kappa_squared_upper": 0.004211193667589581,
+      "mu": 0.06489371053953982,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 1299.9842439925173,
+        "uniform512": 1394790.4679519602,
+        "mixture512": 6021407.801630139
+      },
+      "public_state_sha256": "7a88444c1e2dce1007e49f509a4bba89324168cc05c66ec13e136b0c885f14fb"
+    },
+    {
+      "id": "HDMM_Laplace_identity_e0.25",
+      "kind": "HDMM_Laplace",
+      "partition": "identity",
+      "epsilon": 0.25,
+      "privacy": "pure_epsilon_DP",
+      "calibration": "unchanged pure-DP Laplace strategy",
+      "delta": 0.0,
+      "public_J_mean": {
+        "public128": 1271.5208261799876,
+        "uniform512": 9018.809987998817,
+        "mixture512": 18641.59932975105
+      },
+      "public_state_sha256": "c50c4278ac831b12804f097c37cc416782910466f7f1c84fee7c4ad1b6e5ab80"
+    },
+    {
+      "id": "HDMM_Laplace_Sother_e0.25",
+      "kind": "HDMM_Laplace",
+      "partition": "Sother",
+      "epsilon": 0.25,
+      "privacy": "pure_epsilon_DP",
+      "calibration": "unchanged pure-DP Laplace strategy",
+      "delta": 0.0,
+      "public_J_mean": {
+        "public128": 1111.1674664893708,
+        "uniform512": 1394919.918323082,
+        "mixture512": 6021462.346093314
+      },
+      "public_state_sha256": "f4d4918582889ff4859deda9e0bc89cc56e7dcbfc2b03ba98bb1f337b9cbdb32"
+    },
+    {
+      "id": "Identity_identity_e0.5",
+      "kind": "Identity",
+      "partition": "identity",
+      "epsilon": 0.5,
+      "global_scale": 1.316433397880892,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.015402336224107215,
+      "mu": 0.12410614901811769,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 2759.0572544902884,
+        "uniform512": 2931.108005876711,
+        "mixture512": 3545.0606143268456
+      },
+      "public_state_sha256": "6d459a5cc7483ad2983291796d7880214796a9328f729e19e1bdca05eafc7979"
+    },
+    {
+      "id": "Identity_Sother_e0.5",
+      "kind": "Identity",
+      "partition": "Sother",
+      "epsilon": 0.5,
+      "global_scale": 1.316433397880892,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.015402336224107215,
+      "mu": 0.12410614901811769,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 2416.167251045371,
+        "uniform512": 1394797.5906598386,
+        "mixture512": 6021410.5454441495
+      },
+      "public_state_sha256": "7042c20bdd31af310ecf2bb66f02e1227d59dba5b1044d66c34e3be11fe35bef"
+    },
+    {
+      "id": "ExactTime_identity_e0.5",
+      "kind": "ExactTime",
+      "partition": "identity",
+      "epsilon": 0.5,
+      "global_scale": 1.3164333978808918,
+      "raw_kappa_squared_upper": 0.008887688318194146,
+      "scaled_kappa_squared_upper": 0.01540233622410722,
+      "mu": 0.12410614901811769,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 783.9177826538412,
+        "uniform512": 896.8116115384753,
+        "mixture512": 1144.8088208136346
+      },
+      "public_state_sha256": "3f3a70ecf95830e1b8258b19d3ee63a72f21aea07c98b8f9f7199e334d0a9743"
+    },
+    {
+      "id": "ExactTime_Sother_e0.5",
+      "kind": "ExactTime",
+      "partition": "Sother",
+      "epsilon": 0.5,
+      "global_scale": 1.3164333978808918,
+      "raw_kappa_squared_upper": 0.008887688318194146,
+      "scaled_kappa_squared_upper": 0.01540233622410722,
+      "mu": 0.12410614901811769,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 677.9230827016706,
+        "uniform512": 1394729.524938576,
+        "mixture512": 6021376.809266906
+      },
+      "public_state_sha256": "757e7a017e08f25ca432317b6d7ae03079d434be4b96b75148a2292b7f9c87ce"
+    },
+    {
+      "id": "HashTime8_identity_e0.5",
+      "kind": "HashTime8",
+      "partition": "identity",
+      "epsilon": 0.5,
+      "global_scale": 1.316433397880892,
+      "raw_kappa_squared_upper": 0.008887688318194139,
+      "scaled_kappa_squared_upper": 0.015402336224107228,
+      "mu": 0.12410614901811769,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 4016.5713438561106,
+        "uniform512": 60222.729265095666,
+        "mixture512": 216333.60301924095
+      },
+      "public_state_sha256": "8f0233b13687f3849102996fe1a22e1efef3e277a7ef6ef8e8fb03acd3b3a18a"
+    },
+    {
+      "id": "HashTime8_Sother_e0.5",
+      "kind": "HashTime8",
+      "partition": "Sother",
+      "epsilon": 0.5,
+      "global_scale": 1.316433397880892,
+      "raw_kappa_squared_upper": 0.008887688318194139,
+      "scaled_kappa_squared_upper": 0.015402336224107228,
+      "mu": 0.12410614901811769,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 3874.7020036216754,
+        "uniform512": 1394896.9706470105,
+        "mixture512": 6021507.646656392
+      },
+      "public_state_sha256": "bfa21515d6d4fe4cf0803ded1a52cd65455ca9a770457a09bb24bba64213e5b0"
+    },
+    {
+      "id": "HashTime64_identity_e0.5",
+      "kind": "HashTime64",
+      "partition": "identity",
+      "epsilon": 0.5,
+      "global_scale": 1.3164333978808918,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.015402336224107228,
+      "mu": 0.12410614901811769,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 1162.708754346241,
+        "uniform512": 2371.7909552116525,
+        "mixture512": 5436.121370689076
+      },
+      "public_state_sha256": "3790857a2575fb6a9cc1afc47f11b366a80cbf5bff687a900aa870df19843367"
+    },
+    {
+      "id": "HashTime64_Sother_e0.5",
+      "kind": "HashTime64",
+      "partition": "Sother",
+      "epsilon": 0.5,
+      "global_scale": 1.3164333978808918,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.015402336224107228,
+      "mu": 0.12410614901811769,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 997.411392705346,
+        "uniform512": 1394742.5879312614,
+        "mixture512": 6021385.300213698
+      },
+      "public_state_sha256": "3834b8946f272fc96f04d3a4f3b0be85d909c0f88520503678577e83240e1eb5"
+    },
+    {
+      "id": "HDMM_Gaussian_identity_e0.5",
+      "kind": "HDMM_Gaussian",
+      "partition": "identity",
+      "epsilon": 0.5,
+      "global_scale": 1.3164333978808938,
+      "raw_kappa_squared_upper": 0.00888768831819412,
+      "scaled_kappa_squared_upper": 0.015402336224107228,
+      "mu": 0.12410614901811769,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 477.3687723367383,
+        "uniform512": 1025.726484648298,
+        "mixture512": 1814.4461823844113
+      },
+      "public_state_sha256": "d67686e3dab4c041c493999ef02850869f3400b308ad6c7a0f7584ec9e55dbea"
+    },
+    {
+      "id": "HDMM_Gaussian_Sother_e0.5",
+      "kind": "HDMM_Gaussian",
+      "partition": "Sother",
+      "epsilon": 0.5,
+      "global_scale": 1.3164333978808938,
+      "raw_kappa_squared_upper": 0.00888768831819412,
+      "scaled_kappa_squared_upper": 0.015402336224107228,
+      "mu": 0.12410614901811769,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 419.01628844850427,
+        "uniform512": 1394734.8225543653,
+        "mixture512": 6021378.26058744
+      },
+      "public_state_sha256": "53a2967d927e6c8bbfb5b9c0ce1f99e7572d2980176cf2face92c02ea1ac50e1"
+    },
+    {
+      "id": "HDMM_Laplace_identity_e0.5",
+      "kind": "HDMM_Laplace",
+      "partition": "identity",
+      "epsilon": 0.5,
+      "privacy": "pure_epsilon_DP",
+      "calibration": "unchanged pure-DP Laplace strategy",
+      "delta": 0.0,
+      "public_J_mean": {
+        "public128": 381.4538214078002,
+        "uniform512": 3080.109459018284,
+        "mixture512": 5424.545582194658
+      },
+      "public_state_sha256": "c7145b9e811b5bc487dd513336b98c3b098866395feba23666c2927ba4471f6c"
+    },
+    {
+      "id": "HDMM_Laplace_Sother_e0.5",
+      "kind": "HDMM_Laplace",
+      "partition": "Sother",
+      "epsilon": 0.5,
+      "privacy": "pure_epsilon_DP",
+      "calibration": "unchanged pure-DP Laplace strategy",
+      "delta": 0.0,
+      "public_J_mean": {
+        "public128": 335.1019266097867,
+        "uniform512": 1394801.7673058808,
+        "mixture512": 6021408.386666838
+      },
+      "public_state_sha256": "d0391ac79258f934aeb0bfd6c03d65db717bf93ab65c1ccdbea983552401dcce"
+    },
+    {
+      "id": "Identity_identity_e1.0",
+      "kind": "Identity",
+      "partition": "identity",
+      "epsilon": 1.0,
+      "global_scale": 2.5107986555396864,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.05602896381405469,
+      "mu": 0.236704380639765,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 899.4767484812444,
+        "uniform512": 940.0652617647072,
+        "mixture512": 1040.115610881864
+      },
+      "public_state_sha256": "909c99b8f016a31d93fdd8cb7742cfca757298b2424a432704bddaa3682a7469"
+    },
+    {
+      "id": "Identity_Sother_e1.0",
+      "kind": "Identity",
+      "partition": "Sother",
+      "epsilon": 1.0,
+      "global_scale": 2.5107986555396864,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.05602896381405469,
+      "mu": 0.236704380639765,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 790.3076099839616,
+        "uniform512": 1394733.6082228853,
+        "mixture512": 6021378.044017899
+      },
+      "public_state_sha256": "9fe179b61603a75b14cd1bfb31e8bf15206be3bf5387d136e532b968a682508a"
+    },
+    {
+      "id": "ExactTime_identity_e1.0",
+      "kind": "ExactTime",
+      "partition": "identity",
+      "epsilon": 1.0,
+      "global_scale": 2.510798655539686,
+      "raw_kappa_squared_upper": 0.008887688318194146,
+      "scaled_kappa_squared_upper": 0.0560289638140547,
+      "mu": 0.236704380639765,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 274.0014346037987,
+        "uniform512": 294.83390814072845,
+        "mixture512": 341.2515800234139
+      },
+      "public_state_sha256": "b61c194b74d36d6ff592029ce4058070c240fbf09ebbd1a6847715f1f596df27"
+    },
+    {
+      "id": "ExactTime_Sother_e1.0",
+      "kind": "ExactTime",
+      "partition": "Sother",
+      "epsilon": 1.0,
+      "global_scale": 2.510798655539686,
+      "raw_kappa_squared_upper": 0.008887688318194146,
+      "scaled_kappa_squared_upper": 0.0560289638140547,
+      "mu": 0.236704380639765,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 239.5938920665625,
+        "uniform512": 1394712.0200654645,
+        "mixture512": 6021367.6010447275
+      },
+      "public_state_sha256": "46171361a80f5b9e5d7ba69d6a31caaebad232b1ab28e96a8afcc0711cbfa704"
+    },
+    {
+      "id": "HashTime8_identity_e1.0",
+      "kind": "HashTime8",
+      "partition": "identity",
+      "epsilon": 1.0,
+      "global_scale": 2.510798655539687,
+      "raw_kappa_squared_upper": 0.008887688318194139,
+      "scaled_kappa_squared_upper": 0.05602896381405475,
+      "mu": 0.236704380639765,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 3455.1384100760656,
+        "uniform512": 58607.24750801062,
+        "mixture512": 212235.6579320599
+      },
+      "public_state_sha256": "5b7467a33f4cb97bfb9544cdfc679d2adccbd63a95cebdefc1d48b7f08856d5a"
+    },
+    {
+      "id": "HashTime8_Sother_e1.0",
+      "kind": "HashTime8",
+      "partition": "Sother",
+      "epsilon": 1.0,
+      "global_scale": 2.510798655539687,
+      "raw_kappa_squared_upper": 0.008887688318194139,
+      "scaled_kappa_squared_upper": 0.05602896381405475,
+      "mu": 0.236704380639765,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 3384.724446768075,
+        "uniform512": 1394867.4297300456,
+        "mixture512": 6021485.6770284865
+      },
+      "public_state_sha256": "1d3aa0a400027857ba68d5faa8a1c9b4e09a88fec2b4e2856cb3c7120e00d799"
+    },
+    {
+      "id": "HashTime64_identity_e1.0",
+      "kind": "HashTime64",
+      "partition": "identity",
+      "epsilon": 1.0,
+      "global_scale": 2.510798655539686,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.056028963814054755,
+      "mu": 0.236704380639765,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 519.5681592670542,
+        "uniform512": 983.4789989788922,
+        "mixture512": 2151.224924337029
+      },
+      "public_state_sha256": "31d2d2ffbd3726a9efc38b5dfd0b8f02e55e335a5c4810321d7ddc396c2b8282"
+    },
+    {
+      "id": "HashTime64_Sother_e1.0",
+      "kind": "HashTime64",
+      "partition": "Sother",
+      "epsilon": 1.0,
+      "global_scale": 2.510798655539686,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.056028963814054755,
+      "mu": 0.236704380639765,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 444.38209346189177,
+        "uniform512": 1394720.2966158567,
+        "mixture512": 6021372.3325173985
+      },
+      "public_state_sha256": "a87a67d8f6d6abfec966aa9f7e9dc22b9584d9f25f91aab97abd91c57315d248"
+    },
+    {
+      "id": "HDMM_Gaussian_identity_e1.0",
+      "kind": "HDMM_Gaussian",
+      "partition": "identity",
+      "epsilon": 1.0,
+      "global_scale": 2.51079865553969,
+      "raw_kappa_squared_upper": 0.00888768831819412,
+      "scaled_kappa_squared_upper": 0.05602896381405474,
+      "mu": 0.236704380639765,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 142.20990190483914,
+        "uniform512": 341.5552506197522,
+        "mixture512": 830.5664709794736
+      },
+      "public_state_sha256": "ea0854cfb38424c4244b2baa836fde02fbf8c14c113c4d0552f5b654cbd059d0"
+    },
+    {
+      "id": "HDMM_Gaussian_Sother_e1.0",
+      "kind": "HDMM_Gaussian",
+      "partition": "Sother",
+      "epsilon": 1.0,
+      "global_scale": 2.51079865553969,
+      "raw_kappa_squared_upper": 0.00888768831819412,
+      "scaled_kappa_squared_upper": 0.05602896381405474,
+      "mu": 0.236704380639765,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 124.98181459148458,
+        "uniform512": 1394713.471823705,
+        "mixture512": 6021368.104431707
+      },
+      "public_state_sha256": "0bf34cb2d6412153c9ce20822b977405544b52c3fe845bd70311b0c8404a54c8"
+    },
+    {
+      "id": "HDMM_Laplace_identity_e1.0",
+      "kind": "HDMM_Laplace",
+      "partition": "identity",
+      "epsilon": 1.0,
+      "privacy": "pure_epsilon_DP",
+      "calibration": "unchanged pure-DP Laplace strategy",
+      "delta": 0.0,
+      "public_J_mean": {
+        "public128": 103.32490359188324,
+        "uniform512": 1027.157325367706,
+        "mixture512": 1522.5971898513308
+      },
+      "public_state_sha256": "00fc3ad8a0345d2ea5ac7bff262961f6f89a921938155780d0e8fb2b637af3da"
+    },
+    {
+      "id": "HDMM_Laplace_Sother_e1.0",
+      "kind": "HDMM_Laplace",
+      "partition": "Sother",
+      "epsilon": 1.0,
+      "privacy": "pure_epsilon_DP",
+      "calibration": "unchanged pure-DP Laplace strategy",
+      "delta": 0.0,
+      "public_J_mean": {
+        "public128": 90.81698935229402,
+        "uniform512": 1394743.6409236735,
+        "mixture512": 6021380.802216154
+      },
+      "public_state_sha256": "84203a853987581f21c9851ba4b98973896767e30eaaf7f01c63417cea480dba"
+    },
+    {
+      "id": "Identity_identity_e2.0",
+      "kind": "Identity",
+      "partition": "identity",
+      "epsilon": 2.0,
+      "global_scale": 4.7556291956276056,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.2010040394050238,
+      "mu": 0.4483347403503592,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 267.4296501297022,
+        "uniform512": 284.78912841944214,
+        "mixture512": 299.75818051527904
+      },
+      "public_state_sha256": "defe7ef5bb316a624e2b8205589e961eb02e412687a96eff778f767bdb98f22d"
+    },
+    {
+      "id": "Identity_Sother_e2.0",
+      "kind": "Identity",
+      "partition": "Sother",
+      "epsilon": 2.0,
+      "global_scale": 4.7556291956276056,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.2010040394050238,
+      "mu": 0.4483347403503592,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 234.99057028272526,
+        "uniform512": 1394711.753592936,
+        "mixture512": 6021367.715253485
+      },
+      "public_state_sha256": "a597e7bd85c89bd998f2cad18a8a412e1085aab1e876b95f1153b964d380cc7c"
+    },
+    {
+      "id": "ExactTime_identity_e2.0",
+      "kind": "ExactTime",
+      "partition": "identity",
+      "epsilon": 2.0,
+      "global_scale": 4.755629195627605,
+      "raw_kappa_squared_upper": 0.008887688318194146,
+      "scaled_kappa_squared_upper": 0.20100403940502382,
+      "mu": 0.4483347403503592,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 88.45615826854967,
+        "uniform512": 92.52344524615927,
+        "mixture512": 100.73242183081581
+      },
+      "public_state_sha256": "a45f1979c1f8fe8eb2da8f2f648264ce85dd7f5474b79681ef96f42938223a3b"
+    },
+    {
+      "id": "ExactTime_Sother_e2.0",
+      "kind": "ExactTime",
+      "partition": "Sother",
+      "epsilon": 2.0,
+      "global_scale": 4.755629195627605,
+      "raw_kappa_squared_upper": 0.008887688318194146,
+      "scaled_kappa_squared_upper": 0.20100403940502382,
+      "mu": 0.4483347403503592,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 77.67797185377698,
+        "uniform512": 1394705.6240377747,
+        "mixture512": 6021364.681949052
+      },
+      "public_state_sha256": "636722e4427745c254e103633557fccedcf8cc908b2dc3c1216571f3aaf17c4b"
+    },
+    {
+      "id": "HashTime8_identity_e2.0",
+      "kind": "HashTime8",
+      "partition": "identity",
+      "epsilon": 2.0,
+      "global_scale": 4.755629195627607,
+      "raw_kappa_squared_upper": 0.008887688318194139,
+      "scaled_kappa_squared_upper": 0.20100403940502393,
+      "mu": 0.4483347403503592,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 3196.4870682631827,
+        "uniform512": 57972.02901014745,
+        "mixture512": 210753.52211778832
+      },
+      "public_state_sha256": "78c92d4dac1dbf131cfa9062849098a5872bbce155e1275c15c39910d0c9e774"
+    },
+    {
+      "id": "HashTime8_Sother_e2.0",
+      "kind": "HashTime8",
+      "partition": "Sother",
+      "epsilon": 2.0,
+      "global_scale": 4.755629195627607,
+      "raw_kappa_squared_upper": 0.008887688318194139,
+      "scaled_kappa_squared_upper": 0.20100403940502393,
+      "mu": 0.4483347403503592,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 3163.714857100114,
+        "uniform512": 1394851.7401140726,
+        "mixture512": 6021474.073635478
+      },
+      "public_state_sha256": "a3cd83783c7580e5b001a3f717ff81177227af73578ba25a4a87ee90fc03a73e"
+    },
+    {
+      "id": "HashTime64_identity_e2.0",
+      "kind": "HashTime64",
+      "partition": "identity",
+      "epsilon": 2.0,
+      "global_scale": 4.7556291956276056,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.20100403940502382,
+      "mu": 0.4483347403503592,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 230.6735115156111,
+        "uniform512": 387.3265124851487,
+        "mixture512": 780.476226200342
+      },
+      "public_state_sha256": "ac68a57a12588863f28b2b83063fcae185d48958eb638bbcd1cedd2870567bf2"
+    },
+    {
+      "id": "HashTime64_Sother_e2.0",
+      "kind": "HashTime64",
+      "partition": "Sother",
+      "epsilon": 2.0,
+      "global_scale": 4.7556291956276056,
+      "raw_kappa_squared_upper": 0.008887688318194144,
+      "scaled_kappa_squared_upper": 0.20100403940502382,
+      "mu": 0.4483347403503592,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 196.31742485177938,
+        "uniform512": 1394710.5289612242,
+        "mixture512": 6021367.018306263
+      },
+      "public_state_sha256": "054304171b74ae9f97a5b9cbafd1537f1ae1fcb0feb8f016bf8c55d20cc0337f"
+    },
+    {
+      "id": "HDMM_Gaussian_identity_e2.0",
+      "kind": "HDMM_Gaussian",
+      "partition": "identity",
+      "epsilon": 2.0,
+      "global_scale": 4.755629195627612,
+      "raw_kappa_squared_upper": 0.00888768831819412,
+      "scaled_kappa_squared_upper": 0.2010040394050239,
+      "mu": 0.4483347403503592,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 41.098964315452626,
+        "uniform512": 113.72351114164465,
+        "mixture512": 536.7305957611109
+      },
+      "public_state_sha256": "69bf8a1f349c549f3280b4a8226beaa338626316218968ab0b1a7b6170d44af2"
+    },
+    {
+      "id": "HDMM_Gaussian_Sother_e2.0",
+      "kind": "HDMM_Gaussian",
+      "partition": "Sother",
+      "epsilon": 2.0,
+      "global_scale": 4.755629195627612,
+      "raw_kappa_squared_upper": 0.00888768831819412,
+      "scaled_kappa_squared_upper": 0.2010040394050239,
+      "mu": 0.4483347403503592,
+      "privacy": "epsilon_delta_DP",
+      "calibration": "analytic_Gaussian",
+      "delta": 1e-06,
+      "public_J_mean": {
+        "public128": 36.14045546193799,
+        "uniform512": 1394706.0974141262,
+        "mixture512": 6021364.866888395
+      },
+      "public_state_sha256": "309338f6adb80a80a01927e076ffd3ff9c057fd6079de861f8d96f73877a97ef"
+    },
+    {
+      "id": "HDMM_Laplace_identity_e2.0",
+      "kind": "HDMM_Laplace",
+      "partition": "identity",
+      "epsilon": 2.0,
+      "privacy": "pure_epsilon_DP",
+      "calibration": "unchanged pure-DP Laplace strategy",
+      "delta": 0.0,
+      "public_J_mean": {
+        "public128": 26.621267118982406,
+        "uniform512": 341.50214460102757,
+        "mixture512": 426.5637488910846
+      },
+      "public_state_sha256": "9efe45449c2500facf5c557f8e5c65a0471aa6f0f56bfae9a2256745939f9807"
+    },
+    {
+      "id": "HDMM_Laplace_Sother_e2.0",
+      "kind": "HDMM_Laplace",
+      "partition": "Sother",
+      "epsilon": 2.0,
+      "privacy": "pure_epsilon_DP",
+      "calibration": "unchanged pure-DP Laplace strategy",
+      "delta": 0.0,
+      "public_J_mean": {
+        "public128": 23.410062061342927,
+        "uniform512": 1394718.3985189348,
+        "mixture512": 6021369.169874074
+      },
+      "public_state_sha256": "536def432070d64135b149d40b43c4ba7206eb57d926b1750a25ad9124a8c306"
+    }
+  ],
+  "protocol_sha256": "778cd9922f9b19e657bc34567fb9c6a91c1546722b7cf116c9568b61327073ba",
+  "all_decoders_frozen_before_protected_read": true
+}

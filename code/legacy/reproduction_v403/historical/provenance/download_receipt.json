@@ -1,0 +1,142 @@
+{
+  "host": "aitopatom-0372",
+  "ok": true,
+  "files": [
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/gowalla/loc-gowalla_edges.txt.gz",
+      "expected_sha256": "ac54352b60aca48eb1c63e94e7002808a29fa232b090539a0088b4907c847421",
+      "http_status": 200,
+      "bytes": 6351523,
+      "sha256": "ac54352b60aca48eb1c63e94e7002808a29fa232b090539a0088b4907c847421",
+      "ok": true,
+      "state": "downloaded"
+    },
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/taxi/yellow_tripdata_2023-02.parquet",
+      "expected_sha256": "4809e6aaac64f05a62d16a25d55713be1537ad64fc261e895eaf2d2120fe750a",
+      "http_status": 200,
+      "bytes": 47748012,
+      "sha256": "4809e6aaac64f05a62d16a25d55713be1537ad64fc261e895eaf2d2120fe750a",
+      "ok": true,
+      "state": "downloaded"
+    },
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/taxi/yellow_tripdata_2023-01.parquet",
+      "expected_sha256": "32df6f67578fa86c484a6b5ef23a5281992ff085521082340b0f9e5889e9a572",
+      "http_status": 200,
+      "bytes": 47673370,
+      "sha256": "32df6f67578fa86c484a6b5ef23a5281992ff085521082340b0f9e5889e9a572",
+      "ok": true,
+      "state": "downloaded"
+    },
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/taxi/yellow_tripdata_2023-03.parquet",
+      "expected_sha256": "e7d44943111b007bf0e7084863511886e0db29f862f9a96239383a1f86c6c26e",
+      "http_status": 200,
+      "bytes": 56127762,
+      "sha256": "e7d44943111b007bf0e7084863511886e0db29f862f9a96239383a1f86c6c26e",
+      "ok": true,
+      "state": "downloaded"
+    },
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/taxi/yellow_tripdata_2023-04.parquet",
+      "expected_sha256": "95c01c53c865e06489179bdecce3a59603697a1557c4d5d183c20ae13a144dc6",
+      "http_status": 200,
+      "bytes": 54222699,
+      "sha256": "95c01c53c865e06489179bdecce3a59603697a1557c4d5d183c20ae13a144dc6",
+      "ok": true,
+      "state": "downloaded"
+    },
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/taxi/yellow_tripdata_2023-05.parquet",
+      "expected_sha256": "9bd7d1c557bb9d0413619ba296b4828b884852a70bd07f2230b83f080d9a8591",
+      "http_status": 200,
+      "bytes": 58654627,
+      "sha256": "9bd7d1c557bb9d0413619ba296b4828b884852a70bd07f2230b83f080d9a8591",
+      "ok": true,
+      "state": "downloaded"
+    },
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/taxi/yellow_tripdata_2023-06.parquet",
+      "expected_sha256": "3e60e29b5df45683948b68acbfb503aa459d14162c610622585c6580fdbfc73a",
+      "http_status": 200,
+      "bytes": 54999465,
+      "sha256": "3e60e29b5df45683948b68acbfb503aa459d14162c610622585c6580fdbfc73a",
+      "ok": true,
+      "state": "downloaded"
+    },
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/taxi/yellow_tripdata_2023-07.parquet",
+      "expected_sha256": "98504ae351d920e9e0b61241f5707f90ee1588cfb199c378459234b5035805ab",
+      "http_status": 200,
+      "bytes": 48361828,
+      "sha256": "98504ae351d920e9e0b61241f5707f90ee1588cfb199c378459234b5035805ab",
+      "ok": true,
+      "state": "downloaded"
+    },
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/taxi/yellow_tripdata_2023-08.parquet",
+      "expected_sha256": "84ce36a2f84fa14c12fd976c79a7d4f30c871f1782b08ca7c27bb76ab946e66b",
+      "http_status": 200,
+      "bytes": 48152353,
+      "sha256": "84ce36a2f84fa14c12fd976c79a7d4f30c871f1782b08ca7c27bb76ab946e66b",
+      "ok": true,
+      "state": "downloaded"
+    },
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/taxi/yellow_tripdata_2023-09.parquet",
+      "expected_sha256": "091bf156bea5bb10bd217f5f12375f966f8789349af45d5ee4153e3e1e077a87",
+      "http_status": 200,
+      "bytes": 47895515,
+      "sha256": "091bf156bea5bb10bd217f5f12375f966f8789349af45d5ee4153e3e1e077a87",
+      "ok": true,
+      "state": "downloaded"
+    },
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/taxi/yellow_tripdata_2023-11.parquet",
+      "expected_sha256": "af203de0e73a92d640121f02a34326f25037d62380fc406237c87c2a4231ae58",
+      "http_status": 200,
+      "bytes": 56094653,
+      "sha256": "af203de0e73a92d640121f02a34326f25037d62380fc406237c87c2a4231ae58",
+      "ok": true,
+      "state": "downloaded"
+    },
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/taxi/yellow_tripdata_2023-10.parquet",
+      "expected_sha256": "dc5f069476d350df802ed8120f3b39ec321c34cfa905381e87f608c78ca0c645",
+      "http_status": 200,
+      "bytes": 59009059,
+      "sha256": "dc5f069476d350df802ed8120f3b39ec321c34cfa905381e87f608c78ca0c645",
+      "ok": true,
+      "state": "downloaded"
+    },
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/taxi/yellow_tripdata_2022-01.parquet",
+      "expected_sha256": "797d6f008e67c3e3371b7f957ab97dbc2b38a9fb0ac083cb5eae4b0297b32372",
+      "http_status": 200,
+      "bytes": 38139949,
+      "sha256": "797d6f008e67c3e3371b7f957ab97dbc2b38a9fb0ac083cb5eae4b0297b32372",
+      "ok": true,
+      "state": "downloaded"
+    },
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/taxi/yellow_tripdata_2023-12.parquet",
+      "expected_sha256": "ab4f4db11cb31484747f62eb507c13fcfaff290aaf59c13e6465dea0b1166b9c",
+      "http_status": 200,
+      "bytes": 56804275,
+      "sha256": "ab4f4db11cb31484747f62eb507c13fcfaff290aaf59c13e6465dea0b1166b9c",
+      "ok": true,
+      "state": "downloaded"
+    },
+    {
+      "path": "/home/fuyue_spark2/association_vldb_20261127/work/repro/data/raw/taxi/taxi_zone_lookup.csv",
+      "expected_sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+      "http_status": 200,
+      "bytes": 12331,
+      "sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+      "ok": true,
+      "state": "downloaded"
+    }
+  ],
+  "numerical_execution": false
+}

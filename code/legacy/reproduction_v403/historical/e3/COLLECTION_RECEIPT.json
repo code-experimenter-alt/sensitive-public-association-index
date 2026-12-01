@@ -1,0 +1,29 @@
+{
+  "status": "COLLECTED_ORIGINAL_E3_SMALL_FILES",
+  "runs": [
+    {
+      "case": "TaxiIdentity",
+      "host": "spark-fuyue",
+      "native_dir": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiIdentity",
+      "result_sha256": "6f21a2417959ac534efbce03be33ca3bd074172ce8c419c48f24340ed212a4e2",
+      "file_count": 78,
+      "small_count": 24
+    },
+    {
+      "case": "Zipf4096",
+      "host": "spark-theta",
+      "native_dir": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096",
+      "result_sha256": "f9cbbeb0601748601c8803cf8c9671501a4e736dac9b658e6081d600c2eaa043",
+      "file_count": 78,
+      "small_count": 24
+    },
+    {
+      "case": "TaxiGroup",
+      "host": "spark-ebaf",
+      "native_dir": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup",
+      "result_sha256": "76b1e61dd5721e19bc5ea7be3f373af1aa8b6e737ed08fab5768d08bac5d3f10",
+      "file_count": 78,
+      "small_count": 24
+    }
+  ]
+}

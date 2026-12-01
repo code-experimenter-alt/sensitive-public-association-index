@@ -1,0 +1,1600 @@
+{
+  "status": "COMPLETE_PUBLIC_SCALED_COVERAGE",
+  "expected_cells": 24,
+  "measured_cells": 24,
+  "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+  "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+  "alpha": 0.01,
+  "public_model_scores": [
+    {
+      "id": "HashTime8_identity",
+      "partition": "identity",
+      "public_J": 1892.2288710021687,
+      "J": {
+        "public128": 1862.5885280142152,
+        "uniform512": 4826.622826809575
+      },
+      "groups": 4096,
+      "time_modes": 216,
+      "complete_public_risk_time_modes": 367,
+      "bundles": {
+        "BF": {
+          "path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/bundles/HashTime8_identity/BF_public_zero.npz",
+          "sha256": "7e825d3eb18b91ccaaaee1ebcb15855829784433cbaa20dfe6649c4cad0593a8"
+        },
+        "Generic": {
+          "path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/bundles/HashTime8_identity/Generic_public_zero.npz",
+          "sha256": "324d844e927c64a20dca411c77a16160ca38a9bc9f3cce7421ea0e18cbf567ec"
+        }
+      }
+    },
+    {
+      "id": "HashTime8_Sother",
+      "partition": "Sother",
+      "public_J": 2668.6680163539468,
+      "J": {
+        "public128": 1748.0758782501766,
+        "uniform512": 93807.28968862718
+      },
+      "groups": 9,
+      "time_modes": 216,
+      "complete_public_risk_time_modes": 367,
+      "bundles": {
+        "BF": {
+          "path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/bundles/HashTime8_Sother/BF_public_zero.npz",
+          "sha256": "246f53d7ed0be9337e6a171617ed484a95dfd47101a33914b92a56a9ddb8e8a0"
+        },
+        "Generic": {
+          "path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/bundles/HashTime8_Sother/Generic_public_zero.npz",
+          "sha256": "a6df649b5c90a50e8e20b664c79556efec811d81021b5a20e52934c8ee0580f5"
+        }
+      }
+    }
+  ],
+  "budget_choices": {
+    "TunedBF": [
+      {
+        "budget_bytes": 16777216,
+        "budget_mib": 16.0,
+        "feasible_cells": 16,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 33554432,
+        "budget_mib": 32.0,
+        "feasible_cells": 16,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 67108864,
+        "budget_mib": 64.0,
+        "feasible_cells": 16,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 134217728,
+        "budget_mib": 128.0,
+        "feasible_cells": 16,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 268435456,
+        "budget_mib": 256.0,
+        "feasible_cells": 16,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      }
+    ],
+    "TunedGeneric": [
+      {
+        "budget_bytes": 16777216,
+        "budget_mib": 16.0,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 33554432,
+        "budget_mib": 32.0,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 67108864,
+        "budget_mib": 64.0,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 134217728,
+        "budget_mib": 128.0,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 268435456,
+        "budget_mib": 256.0,
+        "feasible_cells": 8,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__Generic_b8",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 8,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 158220897
+        }
+      }
+    ],
+    "Combined": [
+      {
+        "budget_bytes": 16777216,
+        "budget_mib": 16.0,
+        "feasible_cells": 20,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 33554432,
+        "budget_mib": 32.0,
+        "feasible_cells": 20,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 67108864,
+        "budget_mib": 64.0,
+        "feasible_cells": 20,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 134217728,
+        "budget_mib": 128.0,
+        "feasible_cells": 20,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 268435456,
+        "budget_mib": 256.0,
+        "feasible_cells": 24,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      }
+    ]
+  },
+  "all_charged_thresholds_plus_one": [
+    2194552,
+    2194597,
+    2550836,
+    3091081,
+    3091198,
+    3091287,
+    3105215,
+    3105397,
+    3105531,
+    3309402,
+    3323605,
+    9545425,
+    9545470,
+    9545515,
+    9560736,
+    9560781,
+    158220898,
+    158220943,
+    158220988
+  ],
+  "full_policy_frontiers": {
+    "TunedBF": [
+      {
+        "budget_bytes": 2194552,
+        "budget_mib": 2.0928878784179688,
+        "feasible_cells": 0,
+        "feasible_layouts": [],
+        "selected": null
+      },
+      {
+        "budget_bytes": 2194597,
+        "budget_mib": 2.092930793762207,
+        "feasible_cells": 0,
+        "feasible_layouts": [],
+        "selected": null
+      },
+      {
+        "budget_bytes": 2550836,
+        "budget_mib": 2.432666778564453,
+        "feasible_cells": 0,
+        "feasible_layouts": [],
+        "selected": null
+      },
+      {
+        "budget_bytes": 3091081,
+        "budget_mib": 2.9478845596313477,
+        "feasible_cells": 1,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__BF_cache0_b8",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 8,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 3091080
+        }
+      },
+      {
+        "budget_bytes": 3091198,
+        "budget_mib": 2.947996139526367,
+        "feasible_cells": 2,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__BF_cache0_b8",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 8,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 3091080
+        }
+      },
+      {
+        "budget_bytes": 3091287,
+        "budget_mib": 2.9480810165405273,
+        "feasible_cells": 3,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__BF_cache0_b8",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 8,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 3091080
+        }
+      },
+      {
+        "budget_bytes": 3105215,
+        "budget_mib": 2.9613637924194336,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__BF_cache0_b8",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 8,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 3091080
+        }
+      },
+      {
+        "budget_bytes": 3105397,
+        "budget_mib": 2.9615373611450195,
+        "feasible_cells": 5,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__BF_cache0_b8",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 8,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 3091080
+        }
+      },
+      {
+        "budget_bytes": 3105531,
+        "budget_mib": 2.961665153503418,
+        "feasible_cells": 6,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__BF_cache0_b8",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 8,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 3091080
+        }
+      },
+      {
+        "budget_bytes": 3309402,
+        "budget_mib": 3.1560916900634766,
+        "feasible_cells": 7,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__BF_cache0_b8",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 8,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 3091080
+        }
+      },
+      {
+        "budget_bytes": 3323605,
+        "budget_mib": 3.1696367263793945,
+        "feasible_cells": 8,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__BF_cache0_b8",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 8,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 3091080
+        }
+      },
+      {
+        "budget_bytes": 9545425,
+        "budget_mib": 9.103226661682129,
+        "feasible_cells": 9,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 9545470,
+        "budget_mib": 9.103269577026367,
+        "feasible_cells": 10,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 9545515,
+        "budget_mib": 9.103312492370605,
+        "feasible_cells": 12,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 9560736,
+        "budget_mib": 9.117828369140625,
+        "feasible_cells": 14,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 9560781,
+        "budget_mib": 9.117871284484863,
+        "feasible_cells": 16,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 158220898,
+        "budget_mib": 150.891206741333,
+        "feasible_cells": 16,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 158220943,
+        "budget_mib": 150.89124965667725,
+        "feasible_cells": 16,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 158220988,
+        "budget_mib": 150.89129257202148,
+        "feasible_cells": 16,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      }
+    ],
+    "TunedGeneric": [
+      {
+        "budget_bytes": 2194552,
+        "budget_mib": 2.0928878784179688,
+        "feasible_cells": 2,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 2194597,
+        "budget_mib": 2.092930793762207,
+        "feasible_cells": 3,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 2550836,
+        "budget_mib": 2.432666778564453,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3091081,
+        "budget_mib": 2.9478845596313477,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3091198,
+        "budget_mib": 2.947996139526367,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3091287,
+        "budget_mib": 2.9480810165405273,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3105215,
+        "budget_mib": 2.9613637924194336,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3105397,
+        "budget_mib": 2.9615373611450195,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3105531,
+        "budget_mib": 2.961665153503418,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3309402,
+        "budget_mib": 3.1560916900634766,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3323605,
+        "budget_mib": 3.1696367263793945,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 9545425,
+        "budget_mib": 9.103226661682129,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 9545470,
+        "budget_mib": 9.103269577026367,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 9545515,
+        "budget_mib": 9.103312492370605,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 9560736,
+        "budget_mib": 9.117828369140625,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 9560781,
+        "budget_mib": 9.117871284484863,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 158220898,
+        "budget_mib": 150.891206741333,
+        "feasible_cells": 5,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__Generic_b8",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 8,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 158220897
+        }
+      },
+      {
+        "budget_bytes": 158220943,
+        "budget_mib": 150.89124965667725,
+        "feasible_cells": 6,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__Generic_b8",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 8,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 158220897
+        }
+      },
+      {
+        "budget_bytes": 158220988,
+        "budget_mib": 150.89129257202148,
+        "feasible_cells": 8,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__Generic_b8",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 8,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 158220897
+        }
+      }
+    ],
+    "Combined": [
+      {
+        "budget_bytes": 2194552,
+        "budget_mib": 2.0928878784179688,
+        "feasible_cells": 2,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 2194597,
+        "budget_mib": 2.092930793762207,
+        "feasible_cells": 3,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 2550836,
+        "budget_mib": 2.432666778564453,
+        "feasible_cells": 4,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3091081,
+        "budget_mib": 2.9478845596313477,
+        "feasible_cells": 5,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3091198,
+        "budget_mib": 2.947996139526367,
+        "feasible_cells": 6,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3091287,
+        "budget_mib": 2.9480810165405273,
+        "feasible_cells": 7,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3105215,
+        "budget_mib": 2.9613637924194336,
+        "feasible_cells": 8,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3105397,
+        "budget_mib": 2.9615373611450195,
+        "feasible_cells": 9,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3105531,
+        "budget_mib": 2.961665153503418,
+        "feasible_cells": 10,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3309402,
+        "budget_mib": 3.1560916900634766,
+        "feasible_cells": 11,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 3323605,
+        "budget_mib": 3.1696367263793945,
+        "feasible_cells": 12,
+        "feasible_layouts": [
+          "HashTime8_Sother"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_Sother",
+          "physical_plan_id": "HashTime8_Sother__Generic_b1",
+          "backend": "Generic",
+          "cache": null,
+          "block_rows": 1,
+          "public_J": 2668.6680163539468,
+          "public_J_components": {
+            "public128": 1748.0758782501766,
+            "uniform512": 93807.28968862718
+          },
+          "charged_peak_bytes": 2194551
+        }
+      },
+      {
+        "budget_bytes": 9545425,
+        "budget_mib": 9.103226661682129,
+        "feasible_cells": 13,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 9545470,
+        "budget_mib": 9.103269577026367,
+        "feasible_cells": 14,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 9545515,
+        "budget_mib": 9.103312492370605,
+        "feasible_cells": 16,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 9560736,
+        "budget_mib": 9.117828369140625,
+        "feasible_cells": 18,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 9560781,
+        "budget_mib": 9.117871284484863,
+        "feasible_cells": 20,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 158220898,
+        "budget_mib": 150.891206741333,
+        "feasible_cells": 21,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 158220943,
+        "budget_mib": 150.89124965667725,
+        "feasible_cells": 22,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      },
+      {
+        "budget_bytes": 158220988,
+        "budget_mib": 150.89129257202148,
+        "feasible_cells": 24,
+        "feasible_layouts": [
+          "HashTime8_Sother",
+          "HashTime8_identity"
+        ],
+        "selected": {
+          "measurement_id": "HashTime8_identity",
+          "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+          "backend": "BF",
+          "cache": false,
+          "block_rows": 32,
+          "public_J": 1892.2288710021687,
+          "public_J_components": {
+            "public128": 1862.5885280142152,
+            "uniform512": 4826.622826809575
+          },
+          "charged_peak_bytes": 9545424
+        }
+      }
+    ]
+  },
+  "risk_semantics": "public working-model expectation; not protected-data MSE",
+  "all24_plans_required_for_selection": true,
+  "source_gate_sha256": "c27291723489339b96a8412b24dca208d110215a1950b8cbdc6f646baa90bd28",
+  "strict_charge_less_than_budget": true,
+  "latency_claim": false,
+  "interval_certificate_extended": false,
+  "protected_data_read": false,
+  "elapsed_seconds": 52.02858781814575,
+  "original_absolute_deadline": 1795847389.9161437
+}

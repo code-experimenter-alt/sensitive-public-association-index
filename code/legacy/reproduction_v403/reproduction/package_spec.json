@@ -1,0 +1,270 @@
+{
+  "augmentation": {
+    "array_outputs_policy": "Derived BF prepared bundles, nonzero references, and zero/nonzero worker NPZ outputs remain indexed on their actual node; original public BF and Generic input bundles are mandatory package inputs.",
+    "base_modified": false,
+    "fresh_output_required": true,
+    "full_input_manifest_regenerated": true,
+    "full_package_manifest_regenerated": true,
+    "receipt_reserve_bytes": 65536
+  },
+  "auxiliary_pins": {
+    "e4": {
+      "implicit_pcg.py": "15ce1f7f819cb291f6c43feff6ac7874f32a7399c2ba81e52bd13d6b5a725cac"
+    }
+  },
+  "base_package": {
+    "bytes": 79963270,
+    "directory_name": "reproduction_v401",
+    "files": 505,
+    "manifest_sha256": "bd2d35b836a22a053eac342c8f4ae11b8248246350a7d5f2bb27599e005f8350",
+    "native_check_completed": true
+  },
+  "dependencies": {
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "pyarrow": "22.0.0",
+    "scipy": "1.16.3"
+  },
+  "driver_pins": {
+    "bf-preparation": {
+      "deadline_constant": "ABSOLUTE_DEADLINE",
+      "filename": "bf_preparation_v403.py",
+      "sha256": "5bbb1560423ad0f8c4931acf491c2c4527bb8e4a116a178a0e9dcd030aa8b8a6",
+      "success_status": "COMPLETE_PUBLIC_BF_PREPARATION_COMPARISON"
+    },
+    "covariance": {
+      "deadline_constant": "DEADLINE",
+      "filename": "public_covariance_discrepancy_v402.py",
+      "sha256": "62b94889e760f8a0b2efe8dd75de082b22ef8b7abd5254dd6fc2e7ad13028001",
+      "success_status": "COMPLETE_PUBLIC_MODEL_DISCREPANCY"
+    },
+    "e2": {
+      "deadline_constant": "DEADLINE",
+      "filename": "e2_agm_v401.py",
+      "sha256": "fe75b352028be9de527fd1d7c87367b30b159110faf565112d43907d58d8bd01",
+      "success_status": "COMPLETE"
+    },
+    "e3": {
+      "deadline_constant": "DEADLINE",
+      "filename": "e3_batch_v401.py",
+      "sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "success_status": "COMPLETE"
+    },
+    "e4": {
+      "deadline_constant": "DEADLINE",
+      "filename": "e3_structured_control_v402.py",
+      "sha256": "7a0563e0d780fa99dab5fae54a8e52baff020d187ecccb674b7d3fe3ef4a4cdd",
+      "success_status": "COMPLETE"
+    },
+    "scaled": {
+      "deadline_constant": "ABSOLUTE_DEADLINE",
+      "filename": "scaled_coverage_v402.py",
+      "sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "success_status": "COMPLETE_PUBLIC_SCALED_COVERAGE"
+    }
+  },
+  "execution_source_pins": {
+    "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+    "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+    "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+    "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f",
+    "preprocess_public_freeze.py": "7bc9c2468f6becf6d2796a0dc7fced41908e604b15e3c03c05fec2810654bb01",
+    "public_interval_runtime_guard_draft.py": "bdda04ac16b70e8becb1ff40c35a44ec8722f8d5687963204932fc763054513e",
+    "public_physical_plan_gate_v175.py": "c27291723489339b96a8412b24dca208d110215a1950b8cbdc6f646baa90bd28",
+    "strong_baseline_adapter.py": "5254c87d182a76d58134069951263ed1dd6acd5da1e1af9f98213e1d0f221f24"
+  },
+  "fixed_input_pins": {
+    "results/qs_rpp_public_v47/qs/public_strategy.json": "95d66379546b12096c9ea3aa83d3373cba25aeb7bd0e8c6b3d59a74bbf2616df",
+    "results/qs_rpp_public_v47/rpp/public_strategy.json": "937eb8e16f41363a5d56ca87ac7799232269b18831df0960afef48b9d0fe5d1d",
+    "results/taxi_core_e05_v78/public_design.json": "57f5601ae07ed57ca854a34f95507259a344be767aad62f8dc31ac95821c8eef",
+    "results/taxi_core_e05_v78/public_prior.npz": "040c7724076782816b3968f9846c49cde9157abe3e710798fd55dabd53d1ff7f",
+    "results/taxi_core_e05_v78/queries_1152.json": "2ddaf91c8fc630476dd833bbcf12eb234da31c56a2e5c03663ac7f242eb9bedb",
+    "work/repro/data/processed/taxi_2023_counts.parquet": "e64eda6234fe204a8558f72f099a5ac2be9fbf95fefc1cdc804c021fb412e43a"
+  },
+  "future_derivation": "exactly one deadline numeric literal in a fresh copy; no historical source mutation",
+  "historical_bf_policy_fresh": {
+    "accuracy_recomputed": false,
+    "candidate_count": 240,
+    "driver_filename": "bf_policy_fresh_v403.py",
+    "driver_sha256": "c9ed3ab5434068c3c20a5bcc277f187187a0d150c1ccd5a6d67d2344990b0079",
+    "new_fresh_cells": 27,
+    "original_cohort_summaries": 36,
+    "original_fresh_summaries": 108,
+    "policy_count": 24,
+    "queries": "nine original fixed public batches",
+    "raw_npz_count": 135,
+    "result_sha256": "439d9d30213f2497b822993871913046096a5df869716c6e502661a9d8078646",
+    "standalone_future_replay_implemented": false,
+    "status": "COMPLETE_240_PLAN_POLICY_AND_FRESH_QUALIFICATION"
+  },
+  "historical_deadline": "1795847389.9161437",
+  "historical_gowalla_runs": [
+    {
+      "label": "uniform_keys",
+      "protocol_sha256": "da66610294a7a1250ca7b53905ef811943cff4b7f38dfec22bd128b1d47364b9",
+      "public_design_sha256": "4f29892a6070c2246897729c1afb6101bd9b699ac89e7697291427a06884a66d",
+      "relative_directory": "results/collected_v97/fy-compute/results/gowalla_full_v71",
+      "result_sha256": "bfba1d4466989dc56e56a8a76feb494ef44ba870270016837de5a2860620f2ea"
+    },
+    {
+      "label": "graph_weighted_keys",
+      "protocol_sha256": "05550ffc83fcc305340e50ea72f394b312087619373ec05505d175d64251aaac",
+      "public_design_sha256": "01316f147b795ca567cb8df818c8a72b96216e7910cea4b5ace63f3a3cc1c512",
+      "relative_directory": "results/collected_v97/fy-compute/results/gowalla_full_v84",
+      "result_sha256": "6cd9c8292b05eadc673822a76b336e1f0fc349b92c37c93908f4c86ce108935e"
+    }
+  ],
+  "historical_record_archive": {
+    "archive": "historical_v403_records.zip",
+    "base_historical_files_unchanged": true,
+    "check_streams_every_member": true,
+    "compression": "lossless ZIP_DEFLATED",
+    "logical_prefixes": [
+      "historical/bf_preparation/",
+      "historical/bf_policy_fresh/",
+      "historical/final_revision_sources/"
+    ],
+    "maximum_expanded_bytes": 67108864,
+    "maximum_members": 4096,
+    "member_manifest": "historical_v403_records_manifest.json",
+    "native_record_bytes_changed": false,
+    "recovery_command": "extract-history",
+    "recovery_path": "fresh OUT/history plus original logical member path",
+    "required_final_plot_source_files": 5,
+    "required_result_sha256s": [
+      "83251f9c93ea3743775352062015e43885814794172370087139b5a34e655e21",
+      "439d9d30213f2497b822993871913046096a5df869716c6e502661a9d8078646"
+    ],
+    "scientific_inputs_changed": false
+  },
+  "historical_taxi_source_pins": {
+    "results/fresh_batches_r221/fresh_queries.json": "f774cde7642f06705d15f4da5247ef85b19d3c846f9b2e8ffcaebd28dc0400ed",
+    "results/fresh_batches_r221/fresh_service.json": "7537774e557aef3145aebc319b8dc76596dacacce985d9e56342c7b4057d6459",
+    "results/fresh_batches_r221/protocol.json": "888841562791e0f620dbb1498a8060316321d8ccd4e86289d35f3fb00e3d6fcb",
+    "results/fresh_batches_r221/public_design.json": "9fedee5d9985ca2ced87a82dd57df30895db68022bb36ebf68d442e515df7043",
+    "results/fresh_batches_r221/result.json": "1f4ff2f531208ef04d0813830ab1dab9614910816a41e7a50b2edc2f033fc042",
+    "results/fresh_batches_r221/selected_before_queries.json": "f79f4dd7a962c84a326ac0aa4300be63b32a79e58bf74a55176fb70b06e5a2c7",
+    "results/hdmm_common_e0p5_v89/result.json": "bf3ebef7ba3f71a5e61c4833ca162d84f38e4f082d29d90c15d61a5ea51d81ea",
+    "results/joint_plan_latency_r234/timing.json": "08c520fa976488a6518b5d7c79ff81c697c44b82aa33c1e5f488b99acc2852ba",
+    "results/physical_plan_v175/measurements.json": "1a62b64f7086ec3c39909b0f7c1793e76b9bf0e65f67ef45e816f89c4ffbc1fc",
+    "results/taxi_core_e05_v78/result.json": "541533fc2e716c9765ba3c0a2afaac5a9e9e771e5443854fef33c9731ee9d563"
+  },
+  "kind": "assembly_specification_not_completed_manifest",
+  "known_raw_public_covariance_result_sha256": "c32602d98de843422a1cc3609bcd8963ef0d9b1b7064c4a8308d3ea7367dbf04",
+  "maximum_extracted_bytes": 104857600,
+  "metadata_resolved_inputs": {
+    "bf_preparation": {
+      "archive": "results/physical_plan_v175/original_public_bundles.zip",
+      "archive_manifest": "results/physical_plan_v175/original_public_bundles_manifest.json",
+      "backend_filenames": [
+        "BF_public_zero.npz",
+        "Generic_public_zero.npz"
+      ],
+      "check_streams_every_member": true,
+      "copied_runtime_files": 9,
+      "expected_original_bundles": 24,
+      "extracted_runtime_files": 24,
+      "historical_plan_rows": 144,
+      "layout_count": 12,
+      "local_cap_seconds": 570,
+      "maximum_expanded_bytes": 41943040,
+      "measurements": "results/physical_plan_v175/measurements.json",
+      "measurements_sha256": "1a62b64f7086ec3c39909b0f7c1793e76b9bf0e65f67ef45e816f89c4ffbc1fc",
+      "prepared_state_copies_required": false,
+      "runtime_input_file_count": 33,
+      "runtime_source_count": 8,
+      "scopes": [
+        "hdmm_laplace",
+        "all12"
+      ],
+      "source_pin_field": "input_bundle_sha256",
+      "storage": "one lossless ZIP_DEFLATED archive with all24 original members",
+      "worker_cap_seconds": 45
+    },
+    "hdmm": {
+      "candidate_fields": [
+        "epsilon",
+        "time_state_file",
+        "time_state_sha256"
+      ],
+      "directory_pattern": "results/hdmm_common*_v89",
+      "epsilon_values": [
+        0.1,
+        0.25,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "expected_time_states": 10,
+      "mechanisms": [
+        "gaussian",
+        "laplace"
+      ],
+      "metadata": "public_design.json"
+    },
+    "qs_rpp": {
+      "array_file": "public_strategy.npz",
+      "array_sha_field": "export_sha256",
+      "metadata_file": "public_strategy.json",
+      "modes": [
+        "qs",
+        "rpp"
+      ]
+    }
+  },
+  "native_artifact_index": {
+    "invented_native_paths_allowed": false,
+    "regeneration_modes": [
+      "supported_wrapper_command",
+      "historical_record_only"
+    ],
+    "required_fields": [
+      "experiment",
+      "run_id",
+      "case_or_mode",
+      "role",
+      "host",
+      "absolute_path",
+      "size_bytes",
+      "sha256",
+      "original_driver_sha256",
+      "original_protocol_or_receipt_sha256",
+      "packaged_report",
+      "regeneration"
+    ],
+    "unknown_hashes_allowed": false
+  },
+  "not_implemented": [
+    "e5 future replay",
+    "historical Taxi fresh-service replay",
+    "strategy refitting",
+    "automatic retry",
+    "download of retained native artifacts"
+  ],
+  "post_extraction_receipt": "DELIVERY_RECEIPT.json",
+  "required_generated_files": [
+    "inputs/input_manifest.json",
+    "node_artifacts.json",
+    "PACKAGE_MANIFEST.json",
+    "historical_v403_records.zip",
+    "historical_v403_records_manifest.json"
+  ],
+  "required_payload_directories": [
+    "reproduction",
+    "drivers",
+    "inputs",
+    "historical"
+  ],
+  "schema_version": 1,
+  "scientific_execution_in_preparing_this_specification": false,
+  "wrapper_commands": [
+    "check",
+    "extract-history",
+    "e2",
+    "e3",
+    "e4",
+    "scaled",
+    "covariance",
+    "bf-preparation"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "alpha": 0.01,
+  "rows": [
+    {
+      "id": "HashTime8_identity",
+      "partition": "identity",
+      "J_alpha": 1892.2288710021687,
+      "J": {
+        "public128": 1862.5885280142152,
+        "uniform512": 4826.622826809575
+      }
+    },
+    {
+      "id": "HashTime8_Sother",
+      "partition": "Sother",
+      "J_alpha": 2668.6680163539468,
+      "J": {
+        "public128": 1748.0758782501766,
+        "uniform512": 93807.28968862718
+      }
+    }
+  ],
+  "meaning": "working-model mean risk, not protected-data MSE",
+  "full_right_time_basis_including_null_modes": true,
+  "public_queries_sha256": "5ac0cc9c4499a0521440a84ea06baddf61f9210c94d84d9e6f9df9464f5d1ac0",
+  "public_inputs_sha256": "a738b40eb994b5f8ba489182d6d3362cbf2d487006adabc83e0ea6736e127c33"
+}

@@ -1,0 +1,580 @@
+{
+  "case": "Zipf4096",
+  "host": "spark-theta",
+  "native_dir": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096",
+  "result_sha256": "f9cbbeb0601748601c8803cf8c9671501a4e736dac9b658e6081d600c2eaa043",
+  "files": [
+    {
+      "relative_path": "agreement_q128.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/agreement_q128.json",
+      "size_bytes": 2125,
+      "sha256": "22f48734381702af85c1b0b8c5f68fa6fe0a55c40b6463b52d02e0cfa3b03969",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "agreement_q2048.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/agreement_q2048.json",
+      "size_bytes": 2138,
+      "sha256": "735990eba82ac4d8dc906e4a2c240affb8b6919c4d5cd090b588409d327b1f4c",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "agreement_q512.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/agreement_q512.json",
+      "size_bytes": 2127,
+      "sha256": "c20d57a593497356262a42415504cf6b6e095d28c39f02482ecfaf4d44791b9f",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q128__answers.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q128__answers.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q128__answers.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q128__answers.out",
+      "size_bytes": 112,
+      "sha256": "26de22e55ea33051fbc2fd01db9ae03d19d5c26777484a874fb5d87cffd9aa6e",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q128__contrasts.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q128__contrasts.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q128__contrasts.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q128__contrasts.out",
+      "size_bytes": 114,
+      "sha256": "a705955b1cbc4826efe1dbf47308cc9b969531dfac76133c7805bf600dbaf014",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q128__covariance.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q128__covariance.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q128__covariance.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q128__covariance.out",
+      "size_bytes": 114,
+      "sha256": "836631a5aa6904e74f797e38905524c8bd94436adca710eed29f5c55d8ebc5b9",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q2048__answers.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q2048__answers.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q2048__answers.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q2048__answers.out",
+      "size_bytes": 112,
+      "sha256": "ed4bd33d78e5ffeb7d534950cdbe1039dee03e9b1c08d80ae4c70d38af6958e0",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q2048__contrasts.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q2048__contrasts.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q2048__contrasts.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q2048__contrasts.out",
+      "size_bytes": 114,
+      "sha256": "a813d94aac0f700ceca294f5fc70af9995eeee6ff59c95eb5ac93878da31737a",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q2048__covariance.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q2048__covariance.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q2048__covariance.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q2048__covariance.out",
+      "size_bytes": 113,
+      "sha256": "370061d3a83859f91f075bae9b0b875e9a86941b2611666074f18dc8898e26cc",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q512__answers.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q512__answers.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q512__answers.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q512__answers.out",
+      "size_bytes": 112,
+      "sha256": "a9a60a16c37375c1a683503c06ec83257d4d52513ae61e19ad0255a5d9ca4d41",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q512__contrasts.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q512__contrasts.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q512__contrasts.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q512__contrasts.out",
+      "size_bytes": 113,
+      "sha256": "5ba70efcb3743cfec50938fbee0ba44dce6116b137d77a3bbc691b566693c8ec",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q512__covariance.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q512__covariance.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__BF__q512__covariance.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__BF__q512__covariance.out",
+      "size_bytes": 113,
+      "sha256": "c2279c6e1ed79b6463b208b03a944de8e61cbda96cbb3cacbbfdd9a31ca080ae",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q128__answers.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q128__answers.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q128__answers.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q128__answers.out",
+      "size_bytes": 118,
+      "sha256": "21b51ce182231ce2be22c4971b2adedc2c2c4a0666a4b087638f41e2d035ccc3",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q128__contrasts.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q128__contrasts.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q128__contrasts.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q128__contrasts.out",
+      "size_bytes": 119,
+      "sha256": "b1e9c4f9594b7b2e6009b190a5a953ebac48b147633539ee9447418a8d77b8fb",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q128__covariance.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q128__covariance.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q128__covariance.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q128__covariance.out",
+      "size_bytes": 119,
+      "sha256": "84828b303a6940ebc00f40e9760c80f0216302d386fa36b2c7b964e97381af35",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q2048__answers.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q2048__answers.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q2048__answers.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q2048__answers.out",
+      "size_bytes": 118,
+      "sha256": "2726d0b291d89408c6600017e82af8dd631e9895a0159092b4b803ee0f9eacf5",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q2048__contrasts.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q2048__contrasts.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q2048__contrasts.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q2048__contrasts.out",
+      "size_bytes": 118,
+      "sha256": "8c152b198a31e2094500e193ed61a35cc4ceccbe8f382f862af648a7632d0b06",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q2048__covariance.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q2048__covariance.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q2048__covariance.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q2048__covariance.out",
+      "size_bytes": 118,
+      "sha256": "b1d56376a558d44c357efca4d35295542475e468b916ab9dff736d76037e32e8",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q512__answers.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q512__answers.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q512__answers.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q512__answers.out",
+      "size_bytes": 118,
+      "sha256": "c8c922a41c887776ea43d057fa698561cc03fb3b041c8e4bf6009cf3705cf4ca",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q512__contrasts.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q512__contrasts.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q512__contrasts.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q512__contrasts.out",
+      "size_bytes": 118,
+      "sha256": "b595d8728936b5c6ada728624e4526fcf17ca384b8679d0f07433d014ddb4b8d",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q512__covariance.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q512__covariance.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "logs/Zipf4096__Generic__q512__covariance.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/logs/Zipf4096__Generic__q512__covariance.out",
+      "size_bytes": 118,
+      "sha256": "1e772ce0b24b8845fb47a2aef956edbcae8cf8697c3bcae373efa314834000aa",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "protocol.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/protocol.json",
+      "size_bytes": 2259,
+      "sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "result.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/result.json",
+      "size_bytes": 76842,
+      "sha256": "f9cbbeb0601748601c8803cf8c9671501a4e736dac9b658e6081d600c2eaa043",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q128__answers.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q128__answers.json",
+      "size_bytes": 3526,
+      "sha256": "d138bacf58587b189829becb3057986f16b4b02ec1b31e056877d36ffc61d0f0",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q128__answers.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q128__answers.npz",
+      "size_bytes": 9734,
+      "sha256": "4cc4ad4421cd2538c18118ff77b0868d5c6036d8d7df84c513d188202ad3d58e",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q128__contrasts.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q128__contrasts.json",
+      "size_bytes": 3640,
+      "sha256": "5b8b04de3c2209e8b8288e8789d1789d49c7154e28206e91cd7fde901575b166",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q128__contrasts.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q128__contrasts.npz",
+      "size_bytes": 11132,
+      "sha256": "855a61082a07f16e03ddccc73854fd6663caf35c3fd4504a751b5ad978921d86",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q128__covariance.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q128__covariance.json",
+      "size_bytes": 3574,
+      "sha256": "083fb2d3606d18496e51c99d3bfaf1b2a6d98dbe3a646bef158beb2a3487ec72",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q128__covariance.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q128__covariance.npz",
+      "size_bytes": 141058,
+      "sha256": "56ee24c08db7af4e9f1ea5a59d29359fed61285c5d91952527f77ad67e3dba0d",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q2048__answers.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q2048__answers.json",
+      "size_bytes": 3521,
+      "sha256": "ed4be3c54194eac3ff562dbf6faa6e182be9bcf294cfb1b26fba1444c5753ce6",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q2048__answers.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q2048__answers.npz",
+      "size_bytes": 147974,
+      "sha256": "2e4ae2142550bda88ba6f8bac2cf2240a12df78977c14763ac47c79fadef1a67",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q2048__contrasts.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q2048__contrasts.json",
+      "size_bytes": 3636,
+      "sha256": "c5f1ef6bae5f7f0b25733de607bf71bdd5db7e9b37ae2efa9ab7960bd3ef986f",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q2048__contrasts.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q2048__contrasts.npz",
+      "size_bytes": 149372,
+      "sha256": "c4b2091b2d2f97ef805e1826be66956e6f7d23d45f4e9d6851f22b6c51cf45cb",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q2048__covariance.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q2048__covariance.json",
+      "size_bytes": 3569,
+      "sha256": "a8e23e044435b1a064d7a80d5fc70ca29899085cef3deed1c722a35e3d76825a",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q2048__covariance.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q2048__covariance.npz",
+      "size_bytes": 33702658,
+      "sha256": "05b1454887e538f7c7d7be0f6ae10fea9137916d6e99473d7a3bd3a5de2d58bf",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q512__answers.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q512__answers.json",
+      "size_bytes": 3521,
+      "sha256": "3b51765a92e5ce64bc7973ff934d6fe711fbaef67df073b3c13542e66064e1e4",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q512__answers.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q512__answers.npz",
+      "size_bytes": 37382,
+      "sha256": "2bb850eb72b69ee7a9122b80a2be1a8372aef087d48400193976deff2cacfc2f",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q512__contrasts.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q512__contrasts.json",
+      "size_bytes": 3636,
+      "sha256": "861b238653df810c48332da31a5e5572cce4a09882a90fa9f06bdd8ae3c11814",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q512__contrasts.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q512__contrasts.npz",
+      "size_bytes": 38780,
+      "sha256": "ebc6934ed9f73ad5fa9d9006a989d421d9cd7adc4bd1baa660e57d890d47e7f7",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q512__covariance.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q512__covariance.json",
+      "size_bytes": 3569,
+      "sha256": "a28952b3845b35c59f8ad3a21cfe8d41979276bf392960f3dec1ab6e5e65d87e",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__BF__q512__covariance.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__BF__q512__covariance.npz",
+      "size_bytes": 2134786,
+      "sha256": "bf3d8d6cd1cf94144141a40048c8a35865d7fbf811bf6e2f5152a9678d0aa75f",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q128__answers.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q128__answers.json",
+      "size_bytes": 3541,
+      "sha256": "abb68607ab04d47deda29e2b96dffeca05b3f996613fa10ac7b6e9255121bf73",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q128__answers.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q128__answers.npz",
+      "size_bytes": 9734,
+      "sha256": "5d4d0c6560c3b9db290fd5a2cfe3a4bfde36e04199bfc46e122db998acc6aab8",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q128__contrasts.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q128__contrasts.json",
+      "size_bytes": 3644,
+      "sha256": "8ed05a1e94a6b96dff8205df5879b495a379b54e9aa0fa171b0a85cbd934bfa1",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q128__contrasts.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q128__contrasts.npz",
+      "size_bytes": 11132,
+      "sha256": "317c82b438ccb77a6a0b809ca69ab1ec9972415c34ad9c7a0b933e1c7c54c91e",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q128__covariance.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q128__covariance.json",
+      "size_bytes": 3579,
+      "sha256": "62e7c193248cc5fe0d880da5cf42046e5eee7b64abc627fe5e4839a04b44d3b0",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q128__covariance.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q128__covariance.npz",
+      "size_bytes": 141058,
+      "sha256": "d17e66b1e38330ac45e43ff6ce124c068082930e67180c834e5a39f1268c1666",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q2048__answers.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q2048__answers.json",
+      "size_bytes": 3530,
+      "sha256": "e2bc7fdb23f5429708eb43002f0eabce5cb85d5d355eeddff6837a0d0914dc31",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q2048__answers.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q2048__answers.npz",
+      "size_bytes": 147974,
+      "sha256": "d4c34da1b299259612976c7791fdffb5721a550e6dcc322ea98b1e96aba49fd7",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q2048__contrasts.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q2048__contrasts.json",
+      "size_bytes": 3633,
+      "sha256": "c2c5fc5a87a68dff673ea5ec9ce02606dcdae7497e242c57b85ced949d79420a",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q2048__contrasts.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q2048__contrasts.npz",
+      "size_bytes": 149372,
+      "sha256": "dd4082a1f0809d411923a5e14eaa9d60425b178b66b48aad3043527f1a5587cf",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q2048__covariance.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q2048__covariance.json",
+      "size_bytes": 3578,
+      "sha256": "54fb5480c4d2bed4a1f160d1fb25b5321b13dff513ea1c07f90f8b0560910b6a",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q2048__covariance.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q2048__covariance.npz",
+      "size_bytes": 33702658,
+      "sha256": "d9239ec0772a993ee2b19f836b603b48f40bd76d2686eee8fb08c6d437ad3f1f",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q512__answers.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q512__answers.json",
+      "size_bytes": 3530,
+      "sha256": "709b96f1560cd6c6016b6863eef4d0518665f044f8c9cc2e1a699115c82e4f81",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q512__answers.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q512__answers.npz",
+      "size_bytes": 37382,
+      "sha256": "fc4aead133a32b22de94caa3cef2eb7e9295fc45c69b8b57a59d292f159462c1",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q512__contrasts.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q512__contrasts.json",
+      "size_bytes": 3636,
+      "sha256": "35aae21e914350afaa30c02b39120f950759625f5214ebc08e4b9f08ebaee6e7",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q512__contrasts.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q512__contrasts.npz",
+      "size_bytes": 38780,
+      "sha256": "a94be799095da0ab77ff4e5811b56b05e0b85829d2c6f132af94a91d9feddf17",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q512__covariance.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q512__covariance.json",
+      "size_bytes": 3570,
+      "sha256": "d35d93e5cf8c305bdc1b4b5b1e813420d10fc2c01fdfb39886f540ad1e6bf5fc",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "results/Zipf4096__Generic__q512__covariance.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/results/Zipf4096__Generic__q512__covariance.npz",
+      "size_bytes": 2134786,
+      "sha256": "5409306d26ac1b66abefaef1896bcb69735aa47db8df61f2ece389189ff86992",
+      "host": "spark-theta"
+    },
+    {
+      "relative_path": "status.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096/status.json",
+      "size_bytes": 83,
+      "sha256": "30245f506d2846efb398261dd024bb12796c7e554a77c78a6c6ee23f7a80f442",
+      "host": "spark-theta"
+    }
+  ],
+  "packaged_small_files": [
+    "agreement_q128.json",
+    "agreement_q2048.json",
+    "agreement_q512.json",
+    "protocol.json",
+    "result.json",
+    "results/Zipf4096__BF__q128__answers.json",
+    "results/Zipf4096__BF__q128__contrasts.json",
+    "results/Zipf4096__BF__q128__covariance.json",
+    "results/Zipf4096__BF__q2048__answers.json",
+    "results/Zipf4096__BF__q2048__contrasts.json",
+    "results/Zipf4096__BF__q2048__covariance.json",
+    "results/Zipf4096__BF__q512__answers.json",
+    "results/Zipf4096__BF__q512__contrasts.json",
+    "results/Zipf4096__BF__q512__covariance.json",
+    "results/Zipf4096__Generic__q128__answers.json",
+    "results/Zipf4096__Generic__q128__contrasts.json",
+    "results/Zipf4096__Generic__q128__covariance.json",
+    "results/Zipf4096__Generic__q2048__answers.json",
+    "results/Zipf4096__Generic__q2048__contrasts.json",
+    "results/Zipf4096__Generic__q2048__covariance.json",
+    "results/Zipf4096__Generic__q512__answers.json",
+    "results/Zipf4096__Generic__q512__contrasts.json",
+    "results/Zipf4096__Generic__q512__covariance.json",
+    "status.json"
+  ]
+}

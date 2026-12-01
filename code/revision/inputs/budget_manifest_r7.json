@@ -1,0 +1,86 @@
+{
+  "root": "/home/fuyuespark/association_vldb_20261127",
+  "pcg": "/home/fuyuespark/association_vldb_20261127/work/revision_web_r2_20261128/drivers/pcg_budget_r7/implicit_pcg_r7.py",
+  "out": "/home/fuyuespark/association_vldb_20261127/work/revision_web_r2_20261128/results/pcg_budget_r7",
+  "host": "aitopatom-ff7e",
+  "cpus": [
+    18,
+    19
+  ],
+  "runtime": {
+    "python": [
+      3,
+      12,
+      3
+    ],
+    "numpy": "2.3.5",
+    "machine": "aarch64"
+  },
+  "source_pins": {
+    "/home/fuyuespark/association_vldb_20261127/work/repro/src/basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+    "/home/fuyuespark/association_vldb_20261127/work/repro/src/e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+    "/home/fuyuespark/association_vldb_20261127/work/repro/src/public_interval_runtime_guard_draft.py": "bdda04ac16b70e8becb1ff40c35a44ec8722f8d5687963204932fc763054513e",
+    "/home/fuyuespark/association_vldb_20261127/work/repro/src/core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+    "/home/fuyuespark/association_vldb_20261127/work/repro/src/legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f",
+    "/home/fuyuespark/association_vldb_20261127/work/repro/src/public_physical_plan_gate_v175.py": "c27291723489339b96a8412b24dca208d110215a1950b8cbdc6f646baa90bd28",
+    "/home/fuyuespark/association_vldb_20261127/work/repro/src/preprocess_public_freeze.py": "7bc9c2468f6becf6d2796a0dc7fced41908e604b15e3c03c05fec2810654bb01"
+  },
+  "historical_measurements": {
+    "zipf": {
+      "path": "/home/fuyuespark/association_vldb_20261127/work/revision_web_r2_20261128/inputs/pcg_budget_r5/zipf_measurements.json",
+      "sha256": "05b7f044c3c0202e49e6d8ee544926990fb4a85cbfd85fcf6620e2b9d834c862"
+    },
+    "taxi": {
+      "path": "/home/fuyuespark/association_vldb_20261127/work/revision_web_r2_20261128/inputs/pcg_budget_r5/taxi_measurements.json",
+      "sha256": "1a62b64f7086ec3c39909b0f7c1793e76b9bf0e65f67ef45e816f89c4ffbc1fc"
+    }
+  },
+  "layouts": [
+    {
+      "dataset": "zipf",
+      "id": "HashTime8_identity",
+      "N": 4096,
+      "bundle": {
+        "path": "/home/fuyuespark/association_vldb_20261127/work/revision_web_r2_20261128/inputs/pcg_budget_r5/Zipf_identity_public_zero.npz",
+        "sha256": "7e825d3eb18b91ccaaaee1ebcb15855829784433cbaa20dfe6649c4cad0593a8"
+      }
+    },
+    {
+      "dataset": "zipf",
+      "id": "HashTime8_Sother",
+      "N": 4096,
+      "bundle": {
+        "path": "/home/fuyuespark/association_vldb_20261127/work/revision_web_r2_20261128/inputs/pcg_budget_r5/Zipf_Sother_public_zero.npz",
+        "sha256": "246f53d7ed0be9337e6a171617ed484a95dfd47101a33914b92a56a9ddb8e8a0"
+      }
+    },
+    {
+      "dataset": "taxi",
+      "id": "HDMM_laplace_identity",
+      "N": 266,
+      "bundle": {
+        "path": "/home/fuyuespark/association_vldb_20261127/work/revision_web_r2_20261128/inputs/pcg_budget_r5/Taxi_HDMM_laplace_identity_public_zero.npz",
+        "sha256": "5dadc4da7fad1a69a1a38a91a73512aecbe33e1da0e035f9327d327bff93c0ac"
+      }
+    }
+  ],
+  "historical_runtime_evidence": {
+    "historical_python": "unknown; no independent exact launch-version record",
+    "historical_numpy": "verified separately in each pinned historical measurement runtime_guard",
+    "current_runtime": "fresh worker records executable, Python version, numpy version and import path",
+    "comparison_scope": "Historical curves kept separate. Direct same-runtime comparisons use paired_nonzero_choices.",
+    "bf_reference_scope": "original v175 two-cache by four-block family; not all later 240 physical plans"
+  },
+  "original_pcg": "/home/fuyuespark/association_vldb_20261127/work/revision_web_r2_20261128/drivers/implicit_pcg.py",
+  "factor_qualification": {
+    "result": {
+      "path": "/home/fuyuespark/association_vldb_20261127/work/revision_web_r2_20261128/results/pcg_qualification_r7/result.json",
+      "sha256": "2115a771f0d1e76fc988047084186202e2010d2eff1560fddcac50f5b4fef36f"
+    },
+    "protocol": {
+      "path": "/home/fuyuespark/association_vldb_20261127/work/revision_web_r2_20261128/results/pcg_qualification_r7/protocol.json",
+      "sha256": "08729f932cc4a895d867622a36103486c708d93059577b2ee607111446b29d45"
+    }
+  },
+  "version_scope": "New R7 factor and budget family, at most 1800 seconds from first supervisor start; original 12-hour global deadline unchanged. Prior R5/R5b/R6 failures retained."
+}

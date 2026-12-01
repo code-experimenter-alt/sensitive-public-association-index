@@ -1,0 +1,342 @@
+{
+  "status": "PUBLIC_DECODER_FROZEN",
+  "private_data_read": false,
+  "method": "RP+-general-I-P-public-S+other",
+  "domain": [
+    266,
+    368
+  ],
+  "groups": 9,
+  "latent_dimension": 2944,
+  "export_json_sha256": "937eb8e16f41363a5d56ca87ac7799232269b18831df0960afef48b9d0fe5d1d",
+  "export_npz_sha256": "76ebb0b944dd9b9f176df1ac62badb2a0042f3fd3a1c88a682c2f62f83907fe0",
+  "source_pins": {
+    "hdmm": {
+      "commit": "5aa9df93a46eb0bfd6fdbd6c0cf3df83a84c16bd",
+      "path": "/home/fuyue_spark2/association_vldb_20261127/inputs/vendors/hdmm"
+    },
+    "qs": {
+      "commit": "221015545135c162b79dc850e842d65824b54dd7",
+      "path": "/home/fuyue_spark2/association_vldb_20261127/inputs/vendors/qs"
+    },
+    "rpplus": {
+      "commit": "ff021b7711a19ec08d9cd623f0785466e820d44f",
+      "path": "/home/fuyue_spark2/association_vldb_20261127/inputs/vendors/rpplus"
+    }
+  },
+  "public_provenance": {
+    "status": "PUBLIC_PROTOCOL_FROZEN",
+    "mode": "rpp",
+    "calibration": "Analytic Gaussian privacy profile for the entire whitened release",
+    "calibrations": [
+      {
+        "epsilon": 0.1,
+        "delta": 1e-06,
+        "mu": 0.027544650241072617,
+        "rho_intrinsic": 0.0003793538784515109,
+        "profile_mpmath_90digits": "0.00000099999999841277328375422288464398453498908206838907152328995469854964779313752419712287282",
+        "bisection_lower": 0.027544650243827087,
+        "bisection_upper": 0.02754465024382709,
+        "relative_safety_margin": 1e-10
+      },
+      {
+        "epsilon": 0.25,
+        "delta": 1e-06,
+        "mu": 0.06489371053953982,
+        "rho_intrinsic": 0.002105596833794791,
+        "profile_mpmath_90digits": "0.000000999999998244399001440760814129884320366160741722450900785388758900589930113940732097330403",
+        "bisection_lower": 0.06489371054602922,
+        "bisection_upper": 0.06489371054602923,
+        "relative_safety_margin": 1e-10
+      },
+      {
+        "epsilon": 0.5,
+        "delta": 1e-06,
+        "mu": 0.12410614901811769,
+        "rho_intrinsic": 0.007701168112053617,
+        "profile_mpmath_90digits": "0.0000009999999981039403484872472209134516054241607643632890930910642364205995568371022884664684",
+        "bisection_lower": 0.12410614903052831,
+        "bisection_upper": 0.12410614903052833,
+        "relative_safety_margin": 1e-10
+      },
+      {
+        "epsilon": 1.0,
+        "delta": 1e-06,
+        "mu": 0.236704380639765,
+        "rho_intrinsic": 0.02801448190702738,
+        "profile_mpmath_90digits": "0.000000999999997941257797113480990433160480100940699547717155479537113800640373060946861765947295",
+        "bisection_lower": 0.23670438066343547,
+        "bisection_upper": 0.2367043806634355,
+        "relative_safety_margin": 1e-10
+      },
+      {
+        "epsilon": 2.0,
+        "delta": 1e-06,
+        "mu": 0.4483347403503592,
+        "rho_intrinsic": 0.100502019702512,
+        "profile_mpmath_90digits": "0.000000999999997737207081230607177249114058657855564019570841933545772635173642039830102006212277",
+        "bisection_lower": 0.4483347403951927,
+        "bisection_upper": 0.4483347403951928,
+        "relative_safety_margin": 1e-10
+      }
+    ],
+    "source_sha256": {
+      "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+      "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f",
+      "strong_baseline_adapter.py": "5254c87d182a76d58134069951263ed1dd6acd5da1e1af9f98213e1d0f221f24"
+    },
+    "driver_sha256": "fe75b352028be9de527fd1d7c87367b30b159110faf565112d43907d58d8bd01",
+    "prior_sha256": "040c7724076782816b3968f9846c49cde9157abe3e710798fd55dabd53d1ff7f",
+    "query_sha256": "2ddaf91c8fc630476dd833bbcf12eb234da31c56a2e5c03663ac7f242eb9bedb",
+    "counts_sha256": "e64eda6234fe204a8558f72f099a5ac2be9fbf95fefc1cdc804c021fb412e43a",
+    "epsilon_grid": [
+      0.1,
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "query_counts": {
+      "public128": 128,
+      "uniform512": 512,
+      "mixture512": 512
+    },
+    "selection": "Fixed previously public strategies; no protected-error selection or strategy reoptimization",
+    "deadline_epoch": 1795847389.9161437,
+    "host": "aitopatom-0372",
+    "cpu": 19,
+    "threads": 1
+  },
+  "public_strategy_fit_seconds": 1.5410729669965804,
+  "calibration_seconds": 0.005423023831099272,
+  "public_factor_seconds": 0.48263407009653747,
+  "public_query_weights_seconds": 1.2014948560390621,
+  "public_prepare_seconds": 1.7092971329111606,
+  "epsilon": 1.0,
+  "delta": 1e-06,
+  "rho": 0.02801448190702738,
+  "log_one_over_delta_upper": 13.815510557964275,
+  "kappa_squared_lower": 1.9999999999999956,
+  "kappa_squared_upper": 2.000000000000005,
+  "upper_maximizing_group_pair_time": [
+    1,
+    4,
+    0
+  ],
+  "white_release_scale": 0.16737527268693936,
+  "calibration": "analytic Gaussian privacy profile; globally scaled stacked operator",
+  "primitive_definition": "frozen binary64 white factors and Fourier gains define deployed real-arithmetic rows; exact Gaussian noise of unit variance in each retained canonical coordinate",
+  "outward_model": "IEEE binary64 elementwise RN operations with gradual underflow, widened by nextafter; pairwise directed sums; small scalar exact-rational Machin/Taylor and logarithm bounds",
+  "scope": "sensitivity enclosure only; decoder calculations and floating Gaussian sampler are not claimed machine-level formal certificates",
+  "prior_definition": "original stored p,w: F=R([I,0]Diag(w)-p[:-1]w^T), C=FF^T, time covariance Diag(g)",
+  "public_partitions_omitted": [
+    {
+      "id": "b00",
+      "attributes": [],
+      "reason": "exact public time totals determine this partition"
+    },
+    {
+      "id": "b02",
+      "attributes": [
+        1
+      ],
+      "reason": "exact public time totals determine this partition"
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "kron",
+      "id": "b01",
+      "key": "strategy_0_key",
+      "time": "strategy_0_time"
+    },
+    {
+      "kind": "kron",
+      "id": "b03",
+      "key": "strategy_1_key",
+      "time": "strategy_1_time"
+    }
+  ],
+  "canonical_measurement_rows": 2944,
+  "release_bytes_float64": 23552,
+  "dense_public_normal_matrix_bytes": 69337088,
+  "preparation_memory_note": "normal matrix and factorization/BLAS workspaces are preparation costs; peak RSS is measured separately, never inferred from payload sums",
+  "retained_numpy_payload_bytes": 29398960,
+  "retained_payload_note": "counts every exported model, query, weight and strategy array; excludes Python/interpreter/allocator overhead; requested covariance outputs are additional",
+  "state_file_bytes": 29404350,
+  "state_sha256": "ed4fb4e438bf45abccd60979e9280a5be2a075dab1c12b9da1e7328e3cc9400c",
+  "array_inventory": {
+    "p": {
+      "shape": [
+        266
+      ],
+      "dtype": "float64",
+      "nbytes": 2128
+    },
+    "w": {
+      "shape": [
+        266
+      ],
+      "dtype": "float64",
+      "nbytes": 2128
+    },
+    "g": {
+      "shape": [
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 2944
+    },
+    "mean_fine": {
+      "shape": [
+        266,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 783104
+    },
+    "public_time_totals": {
+      "shape": [
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 2944
+    },
+    "selected": {
+      "shape": [
+        8
+      ],
+      "dtype": "int64",
+      "nbytes": 64
+    },
+    "mapping": {
+      "shape": [
+        266
+      ],
+      "dtype": "int64",
+      "nbytes": 2128
+    },
+    "rows": {
+      "shape": [
+        1152,
+        3
+      ],
+      "dtype": "int64",
+      "nbytes": 27648
+    },
+    "cohort": {
+      "shape": [
+        1152
+      ],
+      "dtype": "<U64",
+      "nbytes": 294912
+    },
+    "weights": {
+      "shape": [
+        1152,
+        2944
+      ],
+      "dtype": "float64",
+      "nbytes": 27131904
+    },
+    "query_mean": {
+      "shape": [
+        1152
+      ],
+      "dtype": "float64",
+      "nbytes": 9216
+    },
+    "noise_variance": {
+      "shape": [
+        1152
+      ],
+      "dtype": "float64",
+      "nbytes": 9216
+    },
+    "model_J": {
+      "shape": [
+        1152
+      ],
+      "dtype": "float64",
+      "nbytes": 9216
+    },
+    "model_remaining_variance": {
+      "shape": [
+        1152
+      ],
+      "dtype": "float64",
+      "nbytes": 9216
+    },
+    "within_other_variance": {
+      "shape": [
+        1152
+      ],
+      "dtype": "float64",
+      "nbytes": 9216
+    },
+    "reduced_model_J_numeric_check": {
+      "shape": [
+        1152
+      ],
+      "dtype": "float64",
+      "nbytes": 9216
+    },
+    "relative_solve_residual": {
+      "shape": [
+        1152
+      ],
+      "dtype": "float64",
+      "nbytes": 9216
+    },
+    "strategy_0_key": {
+      "shape": [
+        8,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 576
+    },
+    "strategy_0_time": {
+      "shape": [
+        1,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 2944
+    },
+    "strategy_1_key": {
+      "shape": [
+        8,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 576
+    },
+    "strategy_1_time": {
+      "shape": [
+        367,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 1080448
+    }
+  },
+  "normal_symmetry_relative_error": 2.308390121233521e-16,
+  "max_relative_solve_residual": 2.1448072197715386e-14,
+  "reduced_vs_full_J_max_relative_difference": 4.567931575385323e-12,
+  "full_J_evaluation": "sum_t g_t ||F.T(q-Rgroup.T S.T w_q)||^2 + ||w_q||^2, using actual frozen decoder weights",
+  "selection_rule": "all cohorts, privacy parameters, strategies and decoder weights fixed before any protected H",
+  "timing_rule": "production wrapper uses nine paired uninstrumented repetitions; RSS profiling is a separate run",
+  "rho_interpretation": "intrinsic zCDP parameter only; no sufficient-conversion claim",
+  "analytic_gaussian": {
+    "epsilon": 1.0,
+    "delta": 1e-06,
+    "mu": 0.236704380639765,
+    "rho_intrinsic": 0.02801448190702738,
+    "profile_mpmath_90digits": "0.000000999999997941257797113480990433160480100940699547717155479537113800640373060946861765947295",
+    "bisection_lower": 0.23670438066343547,
+    "bisection_upper": 0.2367043806634355,
+    "relative_safety_margin": 1e-10
+  }
+}

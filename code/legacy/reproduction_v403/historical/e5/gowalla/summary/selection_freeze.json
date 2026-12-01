@@ -1,0 +1,79 @@
+{
+  "status": "ORIGINAL_GOWALLA_CHOICES_FROZEN",
+  "manifest_sha256": "ec4c0a9a1dc85d3e1185ab3e71034e7c8ac6b7587931e486119875b2f1f3cf80",
+  "script_sha256": "bbc965ad04c2ddf7387e32a53ce733f6944333bcd5557b684e0a83eb8017346a",
+  "global_deadline_epoch": 1795847389.9161437,
+  "new_model_selection": false,
+  "conditional_csv_read": false,
+  "protected_counts_read": false,
+  "stratification": "For each fixed original index and cohort, all rows, key in the eight singleton keys, and key outside them.",
+  "prior_comparator": "Same query and same reference, with no private release; prior_squared_error from the original CSV.",
+  "zero_truth_filtering": false,
+  "truth_support_statistics_are_descriptive": true,
+  "source_runs": [
+    {
+      "label": "uniform_keys",
+      "relative_directory": "results/collected_v97/fy-compute/results/gowalla_full_v71",
+      "protocol_sha256": "da66610294a7a1250ca7b53905ef811943cff4b7f38dfec22bd128b1d47364b9",
+      "public_design_sha256": "4f29892a6070c2246897729c1afb6101bd9b699ac89e7697291427a06884a66d",
+      "result_sha256": "bfba1d4466989dc56e56a8a76feb494ef44ba870270016837de5a2860620f2ea",
+      "selected_by_reference": {
+        "graph": "graph_ExactTime",
+        "uniform": "uniform_HashTime8"
+      },
+      "singleton_keys": [
+        166599,
+        385408,
+        453349,
+        478039,
+        595148,
+        676335,
+        861864,
+        981029
+      ],
+      "public128_query_source": "/mnt/fy-data/association_vldb_20261127/work/repro/metadata/gowalla_public128.json",
+      "candidate_ids": [
+        "graph_ExactTime",
+        "graph_HashTime64",
+        "graph_HashTime8",
+        "graph_Identity",
+        "uniform_ExactTime",
+        "uniform_HashTime64",
+        "uniform_HashTime8",
+        "uniform_Identity"
+      ]
+    },
+    {
+      "label": "graph_weighted_keys",
+      "relative_directory": "results/collected_v97/fy-compute/results/gowalla_full_v84",
+      "protocol_sha256": "05550ffc83fcc305340e50ea72f394b312087619373ec05505d175d64251aaac",
+      "public_design_sha256": "01316f147b795ca567cb8df818c8a72b96216e7910cea4b5ace63f3a3cc1c512",
+      "result_sha256": "6cd9c8292b05eadc673822a76b336e1f0fc349b92c37c93908f4c86ce108935e",
+      "selected_by_reference": {
+        "graph": "graph_ExactTime",
+        "uniform": "uniform_HashTime8"
+      },
+      "singleton_keys": [
+        1580,
+        3132,
+        5246,
+        7015,
+        23150,
+        24922,
+        48376,
+        55749
+      ],
+      "public128_query_source": "/mnt/fy-data/association_vldb_20261127/work/repro/metadata/gowalla_graph_design128_v84.json",
+      "candidate_ids": [
+        "graph_ExactTime",
+        "graph_HashTime64",
+        "graph_HashTime8",
+        "graph_Identity",
+        "uniform_ExactTime",
+        "uniform_HashTime64",
+        "uniform_HashTime8",
+        "uniform_Identity"
+      ]
+    }
+  ]
+}

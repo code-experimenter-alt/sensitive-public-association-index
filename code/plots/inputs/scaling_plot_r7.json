@@ -1,0 +1,365 @@
+{
+  "version": "paired_scaling_r7",
+  "warmup_calls": 1,
+  "measured_calls": 5,
+  "scope": "Complete selected R7 timing observations; independent saved-array validation pending",
+  "configurations": [
+    {
+      "N": 4096,
+      "q": 128,
+      "pair_index": 0,
+      "host": "aitopatom-ff7e",
+      "measurements": [
+        {
+          "backend": "BF",
+          "interface": "answers",
+          "seconds": [
+            0.002463738899677992,
+            0.00238079484552145,
+            0.002430570777505636,
+            0.002393307164311409,
+            0.002270042896270752
+          ],
+          "source_result_sha256": "51afa4762e47a9419e6ac39fb87bb585f3c667650f7ebde2131c161ebea50cad",
+          "source_report_sha256": "624592cd6f16a67424e98e9b57b6898d215745c8130d3e5e2332c538a3e96434"
+        },
+        {
+          "backend": "PCG",
+          "interface": "answers",
+          "seconds": [
+            0.0003568320535123348,
+            0.00023523205891251564,
+            0.00019526341930031776,
+            0.0001550070010125637,
+            0.00015803193673491478
+          ],
+          "source_result_sha256": "51afa4762e47a9419e6ac39fb87bb585f3c667650f7ebde2131c161ebea50cad",
+          "source_report_sha256": "e0a5cad8e540b66d874b342098875c9b6f28bf04ee16521219fc406cc2df4ee0"
+        },
+        {
+          "backend": "BF",
+          "interface": "contrasts",
+          "seconds": [
+            0.008538799826055765,
+            0.00789348827674985,
+            0.008483183104544878,
+            0.007790592964738607,
+            0.008550718892365694
+          ],
+          "source_result_sha256": "51afa4762e47a9419e6ac39fb87bb585f3c667650f7ebde2131c161ebea50cad",
+          "source_report_sha256": "51504c0ee8aa3a06826b142a67e95b528fabb802c7fd7bef0230445429b3eafd"
+        },
+        {
+          "backend": "PCG",
+          "interface": "contrasts",
+          "seconds": [
+            0.22901678690686822,
+            0.22885109297931194,
+            0.2282390953041613,
+            0.22879622923210263,
+            0.22882413305342197
+          ],
+          "source_result_sha256": "51afa4762e47a9419e6ac39fb87bb585f3c667650f7ebde2131c161ebea50cad",
+          "source_report_sha256": "87ce1a2cd4d7f5ecf5e7b6bfb96384d60fd70d8ef9487d5a8983a50fa597cfa9"
+        },
+        {
+          "backend": "BF",
+          "interface": "covariance",
+          "seconds": [
+            0.011611626017838717,
+            0.012440137099474669,
+            0.01161978580057621,
+            0.012776313349604607,
+            0.011462874710559845
+          ],
+          "source_result_sha256": "51afa4762e47a9419e6ac39fb87bb585f3c667650f7ebde2131c161ebea50cad",
+          "source_report_sha256": "66d4ce378b0e0d67d7f5dcb11b9c49d032cfb3ee770415f98f6fe01ffa7240d4"
+        },
+        {
+          "backend": "PCG",
+          "interface": "covariance",
+          "seconds": [
+            6.15163136087358,
+            6.447686030995101,
+            6.963273233734071,
+            6.158269655890763,
+            6.93609227007255
+          ],
+          "source_result_sha256": "51afa4762e47a9419e6ac39fb87bb585f3c667650f7ebde2131c161ebea50cad",
+          "source_report_sha256": "a906ab11cdc3a2fa8281190adc6612e8d7e3c0e4a24f782353d6798d70dd0f31"
+        }
+      ]
+    },
+    {
+      "N": 4096,
+      "q": 2048,
+      "pair_index": 1,
+      "host": "aitopatom-0372",
+      "measurements": [
+        {
+          "backend": "BF",
+          "interface": "answers",
+          "seconds": [
+            0.008783350000157952,
+            0.008486167062073946,
+            0.008994547883048654,
+            0.008255097083747387,
+            0.008726630127057433
+          ],
+          "source_result_sha256": "7aa82fc6e33e38faffab6f3507babf0f08e0c2525a0dc95d314a5c659b9e509e",
+          "source_report_sha256": "9341cde940899ba0dc1b63288614201b0295596ec7b567cc3e3086ecc69f859a"
+        },
+        {
+          "backend": "PCG",
+          "interface": "answers",
+          "seconds": [
+            0.0012572240084409714,
+            0.0014302779454737902,
+            0.0012676080223172903,
+            0.0014252378605306149,
+            0.0011967599857598543
+          ],
+          "source_result_sha256": "7aa82fc6e33e38faffab6f3507babf0f08e0c2525a0dc95d314a5c659b9e509e",
+          "source_report_sha256": "d59794ae7b514b0da51d9efba44b7ba90bc15f68ee688088d6d86da7b9b2f459"
+        },
+        {
+          "backend": "BF",
+          "interface": "contrasts",
+          "seconds": [
+            0.046575339045375586,
+            0.04760469286702573,
+            0.04664437915198505,
+            0.04765741294249892,
+            0.04681732319295406
+          ],
+          "source_result_sha256": "7aa82fc6e33e38faffab6f3507babf0f08e0c2525a0dc95d314a5c659b9e509e",
+          "source_report_sha256": "6892826cbbbae59bf3714fefea95d9e36d3a6bf89b824d577df7b11ae3fdca33"
+        },
+        {
+          "backend": "PCG",
+          "interface": "contrasts",
+          "seconds": [
+            0.25209493888542056,
+            0.25124712102115154,
+            0.25327283702790737,
+            0.25322547601535916,
+            0.25260655395686626
+          ],
+          "source_result_sha256": "7aa82fc6e33e38faffab6f3507babf0f08e0c2525a0dc95d314a5c659b9e509e",
+          "source_report_sha256": "6d9c084ba5e0b2fc00a77070b6993da632a912a03770ef7e0aa9fc9ee60c468a"
+        },
+        {
+          "backend": "BF",
+          "interface": "covariance",
+          "seconds": [
+            2.211549415020272,
+            2.1479700109921396,
+            2.1937488100957125,
+            2.2711449898779392,
+            2.2966271869372576
+          ],
+          "source_result_sha256": "7aa82fc6e33e38faffab6f3507babf0f08e0c2525a0dc95d314a5c659b9e509e",
+          "source_report_sha256": "6d2f002aa404d4d44ae18a1ca1423fe41ac0e865ed94eedeff1286d744b3b773"
+        },
+        {
+          "backend": "PCG",
+          "interface": "covariance",
+          "seconds": [
+            125.32953982520849,
+            112.08174872910604,
+            124.34176414599642,
+            125.5488769649528,
+            129.82783629605547
+          ],
+          "source_result_sha256": "7aa82fc6e33e38faffab6f3507babf0f08e0c2525a0dc95d314a5c659b9e509e",
+          "source_report_sha256": "2073208707d1860375911c3ad803a39d2b87b02a06469c64e5324adff3af9db1"
+        },
+        {
+          "backend": "Gram",
+          "interface": "covariance",
+          "seconds": [
+            64.2690165610984,
+            62.68062500702217,
+            67.00786817609333,
+            65.3373006300535,
+            65.22221535397694
+          ],
+          "source_result_sha256": "7aa82fc6e33e38faffab6f3507babf0f08e0c2525a0dc95d314a5c659b9e509e",
+          "source_report_sha256": "f4267ddf54ec6ed31a25ffb06826a7ca326087f5890d0ff866af0babcf5758c2"
+        }
+      ]
+    },
+    {
+      "N": 16384,
+      "q": 2048,
+      "pair_index": 2,
+      "host": "theta",
+      "measurements": [
+        {
+          "backend": "BF",
+          "interface": "answers",
+          "seconds": [
+            0.008812258020043373,
+            0.009397848974913359,
+            0.008586767129600048,
+            0.009291400201618671,
+            0.008738513104617596
+          ],
+          "source_result_sha256": "2deb73646131b0edae4bca33778dc2829578443e707d097d1c2d7e6294ec88d9",
+          "source_report_sha256": "4644348727dbeca15e99f5f0bc0b55ad802659aa7ab0a7430978508fc8cb5bea"
+        },
+        {
+          "backend": "PCG",
+          "interface": "answers",
+          "seconds": [
+            0.002202603965997696,
+            0.001668181736022234,
+            0.001397985965013504,
+            0.0014248830266296864,
+            0.002154892310500145
+          ],
+          "source_result_sha256": "2deb73646131b0edae4bca33778dc2829578443e707d097d1c2d7e6294ec88d9",
+          "source_report_sha256": "547e81137efbc1904f13ebedfd72e5a26fe80bb5efe2c48764d4b72d54456171"
+        },
+        {
+          "backend": "BF",
+          "interface": "contrasts",
+          "seconds": [
+            0.04631431121379137,
+            0.04571019113063812,
+            0.04800382116809487,
+            0.04635715996846557,
+            0.0481456951238215
+          ],
+          "source_result_sha256": "2deb73646131b0edae4bca33778dc2829578443e707d097d1c2d7e6294ec88d9",
+          "source_report_sha256": "56cabf5f65c8c4a5099baff0612c2c99aec1c4db5923c38cbcee33a354dcd343"
+        },
+        {
+          "backend": "PCG",
+          "interface": "contrasts",
+          "seconds": [
+            1.3449477050453424,
+            1.041428929194808,
+            1.3257213248871267,
+            1.3318856749683619,
+            1.3442013198509812
+          ],
+          "source_result_sha256": "2deb73646131b0edae4bca33778dc2829578443e707d097d1c2d7e6294ec88d9",
+          "source_report_sha256": "d3b74ae21555e67ccef7f9fffeb73a87b31aa6e8160ba705692a8f57afdf7d37"
+        },
+        {
+          "backend": "BF",
+          "interface": "covariance",
+          "seconds": [
+            1.6817243876866996,
+            1.6854789517819881,
+            1.683968490920961,
+            1.6732392152771354,
+            1.6730417730286717
+          ],
+          "source_result_sha256": "2deb73646131b0edae4bca33778dc2829578443e707d097d1c2d7e6294ec88d9",
+          "source_report_sha256": "f6b4f8c2b41b0290bf4b7aca5c25a608bd11eeefd2154d6ca844a24c6e812c17"
+        },
+        {
+          "backend": "PCG",
+          "interface": "covariance",
+          "seconds": [
+            393.99257800215855,
+            393.6552424998954,
+            393.4442892288789,
+            451.07949220295995,
+            505.5877099968493
+          ],
+          "source_result_sha256": "2deb73646131b0edae4bca33778dc2829578443e707d097d1c2d7e6294ec88d9",
+          "source_report_sha256": "d138c5b2fa8f1ae2b9be6a33e9582bf8f136909f3276d64d700e5cba219275d2"
+        }
+      ]
+    },
+    {
+      "N": 65536,
+      "q": 128,
+      "pair_index": 3,
+      "host": "spark-ebaf",
+      "measurements": [
+        {
+          "backend": "BF",
+          "interface": "answers",
+          "seconds": [
+            0.0026026349514722824,
+            0.002443769946694374,
+            0.0025212420150637627,
+            0.0023845690302550793,
+            0.002383351791650057
+          ],
+          "source_result_sha256": "bb9b7bdc5ab66f161b5787d6be571ca1d1d5622b15794b89158577de1d240d7e",
+          "source_report_sha256": "9a62265d5493c1f4230df8bd5b8093f22faec445e322248d6290fe152e27ad44"
+        },
+        {
+          "backend": "PCG",
+          "interface": "answers",
+          "seconds": [
+            0.0001627863384783268,
+            0.00018782587721943855,
+            0.00023510726168751717,
+            0.00017561810091137886,
+            0.00017230631783604622
+          ],
+          "source_result_sha256": "bb9b7bdc5ab66f161b5787d6be571ca1d1d5622b15794b89158577de1d240d7e",
+          "source_report_sha256": "047536775e2f9b4ff9d5c64bd8209d681a855858d25c3276bf9089120a95824c"
+        },
+        {
+          "backend": "BF",
+          "interface": "contrasts",
+          "seconds": [
+            0.007608415093272924,
+            0.008480776101350784,
+            0.007732864003628492,
+            0.008778748102486134,
+            0.0077665760181844234
+          ],
+          "source_result_sha256": "bb9b7bdc5ab66f161b5787d6be571ca1d1d5622b15794b89158577de1d240d7e",
+          "source_report_sha256": "e3775eb7081117c3379d4fd9429d15516c8d1449daf90b321e46720899848171"
+        },
+        {
+          "backend": "PCG",
+          "interface": "contrasts",
+          "seconds": [
+            5.473392078187317,
+            6.498919523321092,
+            6.570335842203349,
+            5.878056930843741,
+            6.633375701028854
+          ],
+          "source_result_sha256": "bb9b7bdc5ab66f161b5787d6be571ca1d1d5622b15794b89158577de1d240d7e",
+          "source_report_sha256": "b273a7d72bf2f1272314ff8ef2d97c752e99280642402f8951229ee9b2bb925f"
+        },
+        {
+          "backend": "BF",
+          "interface": "covariance",
+          "seconds": [
+            0.012488435953855515,
+            0.011594752315431833,
+            0.012049319688230753,
+            0.011634500697255135,
+            0.012622252106666565
+          ],
+          "source_result_sha256": "bb9b7bdc5ab66f161b5787d6be571ca1d1d5622b15794b89158577de1d240d7e",
+          "source_report_sha256": "689c68bb759fdb9285ba49c9833149093e52f5b58ae0a6b8b994eca562b9f99f"
+        },
+        {
+          "backend": "PCG",
+          "interface": "covariance",
+          "seconds": [
+            135.95825777715072,
+            123.53096063015983,
+            111.85132943931967,
+            136.75409456389025,
+            126.83175004320219
+          ],
+          "source_result_sha256": "bb9b7bdc5ab66f161b5787d6be571ca1d1d5622b15794b89158577de1d240d7e",
+          "source_report_sha256": "20795bf8ba2f8fa1601fafedf881f55c1283d2297fba94efdcfbdb5f75951711"
+        }
+      ]
+    }
+  ]
+}

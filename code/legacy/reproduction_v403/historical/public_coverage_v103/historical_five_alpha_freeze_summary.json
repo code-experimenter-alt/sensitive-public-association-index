@@ -1,0 +1,307 @@
+{
+  "additional_wall_limit_seconds": 900,
+  "alpha_grid": [
+    0.0,
+    1e-06,
+    0.0001,
+    0.01,
+    1.0
+  ],
+  "budget_bytes": 4194304,
+  "candidate_family": [
+    "Identity_identity",
+    "Identity_Sother",
+    "ExactTime_identity",
+    "ExactTime_Sother",
+    "HashTime8_identity",
+    "HashTime8_Sother",
+    "HashTime64_identity",
+    "HashTime64_Sother"
+  ],
+  "complete_candidate_rows_in_original_freeze": 40,
+  "complete_policy_rows": 25,
+  "conditional_csv_content_accessed": false,
+  "created_utc": "2026-11-27T08:15:05.556613+00:00",
+  "derivation": "All 25 frozen policy rows and protocol fields copied; no new scores or selections.",
+  "disclosure": "This supplementary analysis was specified after the initial experimental outcomes were inspected; it is not a private-blind or newly blinded validation. All five predeclared alpha values are reported. Selection uses only existing public working-model J values and measured public service charges. Uniform512 is reassigned to a public coverage-design role only in this supplement; it is not held out here. Mixture512 is absent from the selection objective and is called an out-of-design serving cohort. The original experiments and their cohort labels/results remain unchanged.",
+  "epsilon_grid": [
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "fixed_controls": [
+    "ExactTime_identity",
+    "ExactTime_Sother"
+  ],
+  "normalization": "each cohort is first averaged separately; never unweighted concatenation of 128 and 512 rows",
+  "objective": "J_alpha=(1-alpha)*mean_J(public128)+alpha*mean_J(uniform512)",
+  "policies": [
+    {
+      "J_alpha": 8179.006509743763,
+      "J_public128": 8179.006509743763,
+      "J_uniform512": 1395056.0668571682,
+      "alpha": 0.0,
+      "charged_peak_bytes": 3826889,
+      "epsilon": 0.1,
+      "public_design_sha256": "4167b1c8246e4a22cf0c0838adbe21d1d91b2a3967b63c200b0185cc7d12b2bc",
+      "selected_candidate": "ExactTime_Sother"
+    },
+    {
+      "J_alpha": 8180.39338680411,
+      "J_public128": 8179.006509743763,
+      "J_uniform512": 1395056.0668571682,
+      "alpha": 1e-06,
+      "charged_peak_bytes": 3826889,
+      "epsilon": 0.1,
+      "public_design_sha256": "4167b1c8246e4a22cf0c0838adbe21d1d91b2a3967b63c200b0185cc7d12b2bc",
+      "selected_candidate": "ExactTime_Sother"
+    },
+    {
+      "J_alpha": 8317.694215778505,
+      "J_public128": 8179.006509743763,
+      "J_uniform512": 1395056.0668571682,
+      "alpha": 0.0001,
+      "charged_peak_bytes": 3826889,
+      "epsilon": 0.1,
+      "public_design_sha256": "4167b1c8246e4a22cf0c0838adbe21d1d91b2a3967b63c200b0185cc7d12b2bc",
+      "selected_candidate": "ExactTime_Sother"
+    },
+    {
+      "J_alpha": 9820.292459217406,
+      "J_public128": 9741.423291720766,
+      "J_uniform512": 17628.340041384727,
+      "alpha": 0.01,
+      "charged_peak_bytes": 3036922,
+      "epsilon": 0.1,
+      "public_design_sha256": "4167b1c8246e4a22cf0c0838adbe21d1d91b2a3967b63c200b0185cc7d12b2bc",
+      "selected_candidate": "ExactTime_identity"
+    },
+    {
+      "J_alpha": 17628.340041384727,
+      "J_public128": 9741.423291720766,
+      "J_uniform512": 17628.340041384727,
+      "alpha": 1.0,
+      "charged_peak_bytes": 3036922,
+      "epsilon": 0.1,
+      "public_design_sha256": "4167b1c8246e4a22cf0c0838adbe21d1d91b2a3967b63c200b0185cc7d12b2bc",
+      "selected_candidate": "ExactTime_identity"
+    },
+    {
+      "J_alpha": 2699.4902446563246,
+      "J_public128": 2699.4902446563246,
+      "J_uniform512": 1394814.8593377115,
+      "alpha": 0.0,
+      "charged_peak_bytes": 3826470,
+      "epsilon": 0.25,
+      "public_design_sha256": "46c83ccf62e0725abded0be0f4e3a4a9a23067c24ee9d77c8724c79b39391066",
+      "selected_candidate": "ExactTime_Sother"
+    },
+    {
+      "J_alpha": 2700.8823600254177,
+      "J_public128": 2699.4902446563246,
+      "J_uniform512": 1394814.8593377115,
+      "alpha": 1e-06,
+      "charged_peak_bytes": 3826470,
+      "epsilon": 0.25,
+      "public_design_sha256": "46c83ccf62e0725abded0be0f4e3a4a9a23067c24ee9d77c8724c79b39391066",
+      "selected_candidate": "ExactTime_Sother"
+    },
+    {
+      "J_alpha": 2838.7017815656304,
+      "J_public128": 2699.4902446563246,
+      "J_uniform512": 1394814.8593377115,
+      "alpha": 0.0001,
+      "charged_peak_bytes": 3826470,
+      "epsilon": 0.25,
+      "public_design_sha256": "46c83ccf62e0725abded0be0f4e3a4a9a23067c24ee9d77c8724c79b39391066",
+      "selected_candidate": "ExactTime_Sother"
+    },
+    {
+      "J_alpha": 3201.00575818715,
+      "J_public128": 3189.634098668597,
+      "J_uniform512": 4326.800050523929,
+      "alpha": 0.01,
+      "charged_peak_bytes": 3036913,
+      "epsilon": 0.25,
+      "public_design_sha256": "46c83ccf62e0725abded0be0f4e3a4a9a23067c24ee9d77c8724c79b39391066",
+      "selected_candidate": "ExactTime_identity"
+    },
+    {
+      "J_alpha": 4326.800050523929,
+      "J_public128": 3189.634098668597,
+      "J_uniform512": 4326.800050523929,
+      "alpha": 1.0,
+      "charged_peak_bytes": 3036913,
+      "epsilon": 0.25,
+      "public_design_sha256": "46c83ccf62e0725abded0be0f4e3a4a9a23067c24ee9d77c8724c79b39391066",
+      "selected_candidate": "ExactTime_identity"
+    },
+    {
+      "J_alpha": 1026.1492184698016,
+      "J_public128": 1026.1492184698016,
+      "J_uniform512": 1394743.7521632935,
+      "alpha": 0.0,
+      "charged_peak_bytes": 3826879,
+      "epsilon": 0.5,
+      "public_design_sha256": "57f5601ae07ed57ca854a34f95507259a344be767aad62f8dc31ac95821c8eef",
+      "selected_candidate": "ExactTime_Sother"
+    },
+    {
+      "J_alpha": 1027.5429360727464,
+      "J_public128": 1026.1492184698016,
+      "J_uniform512": 1394743.7521632935,
+      "alpha": 1e-06,
+      "charged_peak_bytes": 3826879,
+      "epsilon": 0.5,
+      "public_design_sha256": "57f5601ae07ed57ca854a34f95507259a344be767aad62f8dc31ac95821c8eef",
+      "selected_candidate": "ExactTime_Sother"
+    },
+    {
+      "J_alpha": 1165.5209787642839,
+      "J_public128": 1026.1492184698016,
+      "J_uniform512": 1394743.7521632935,
+      "alpha": 0.0001,
+      "charged_peak_bytes": 3826879,
+      "epsilon": 0.5,
+      "public_design_sha256": "57f5601ae07ed57ca854a34f95507259a344be767aad62f8dc31ac95821c8eef",
+      "selected_candidate": "ExactTime_Sother"
+    },
+    {
+      "J_alpha": 1196.5435488267892,
+      "J_public128": 1194.3052827075003,
+      "J_uniform512": 1418.1318946363854,
+      "alpha": 0.01,
+      "charged_peak_bytes": 3037124,
+      "epsilon": 0.5,
+      "public_design_sha256": "57f5601ae07ed57ca854a34f95507259a344be767aad62f8dc31ac95821c8eef",
+      "selected_candidate": "ExactTime_identity"
+    },
+    {
+      "J_alpha": 1418.1318946363854,
+      "J_public128": 1194.3052827075003,
+      "J_uniform512": 1418.1318946363854,
+      "alpha": 1.0,
+      "charged_peak_bytes": 3037124,
+      "epsilon": 0.5,
+      "public_design_sha256": "57f5601ae07ed57ca854a34f95507259a344be767aad62f8dc31ac95821c8eef",
+      "selected_candidate": "ExactTime_identity"
+    },
+    {
+      "J_alpha": 354.4903163258151,
+      "J_public128": 354.4903163258151,
+      "J_uniform512": 1394716.568040112,
+      "alpha": 0.0,
+      "charged_peak_bytes": 3826675,
+      "epsilon": 1.0,
+      "public_design_sha256": "5ece90db7dbd14a180f74a58251c6b7d99d741ea4696bfcc2e2d1c7b9c9d9f6b",
+      "selected_candidate": "ExactTime_Sother"
+    },
+    {
+      "J_alpha": 355.8846784035389,
+      "J_public128": 354.4903163258151,
+      "J_uniform512": 1394716.568040112,
+      "alpha": 1e-06,
+      "charged_peak_bytes": 3826675,
+      "epsilon": 1.0,
+      "public_design_sha256": "5ece90db7dbd14a180f74a58251c6b7d99d741ea4696bfcc2e2d1c7b9c9d9f6b",
+      "selected_candidate": "ExactTime_Sother"
+    },
+    {
+      "J_alpha": 406.6948047244896,
+      "J_public128": 406.69089685868204,
+      "J_uniform512": 445.76955493450595,
+      "alpha": 0.0001,
+      "charged_peak_bytes": 3036954,
+      "epsilon": 1.0,
+      "public_design_sha256": "5ece90db7dbd14a180f74a58251c6b7d99d741ea4696bfcc2e2d1c7b9c9d9f6b",
+      "selected_candidate": "ExactTime_identity"
+    },
+    {
+      "J_alpha": 407.08168343944027,
+      "J_public128": 406.69089685868204,
+      "J_uniform512": 445.76955493450595,
+      "alpha": 0.01,
+      "charged_peak_bytes": 3036954,
+      "epsilon": 1.0,
+      "public_design_sha256": "5ece90db7dbd14a180f74a58251c6b7d99d741ea4696bfcc2e2d1c7b9c9d9f6b",
+      "selected_candidate": "ExactTime_identity"
+    },
+    {
+      "J_alpha": 445.76955493450595,
+      "J_public128": 406.69089685868204,
+      "J_uniform512": 445.76955493450595,
+      "alpha": 1.0,
+      "charged_peak_bytes": 3036954,
+      "epsilon": 1.0,
+      "public_design_sha256": "5ece90db7dbd14a180f74a58251c6b7d99d741ea4696bfcc2e2d1c7b9c9d9f6b",
+      "selected_candidate": "ExactTime_identity"
+    },
+    {
+      "J_alpha": 111.33780108798608,
+      "J_public128": 111.33780108798608,
+      "J_uniform512": 1394706.955900792,
+      "alpha": 0.0,
+      "charged_peak_bytes": 3826818,
+      "epsilon": 2.0,
+      "public_design_sha256": "da5d57ec9ca25cc5cbc74279af04afbbde05b4af592d885c570343c0f8e36d83",
+      "selected_candidate": "ExactTime_Sother"
+    },
+    {
+      "J_alpha": 112.73239670608578,
+      "J_public128": 111.33780108798608,
+      "J_uniform512": 1394706.955900792,
+      "alpha": 1e-06,
+      "charged_peak_bytes": 3826818,
+      "epsilon": 2.0,
+      "public_design_sha256": "da5d57ec9ca25cc5cbc74279af04afbbde05b4af592d885c570343c0f8e36d83",
+      "selected_candidate": "ExactTime_Sother"
+    },
+    {
+      "J_alpha": 126.8881886958995,
+      "J_public128": 126.88753077838503,
+      "J_uniform512": 133.46670592305975,
+      "alpha": 0.0001,
+      "charged_peak_bytes": 3036962,
+      "epsilon": 2.0,
+      "public_design_sha256": "da5d57ec9ca25cc5cbc74279af04afbbde05b4af592d885c570343c0f8e36d83",
+      "selected_candidate": "ExactTime_identity"
+    },
+    {
+      "J_alpha": 126.95332252983177,
+      "J_public128": 126.88753077838503,
+      "J_uniform512": 133.46670592305975,
+      "alpha": 0.01,
+      "charged_peak_bytes": 3036962,
+      "epsilon": 2.0,
+      "public_design_sha256": "da5d57ec9ca25cc5cbc74279af04afbbde05b4af592d885c570343c0f8e36d83",
+      "selected_candidate": "ExactTime_identity"
+    },
+    {
+      "J_alpha": 133.46670592305975,
+      "J_public128": 126.88753077838503,
+      "J_uniform512": 133.46670592305975,
+      "alpha": 1.0,
+      "charged_peak_bytes": 3036962,
+      "epsilon": 2.0,
+      "public_design_sha256": "da5d57ec9ca25cc5cbc74279af04afbbde05b4af592d885c570343c0f8e36d83",
+      "selected_candidate": "ExactTime_identity"
+    }
+  ],
+  "private_mse_used_for_selection": false,
+  "raw_H_accessed": false,
+  "roles_in_supplement": {
+    "mixture512": "out_of_design_serving_cohort",
+    "public128": "original_design_cohort",
+    "uniform512": "supplementary_public_coverage_design_cohort"
+  },
+  "selection_kind": "numerical public-objective ranking; no new interval certificate is claimed",
+  "service_budget_scope": "original declared q128 answers/full covariance/eight contrasts service; 512-query accuracy means do not certify a 512-by-512 covariance service under 4 MiB",
+  "shared_deadline_epoch": 1795801352.024766,
+  "source_private_blind_claim": false,
+  "source_relative_path": "results/public_coverage_v103/selection_freeze.json",
+  "source_sha256": "fb5c8c2b1583b812682e745856d674d5b5c6c8248862f3a245524e960fffbabc",
+  "status": "SUPPLEMENTARY_PUBLIC_SELECTION_FROZEN",
+  "tie_rule": "minimum (numerical public J_alpha, fixed candidate id)"
+}

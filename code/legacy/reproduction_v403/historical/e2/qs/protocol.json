@@ -1,0 +1,84 @@
+{
+  "status": "PUBLIC_PROTOCOL_FROZEN",
+  "mode": "qs",
+  "calibration": "Analytic Gaussian privacy profile for the entire whitened release",
+  "calibrations": [
+    {
+      "epsilon": 0.1,
+      "delta": 1e-06,
+      "mu": 0.027544650241072617,
+      "rho_intrinsic": 0.0003793538784515109,
+      "profile_mpmath_90digits": "0.00000099999999841277328375422288464398453498908206838907152328995469854964779313752419712287282",
+      "bisection_lower": 0.027544650243827087,
+      "bisection_upper": 0.02754465024382709,
+      "relative_safety_margin": 1e-10
+    },
+    {
+      "epsilon": 0.25,
+      "delta": 1e-06,
+      "mu": 0.06489371053953982,
+      "rho_intrinsic": 0.002105596833794791,
+      "profile_mpmath_90digits": "0.000000999999998244399001440760814129884320366160741722450900785388758900589930113940732097330403",
+      "bisection_lower": 0.06489371054602922,
+      "bisection_upper": 0.06489371054602923,
+      "relative_safety_margin": 1e-10
+    },
+    {
+      "epsilon": 0.5,
+      "delta": 1e-06,
+      "mu": 0.12410614901811769,
+      "rho_intrinsic": 0.007701168112053617,
+      "profile_mpmath_90digits": "0.0000009999999981039403484872472209134516054241607643632890930910642364205995568371022884664684",
+      "bisection_lower": 0.12410614903052831,
+      "bisection_upper": 0.12410614903052833,
+      "relative_safety_margin": 1e-10
+    },
+    {
+      "epsilon": 1.0,
+      "delta": 1e-06,
+      "mu": 0.236704380639765,
+      "rho_intrinsic": 0.02801448190702738,
+      "profile_mpmath_90digits": "0.000000999999997941257797113480990433160480100940699547717155479537113800640373060946861765947295",
+      "bisection_lower": 0.23670438066343547,
+      "bisection_upper": 0.2367043806634355,
+      "relative_safety_margin": 1e-10
+    },
+    {
+      "epsilon": 2.0,
+      "delta": 1e-06,
+      "mu": 0.4483347403503592,
+      "rho_intrinsic": 0.100502019702512,
+      "profile_mpmath_90digits": "0.000000999999997737207081230607177249114058657855564019570841933545772635173642039830102006212277",
+      "bisection_lower": 0.4483347403951927,
+      "bisection_upper": 0.4483347403951928,
+      "relative_safety_margin": 1e-10
+    }
+  ],
+  "source_sha256": {
+    "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+    "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+    "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f",
+    "strong_baseline_adapter.py": "5254c87d182a76d58134069951263ed1dd6acd5da1e1af9f98213e1d0f221f24"
+  },
+  "driver_sha256": "fe75b352028be9de527fd1d7c87367b30b159110faf565112d43907d58d8bd01",
+  "prior_sha256": "040c7724076782816b3968f9846c49cde9157abe3e710798fd55dabd53d1ff7f",
+  "query_sha256": "2ddaf91c8fc630476dd833bbcf12eb234da31c56a2e5c03663ac7f242eb9bedb",
+  "counts_sha256": "e64eda6234fe204a8558f72f099a5ac2be9fbf95fefc1cdc804c021fb412e43a",
+  "epsilon_grid": [
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "query_counts": {
+    "public128": 128,
+    "uniform512": 512,
+    "mixture512": 512
+  },
+  "selection": "Fixed previously public strategies; no protected-error selection or strategy reoptimization",
+  "deadline_epoch": 1795847389.9161437,
+  "host": "aitopatom-0372",
+  "cpu": 18,
+  "threads": 1
+}

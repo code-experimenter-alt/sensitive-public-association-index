@@ -1,0 +1,85 @@
+{
+  "status": "COMPLETE",
+  "Q": 2048,
+  "agreement": [
+    {
+      "label": "2048/answers/mean",
+      "max_abs": 1.6298145055770874e-09,
+      "relative_fro": 5.050720786774716e-16,
+      "ok": true
+    },
+    {
+      "label": "2048/contrasts/mean",
+      "max_abs": 1.6298145055770874e-09,
+      "relative_fro": 5.050720786774716e-16,
+      "ok": true
+    },
+    {
+      "label": "2048/contrasts/variance",
+      "max_abs": 2.8194335754960775e-11,
+      "relative_fro": 3.4299070825015906e-15,
+      "ok": true
+    },
+    {
+      "label": "2048/contrasts/covariance",
+      "max_abs": 2.8194335754960775e-11,
+      "relative_fro": 3.4450847905739636e-15,
+      "ok": true
+    },
+    {
+      "label": "2048/contrasts/contrast_mean",
+      "max_abs": 2.473825588822365e-10,
+      "relative_fro": 7.490605452172042e-16,
+      "ok": true
+    },
+    {
+      "label": "2048/covariance/mean",
+      "max_abs": 1.6298145055770874e-09,
+      "relative_fro": 5.050720786774716e-16,
+      "ok": true
+    },
+    {
+      "label": "2048/covariance/covariance",
+      "max_abs": 2.9831426218152046e-10,
+      "relative_fro": 3.821841986404289e-15,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__BF__q2048__direct_vs_full",
+      "max_abs": 8.185452315956354e-12,
+      "relative_fro": 1.052935867101433e-15,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__BF__q2048__variance_diagonal",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__BF__q2048__contrast_mean",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__ImplicitPCG__q2048__direct_vs_full",
+      "max_abs": 2.546585164964199e-11,
+      "relative_fro": 3.2222804954499054e-15,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__ImplicitPCG__q2048__variance_diagonal",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__ImplicitPCG__q2048__contrast_mean",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    }
+  ],
+  "protocol_sha256": "1c731bc11798be98be4c6b4fbd924d90423d7b4fcfb26093f16830d29cfe33ee"
+}

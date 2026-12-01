@@ -1,0 +1,1567 @@
+{
+  "complete": true,
+  "checks": [
+    {
+      "id": "HashTime8_identity__Generic_b128",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.2732925824820995e-11,
+            "max_abs_scaled": 4.9296524058500926e-15,
+            "frobenius_relative_with_unit_floor": 2.9849370996227202e-15,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1328160383501582e-15,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1362497712998593e-15,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 3.410605131648481e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 1.3642420526593924e-12,
+            "max_abs_scaled": 1.1884236362852276e-15,
+            "frobenius_relative_with_unit_floor": 1.0874959145355983e-15,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.2732925824820995e-11,
+            "max_abs_scaled": 4.9296524058500926e-15,
+            "frobenius_relative_with_unit_floor": 2.9849370996227202e-15,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1328160383501582e-15,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1362497712998593e-15,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 3.410605131648481e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_identity__BF_cache1_b8",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_identity__Generic_b1",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.2732925824820995e-11,
+            "max_abs_scaled": 4.9296524058500926e-15,
+            "frobenius_relative_with_unit_floor": 3.0220563802350386e-15,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1690818871237994e-15,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1414411636294426e-15,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.7284841053187847e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 1.3642420526593924e-12,
+            "max_abs_scaled": 1.1884236362852276e-15,
+            "frobenius_relative_with_unit_floor": 1.111013896247172e-15,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.2732925824820995e-11,
+            "max_abs_scaled": 4.9296524058500926e-15,
+            "frobenius_relative_with_unit_floor": 3.0220563802350386e-15,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1690818871237994e-15,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1414411636294426e-15,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.7284841053187847e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_identity__Generic_b8",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.2732925824820995e-11,
+            "max_abs_scaled": 4.9296524058500926e-15,
+            "frobenius_relative_with_unit_floor": 2.9849370996227202e-15,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1328160383501582e-15,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1362497712998593e-15,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 3.410605131648481e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 1.3642420526593924e-12,
+            "max_abs_scaled": 1.1884236362852276e-15,
+            "frobenius_relative_with_unit_floor": 1.0874959145355983e-15,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.2732925824820995e-11,
+            "max_abs_scaled": 4.9296524058500926e-15,
+            "frobenius_relative_with_unit_floor": 2.9849370996227202e-15,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1328160383501582e-15,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1362497712998593e-15,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 3.410605131648481e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_identity__Generic_b32",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.2732925824820995e-11,
+            "max_abs_scaled": 4.9296524058500926e-15,
+            "frobenius_relative_with_unit_floor": 2.9849370996227202e-15,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1328160383501582e-15,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1362497712998593e-15,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 3.410605131648481e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 1.3642420526593924e-12,
+            "max_abs_scaled": 1.1884236362852276e-15,
+            "frobenius_relative_with_unit_floor": 1.0874959145355983e-15,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.2732925824820995e-11,
+            "max_abs_scaled": 4.9296524058500926e-15,
+            "frobenius_relative_with_unit_floor": 2.9849370996227202e-15,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1328160383501582e-15,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 2.7284841053187847e-12,
+            "max_abs_scaled": 2.033758475426678e-15,
+            "frobenius_relative_with_unit_floor": 1.1362497712998593e-15,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 3.410605131648481e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_identity__BF_cache0_b1",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 5.551115123125783e-17,
+            "max_abs_scaled": 2.1491578917803487e-20,
+            "frobenius_relative_with_unit_floor": 2.8355770589597925e-20,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 5.551115123125783e-17,
+            "max_abs_scaled": 2.1491578917803487e-20,
+            "frobenius_relative_with_unit_floor": 2.8355770589597925e-20,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_identity__BF_cache0_b8",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_identity__BF_cache0_b32",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_identity__BF_cache0_b128",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_identity__BF_cache1_b1",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 5.551115123125783e-17,
+            "max_abs_scaled": 2.1491578917803487e-20,
+            "frobenius_relative_with_unit_floor": 2.8355770589597925e-20,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 5.551115123125783e-17,
+            "max_abs_scaled": 2.1491578917803487e-20,
+            "frobenius_relative_with_unit_floor": 2.8355770589597925e-20,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_identity__BF_cache1_b32",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_identity__BF_cache1_b128",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 2.2737367544323206e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_Sother__Generic_b1",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.007265382213518e-10,
+            "max_abs_scaled": 4.470807021103307e-14,
+            "frobenius_relative_with_unit_floor": 4.7135597439659735e-14,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 6.548361852765083e-11,
+            "max_abs_scaled": 5.305830761069e-14,
+            "frobenius_relative_with_unit_floor": 5.225390283483575e-14,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 6.548361852765083e-11,
+            "max_abs_scaled": 5.305830761069e-14,
+            "frobenius_relative_with_unit_floor": 5.144884420135008e-14,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.3642420526593924e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 2.5630697564338334e-10,
+            "max_abs_scaled": 2.2776055088041693e-13,
+            "frobenius_relative_with_unit_floor": 2.9549539781908346e-13,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.007265382213518e-10,
+            "max_abs_scaled": 4.470807021103307e-14,
+            "frobenius_relative_with_unit_floor": 4.7135597439659735e-14,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 6.548361852765083e-11,
+            "max_abs_scaled": 5.305830761069e-14,
+            "frobenius_relative_with_unit_floor": 5.225390283483575e-14,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 6.548361852765083e-11,
+            "max_abs_scaled": 5.305830761069e-14,
+            "frobenius_relative_with_unit_floor": 5.144884420135008e-14,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.3642420526593924e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_Sother__Generic_b8",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.007265382213518e-10,
+            "max_abs_scaled": 4.470807021103307e-14,
+            "frobenius_relative_with_unit_floor": 4.7141818814271455e-14,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 6.571099220309407e-11,
+            "max_abs_scaled": 5.3242537845449343e-14,
+            "frobenius_relative_with_unit_floor": 5.230292387040336e-14,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 6.571099220309407e-11,
+            "max_abs_scaled": 5.3242537845449343e-14,
+            "frobenius_relative_with_unit_floor": 5.145645382240792e-14,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 2.5630697564338334e-10,
+            "max_abs_scaled": 2.2776055088041693e-13,
+            "frobenius_relative_with_unit_floor": 2.954998948412417e-13,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.007265382213518e-10,
+            "max_abs_scaled": 4.470807021103307e-14,
+            "frobenius_relative_with_unit_floor": 4.7141818814271455e-14,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 6.571099220309407e-11,
+            "max_abs_scaled": 5.3242537845449343e-14,
+            "frobenius_relative_with_unit_floor": 5.230292387040336e-14,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 6.571099220309407e-11,
+            "max_abs_scaled": 5.3242537845449343e-14,
+            "frobenius_relative_with_unit_floor": 5.145645382240792e-14,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_Sother__Generic_b32",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.007265382213518e-10,
+            "max_abs_scaled": 4.470807021103307e-14,
+            "frobenius_relative_with_unit_floor": 4.7141818814271455e-14,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 6.571099220309407e-11,
+            "max_abs_scaled": 5.3242537845449343e-14,
+            "frobenius_relative_with_unit_floor": 5.230292387040336e-14,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 6.571099220309407e-11,
+            "max_abs_scaled": 5.3242537845449343e-14,
+            "frobenius_relative_with_unit_floor": 5.145645382240792e-14,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 2.5630697564338334e-10,
+            "max_abs_scaled": 2.2776055088041693e-13,
+            "frobenius_relative_with_unit_floor": 2.954998948412417e-13,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.007265382213518e-10,
+            "max_abs_scaled": 4.470807021103307e-14,
+            "frobenius_relative_with_unit_floor": 4.7141818814271455e-14,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 6.571099220309407e-11,
+            "max_abs_scaled": 5.3242537845449343e-14,
+            "frobenius_relative_with_unit_floor": 5.230292387040336e-14,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 6.571099220309407e-11,
+            "max_abs_scaled": 5.3242537845449343e-14,
+            "frobenius_relative_with_unit_floor": 5.145645382240792e-14,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_Sother__Generic_b128",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.007265382213518e-10,
+            "max_abs_scaled": 4.470807021103307e-14,
+            "frobenius_relative_with_unit_floor": 4.7141818814271455e-14,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 6.571099220309407e-11,
+            "max_abs_scaled": 5.3242537845449343e-14,
+            "frobenius_relative_with_unit_floor": 5.230292387040336e-14,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 6.571099220309407e-11,
+            "max_abs_scaled": 5.3242537845449343e-14,
+            "frobenius_relative_with_unit_floor": 5.145645382240792e-14,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 2.5630697564338334e-10,
+            "max_abs_scaled": 2.2776055088041693e-13,
+            "frobenius_relative_with_unit_floor": 2.954998948412417e-13,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 1.007265382213518e-10,
+            "max_abs_scaled": 4.470807021103307e-14,
+            "frobenius_relative_with_unit_floor": 4.7141818814271455e-14,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 6.571099220309407e-11,
+            "max_abs_scaled": 5.3242537845449343e-14,
+            "frobenius_relative_with_unit_floor": 5.230292387040336e-14,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 6.571099220309407e-11,
+            "max_abs_scaled": 5.3242537845449343e-14,
+            "frobenius_relative_with_unit_floor": 5.145645382240792e-14,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_Sother__BF_cache0_b1",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 4.547473508864641e-13,
+            "max_abs_scaled": 2.0184230343581524e-16,
+            "frobenius_relative_with_unit_floor": 4.450405754719583e-17,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 4.547473508864641e-13,
+            "max_abs_scaled": 2.0184230343581524e-16,
+            "frobenius_relative_with_unit_floor": 4.450405754719583e-17,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_Sother__BF_cache0_b8",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_Sother__BF_cache0_b32",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_Sother__BF_cache0_b128",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_Sother__BF_cache1_b1",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 4.547473508864641e-13,
+            "max_abs_scaled": 2.0184230343581524e-16,
+            "frobenius_relative_with_unit_floor": 4.450405754719583e-17,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 4.547473508864641e-13,
+            "max_abs_scaled": 2.0184230343581524e-16,
+            "frobenius_relative_with_unit_floor": 4.450405754719583e-17,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_Sother__BF_cache1_b8",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_Sother__BF_cache1_b32",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HashTime8_Sother__BF_cache1_b128",
+      "errors": {
+        "outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        },
+        "nonzero_outputs.npz": {
+          "answers": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "full_cov": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_variance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "contrast_covariance": {
+            "max_abs": 0.0,
+            "max_abs_scaled": 0.0,
+            "frobenius_relative_with_unit_floor": 0.0,
+            "pass_tolerance": true
+          },
+          "direct_vs_full_contrast": {
+            "max_abs": 1.5916157281026244e-12,
+            "pass_tolerance": true
+          }
+        }
+      }
+    }
+  ],
+  "reference": "same-layout BF cache=True b8",
+  "gate_source_sha256": "c27291723489339b96a8412b24dca208d110215a1950b8cbdc6f646baa90bd28"
+}

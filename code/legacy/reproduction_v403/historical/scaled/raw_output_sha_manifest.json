@@ -1,0 +1,277 @@
+{
+  "bundles/HashTime8_Sother/BF_public_zero.npz": {
+    "bytes": 770677,
+    "sha256": "246f53d7ed0be9337e6a171617ed484a95dfd47101a33914b92a56a9ddb8e8a0",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/bundles/HashTime8_Sother/BF_public_zero.npz"
+  },
+  "bundles/HashTime8_Sother/Generic_public_zero.npz": {
+    "bytes": 1067083,
+    "sha256": "a6df649b5c90a50e8e20b664c79556efec811d81021b5a20e52934c8ee0580f5",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/bundles/HashTime8_Sother/Generic_public_zero.npz"
+  },
+  "bundles/HashTime8_Sother/public_risks.npz": {
+    "bytes": 5644,
+    "sha256": "cd888b5c444b35dd8e5377e7fc8a90227f2b655a32a377e73cced9da98591d41",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/bundles/HashTime8_Sother/public_risks.npz"
+  },
+  "bundles/HashTime8_identity/BF_public_zero.npz": {
+    "bytes": 7832949,
+    "sha256": "7e825d3eb18b91ccaaaee1ebcb15855829784433cbaa20dfe6649c4cad0593a8",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/bundles/HashTime8_identity/BF_public_zero.npz"
+  },
+  "bundles/HashTime8_identity/Generic_public_zero.npz": {
+    "bytes": 142084219,
+    "sha256": "324d844e927c64a20dca411c77a16160ca38a9bc9f3cce7421ea0e18cbf567ec",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/bundles/HashTime8_identity/Generic_public_zero.npz"
+  },
+  "bundles/HashTime8_identity/public_risks.npz": {
+    "bytes": 5644,
+    "sha256": "ce758967e27c9f2faa45bfa4b44b45fb62f1435ed5a03e6b86a8d7f328cd88b9",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/bundles/HashTime8_identity/public_risks.npz"
+  },
+  "scaled_public_inputs.npz": {
+    "bytes": 724700,
+    "sha256": "a738b40eb994b5f8ba489182d6d3362cbf2d487006adabc83e0ea6736e127c33",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/scaled_public_inputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache0_b1/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "ac26f14f9e5a5a617ac27ee2798267eac2c53a6dca366b1ef906b7a65323069f",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache0_b1/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache0_b1/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "fbfc1e919cee341a0b5f8ced68f29845ba95803539ad177022d9c84e067fd18b",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache0_b1/outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache0_b128/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "78ced32af06ff6e3948a67c2ab2340ad420aaccac3d103f549b671b4a3238ecf",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache0_b128/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache0_b128/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "26c66f7f5650a6b4c5f4f43ca87c403c681acfd76477cdc56f028c163faced9d",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache0_b128/outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache0_b32/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "78ced32af06ff6e3948a67c2ab2340ad420aaccac3d103f549b671b4a3238ecf",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache0_b32/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache0_b32/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "26c66f7f5650a6b4c5f4f43ca87c403c681acfd76477cdc56f028c163faced9d",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache0_b32/outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache0_b8/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "78ced32af06ff6e3948a67c2ab2340ad420aaccac3d103f549b671b4a3238ecf",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache0_b8/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache0_b8/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "26c66f7f5650a6b4c5f4f43ca87c403c681acfd76477cdc56f028c163faced9d",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache0_b8/outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache1_b1/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "ac26f14f9e5a5a617ac27ee2798267eac2c53a6dca366b1ef906b7a65323069f",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache1_b1/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache1_b1/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "fbfc1e919cee341a0b5f8ced68f29845ba95803539ad177022d9c84e067fd18b",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache1_b1/outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache1_b128/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "78ced32af06ff6e3948a67c2ab2340ad420aaccac3d103f549b671b4a3238ecf",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache1_b128/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache1_b128/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "26c66f7f5650a6b4c5f4f43ca87c403c681acfd76477cdc56f028c163faced9d",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache1_b128/outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache1_b32/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "78ced32af06ff6e3948a67c2ab2340ad420aaccac3d103f549b671b4a3238ecf",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache1_b32/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache1_b32/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "26c66f7f5650a6b4c5f4f43ca87c403c681acfd76477cdc56f028c163faced9d",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache1_b32/outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache1_b8/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "78ced32af06ff6e3948a67c2ab2340ad420aaccac3d103f549b671b4a3238ecf",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache1_b8/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_Sother__BF_cache1_b8/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "26c66f7f5650a6b4c5f4f43ca87c403c681acfd76477cdc56f028c163faced9d",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__BF_cache1_b8/outputs.npz"
+  },
+  "workers/HashTime8_Sother__Generic_b1/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "953767dcf945faee266232320c1760697eb3e63c273914753e13fb5e00c4f684",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__Generic_b1/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_Sother__Generic_b1/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "14d806e63717bd82fa1c822c44365ba324c281563f38f0d1c7ffce0978e3d5b9",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__Generic_b1/outputs.npz"
+  },
+  "workers/HashTime8_Sother__Generic_b128/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "d8cb04534d1296eaa614b332febce6af73684586ff0e54d46ad28bdc4d93fa5b",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__Generic_b128/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_Sother__Generic_b128/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "e3141c549ca0465b62d0c5ce7516b981f7c6e8b99929ed65d818f853c8e00d0b",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__Generic_b128/outputs.npz"
+  },
+  "workers/HashTime8_Sother__Generic_b32/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "d8cb04534d1296eaa614b332febce6af73684586ff0e54d46ad28bdc4d93fa5b",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__Generic_b32/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_Sother__Generic_b32/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "e3141c549ca0465b62d0c5ce7516b981f7c6e8b99929ed65d818f853c8e00d0b",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__Generic_b32/outputs.npz"
+  },
+  "workers/HashTime8_Sother__Generic_b8/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "d8cb04534d1296eaa614b332febce6af73684586ff0e54d46ad28bdc4d93fa5b",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__Generic_b8/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_Sother__Generic_b8/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "e3141c549ca0465b62d0c5ce7516b981f7c6e8b99929ed65d818f853c8e00d0b",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_Sother__Generic_b8/outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache0_b1/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "91e8e4fe08754dca772893e5d789641cd62fc1914dbdac6b8812514a2c2f40b4",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache0_b1/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache0_b1/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "d39d748156b60b834b7269cd56cde1f208dde6007a0380a1b4591fe63db542d4",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache0_b1/outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache0_b128/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "667dd6881a247f31e6707adc1cdb70e4bd08f1071afd838faeaf5de43f07b426",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache0_b128/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache0_b128/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "4f1ab8ceac433fea0d67d4f0c4675a2a19b8d51b861a38a2f63a051160607682",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache0_b128/outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache0_b32/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "667dd6881a247f31e6707adc1cdb70e4bd08f1071afd838faeaf5de43f07b426",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache0_b32/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache0_b32/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "4f1ab8ceac433fea0d67d4f0c4675a2a19b8d51b861a38a2f63a051160607682",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache0_b32/outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache0_b8/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "667dd6881a247f31e6707adc1cdb70e4bd08f1071afd838faeaf5de43f07b426",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache0_b8/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache0_b8/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "4f1ab8ceac433fea0d67d4f0c4675a2a19b8d51b861a38a2f63a051160607682",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache0_b8/outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache1_b1/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "91e8e4fe08754dca772893e5d789641cd62fc1914dbdac6b8812514a2c2f40b4",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache1_b1/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache1_b1/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "d39d748156b60b834b7269cd56cde1f208dde6007a0380a1b4591fe63db542d4",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache1_b1/outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache1_b128/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "667dd6881a247f31e6707adc1cdb70e4bd08f1071afd838faeaf5de43f07b426",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache1_b128/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache1_b128/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "4f1ab8ceac433fea0d67d4f0c4675a2a19b8d51b861a38a2f63a051160607682",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache1_b128/outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache1_b32/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "667dd6881a247f31e6707adc1cdb70e4bd08f1071afd838faeaf5de43f07b426",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache1_b32/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache1_b32/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "4f1ab8ceac433fea0d67d4f0c4675a2a19b8d51b861a38a2f63a051160607682",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache1_b32/outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache1_b8/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "667dd6881a247f31e6707adc1cdb70e4bd08f1071afd838faeaf5de43f07b426",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache1_b8/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_identity__BF_cache1_b8/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "4f1ab8ceac433fea0d67d4f0c4675a2a19b8d51b861a38a2f63a051160607682",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__BF_cache1_b8/outputs.npz"
+  },
+  "workers/HashTime8_identity__Generic_b1/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "28150f2907b9aeb93cce02865bbfbca5dc545e5dd9dd1899f27168c4358ae82e",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__Generic_b1/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_identity__Generic_b1/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "77499830510ec9d9f6811d1c558d68960ec886419726a6148fca67d0ba258aa4",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__Generic_b1/outputs.npz"
+  },
+  "workers/HashTime8_identity__Generic_b128/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "72f1e562002af3c496446ebf87bceba07835ad3426d72fccd9ddbc29fcbf170b",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__Generic_b128/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_identity__Generic_b128/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "30707487ef27d1860e0020a7b6160ab9aa9c1d9e842a5f7f76554c991ecc46fa",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__Generic_b128/outputs.npz"
+  },
+  "workers/HashTime8_identity__Generic_b32/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "72f1e562002af3c496446ebf87bceba07835ad3426d72fccd9ddbc29fcbf170b",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__Generic_b32/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_identity__Generic_b32/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "30707487ef27d1860e0020a7b6160ab9aa9c1d9e842a5f7f76554c991ecc46fa",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__Generic_b32/outputs.npz"
+  },
+  "workers/HashTime8_identity__Generic_b8/nonzero_outputs.npz": {
+    "bytes": 133724,
+    "sha256": "72f1e562002af3c496446ebf87bceba07835ad3426d72fccd9ddbc29fcbf170b",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__Generic_b8/nonzero_outputs.npz"
+  },
+  "workers/HashTime8_identity__Generic_b8/outputs.npz": {
+    "bytes": 133724,
+    "sha256": "30707487ef27d1860e0020a7b6160ab9aa9c1d9e842a5f7f76554c991ecc46fa",
+    "retained_native_path": "/home/fuyuespark/association_vldb_20261127/work/revision_v400_20261128/results/E5_scaled_coverage/workers/HashTime8_identity__Generic_b8/outputs.npz"
+  }
+}

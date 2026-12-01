@@ -1,0 +1,165 @@
+{
+  "status": "PUBLIC_SCALED_COVERAGE_PROTOCOL_FROZEN",
+  "N": 4096,
+  "T": 368,
+  "alpha": 0.01,
+  "epsilon": 0.5,
+  "delta": 1e-06,
+  "calibration": "original sufficient-zCDP, unchanged HashTime8 strategy",
+  "layouts": [
+    "HashTime8_identity",
+    "HashTime8_Sother"
+  ],
+  "configurations": [
+    {
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 1
+    },
+    {
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 8
+    },
+    {
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32
+    },
+    {
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128
+    },
+    {
+      "backend": "BF",
+      "cache": false,
+      "block_rows": 1
+    },
+    {
+      "backend": "BF",
+      "cache": false,
+      "block_rows": 8
+    },
+    {
+      "backend": "BF",
+      "cache": false,
+      "block_rows": 32
+    },
+    {
+      "backend": "BF",
+      "cache": false,
+      "block_rows": 128
+    },
+    {
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 1
+    },
+    {
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 8
+    },
+    {
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 32
+    },
+    {
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128
+    }
+  ],
+  "expected_cells": 24,
+  "prior": "p_i=i^-1.1 / sum_j j^-1.1; w=sqrt(p); same binary64 construction as E3 Zipf4096",
+  "time_prior": "unchanged stored Taxi g and public_time_totals",
+  "source_prior_sha256": "040c7724076782816b3968f9846c49cde9157abe3e710798fd55dabd53d1ff7f",
+  "objective": "0.99*mean Public128 J + 0.01*mean Uniform512 J",
+  "cohorts": {
+    "public128": {
+      "seed": 931,
+      "queries": 128,
+      "construction": "exact preprocess_public_freeze.public128(N=4096,T=368)"
+    },
+    "uniform512": {
+      "seed": 1931,
+      "queries": 512,
+      "normal_days": 365,
+      "construction": "exact cover512(N=4096,normal=365,seed=1931,p=None)"
+    }
+  },
+  "query_widths": [
+    1,
+    7,
+    30,
+    90
+  ],
+  "duplicates_retained": true,
+  "risk_full_time_basis_including_null_modes": true,
+  "budgets_mib": [
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "policies": [
+    "TunedBF",
+    "TunedGeneric",
+    "Combined"
+  ],
+  "frontier_rule": "all distinct charges across all24 plans plus one byte; retain every threshold for every policy",
+  "selection_rule": "minimum (J_alpha,charged_peak_bytes,measurement_id,physical_plan_id)",
+  "contract": {
+    "q": 128,
+    "r": 8,
+    "outputs": [
+      "answers",
+      "full_cov",
+      "contrast_variance",
+      "contrast_covariance"
+    ],
+    "contrasts": "column j=e_(2j)-e_(2j+1), j=0..7; generated Public128 order",
+    "all_outputs_resident_through_serialization": true,
+    "cold_loading_through_serialization": true,
+    "native_reserve_bytes": 262144,
+    "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+    "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+    "strict_less": true
+  },
+  "gate_source_sha256": "c27291723489339b96a8412b24dca208d110215a1950b8cbdc6f646baa90bd28",
+  "query_generator_source_sha256": "7bc9c2468f6becf6d2796a0dc7fced41908e604b15e3c03c05fec2810654bb01",
+  "gate_model": "verbatim v175 inventory, blocked Generic and cold-trace body; scaled N and new declared inputs",
+  "generic_preparation": "complete key SVD prepared offline once per layout and serialized before cold measurement",
+  "bf_cache_preparation": "G/Q cache constructed during cold loading and charged",
+  "numerical_tolerance": "v175: maxabs <=1e-8*max(1,maxabs(reference)) and relative Frobenius <=1e-8",
+  "public_nonzero_check": "after trace, same PCG64 seed1934 projected state per layout; nonzero answers plus unchanged noise covariance",
+  "public_risk_and_memory_measurements_started": false,
+  "protected_relation_read": false,
+  "clock_source": "current authorized original absolute deadline; historical v175 supervisor/clock not imported",
+  "original_absolute_deadline": 1795847389.9161437,
+  "start_epoch": 1795813106.9924512,
+  "deadline_epoch": 1795815506.9924512,
+  "hard_local_cap_seconds": 2400,
+  "worker_seconds": 120,
+  "cpu": 18,
+  "threads": 1,
+  "workers": 1,
+  "host": "aitopatom-ff7e",
+  "source_pins": {
+    "work/repro/src/basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+    "work/repro/src/e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+    "work/repro/src/public_interval_runtime_guard_draft.py": "bdda04ac16b70e8becb1ff40c35a44ec8722f8d5687963204932fc763054513e",
+    "work/repro/src/core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+    "work/repro/src/legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f",
+    "work/repro/src/public_physical_plan_gate_v175.py": "c27291723489339b96a8412b24dca208d110215a1950b8cbdc6f646baa90bd28",
+    "work/repro/src/preprocess_public_freeze.py": "7bc9c2468f6becf6d2796a0dc7fced41908e604b15e3c03c05fec2810654bb01"
+  },
+  "base_contract_source_sha256": "57f5601ae07ed57ca854a34f95507259a344be767aad62f8dc31ac95821c8eef",
+  "driver_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+  "no_strategy_refit": true,
+  "no_conditional_mse_join": true,
+  "interval_certificate_extended": false
+}

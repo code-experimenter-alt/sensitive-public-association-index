@@ -1,0 +1,20 @@
+{
+  "N": 266,
+  "T": 368,
+  "records": 2463931,
+  "nonzero_rows": 6547,
+  "logical_sha256": "af077f0231319e41a730b2f69fe7f92e8fd655178d946e285354da55db71878f",
+  "logical_encoding": "<i8 C-order x,y,count rows; sorted(x,y); no header",
+  "parquet_sha256": "19dd80fc8cb1aaf86d33fb7d6b1ada074b483cb040a1643e74860c3485be8a15",
+  "source": {
+    "year": 2022,
+    "input_records": 2463931,
+    "anomalies": {
+      "invalid_zone": 0,
+      "null_time": 0,
+      "before_year": 38,
+      "after_year": 0
+    },
+    "policy": "all rows; local dates; x0 invalid; y365/366/367 null/before/after"
+  }
+}

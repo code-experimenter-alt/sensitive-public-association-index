@@ -1,0 +1,174 @@
+{
+  "host": "spark-theta",
+  "native_dir": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_Zipf4096",
+  "files": {
+    "agreement_q128.json": {
+      "bytes": 2125,
+      "sha256": "22f48734381702af85c1b0b8c5f68fa6fe0a55c40b6463b52d02e0cfa3b03969"
+    },
+    "agreement_q2048.json": {
+      "bytes": 2138,
+      "sha256": "735990eba82ac4d8dc906e4a2c240affb8b6919c4d5cd090b588409d327b1f4c"
+    },
+    "agreement_q512.json": {
+      "bytes": 2127,
+      "sha256": "c20d57a593497356262a42415504cf6b6e095d28c39f02482ecfaf4d44791b9f"
+    },
+    "protocol.json": {
+      "bytes": 2259,
+      "sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77"
+    },
+    "result.json": {
+      "bytes": 76842,
+      "sha256": "f9cbbeb0601748601c8803cf8c9671501a4e736dac9b658e6081d600c2eaa043"
+    },
+    "results/Zipf4096__BF__q128__answers.json": {
+      "bytes": 3526,
+      "sha256": "d138bacf58587b189829becb3057986f16b4b02ec1b31e056877d36ffc61d0f0"
+    },
+    "results/Zipf4096__BF__q128__answers.npz": {
+      "bytes": 9734,
+      "sha256": "4cc4ad4421cd2538c18118ff77b0868d5c6036d8d7df84c513d188202ad3d58e"
+    },
+    "results/Zipf4096__BF__q128__contrasts.json": {
+      "bytes": 3640,
+      "sha256": "5b8b04de3c2209e8b8288e8789d1789d49c7154e28206e91cd7fde901575b166"
+    },
+    "results/Zipf4096__BF__q128__contrasts.npz": {
+      "bytes": 11132,
+      "sha256": "855a61082a07f16e03ddccc73854fd6663caf35c3fd4504a751b5ad978921d86"
+    },
+    "results/Zipf4096__BF__q128__covariance.json": {
+      "bytes": 3574,
+      "sha256": "083fb2d3606d18496e51c99d3bfaf1b2a6d98dbe3a646bef158beb2a3487ec72"
+    },
+    "results/Zipf4096__BF__q128__covariance.npz": {
+      "bytes": 141058,
+      "sha256": "56ee24c08db7af4e9f1ea5a59d29359fed61285c5d91952527f77ad67e3dba0d"
+    },
+    "results/Zipf4096__BF__q2048__answers.json": {
+      "bytes": 3521,
+      "sha256": "ed4be3c54194eac3ff562dbf6faa6e182be9bcf294cfb1b26fba1444c5753ce6"
+    },
+    "results/Zipf4096__BF__q2048__answers.npz": {
+      "bytes": 147974,
+      "sha256": "2e4ae2142550bda88ba6f8bac2cf2240a12df78977c14763ac47c79fadef1a67"
+    },
+    "results/Zipf4096__BF__q2048__contrasts.json": {
+      "bytes": 3636,
+      "sha256": "c5f1ef6bae5f7f0b25733de607bf71bdd5db7e9b37ae2efa9ab7960bd3ef986f"
+    },
+    "results/Zipf4096__BF__q2048__contrasts.npz": {
+      "bytes": 149372,
+      "sha256": "c4b2091b2d2f97ef805e1826be66956e6f7d23d45f4e9d6851f22b6c51cf45cb"
+    },
+    "results/Zipf4096__BF__q2048__covariance.json": {
+      "bytes": 3569,
+      "sha256": "a8e23e044435b1a064d7a80d5fc70ca29899085cef3deed1c722a35e3d76825a"
+    },
+    "results/Zipf4096__BF__q2048__covariance.npz": {
+      "bytes": 33702658,
+      "sha256": "05b1454887e538f7c7d7be0f6ae10fea9137916d6e99473d7a3bd3a5de2d58bf"
+    },
+    "results/Zipf4096__BF__q512__answers.json": {
+      "bytes": 3521,
+      "sha256": "3b51765a92e5ce64bc7973ff934d6fe711fbaef67df073b3c13542e66064e1e4"
+    },
+    "results/Zipf4096__BF__q512__answers.npz": {
+      "bytes": 37382,
+      "sha256": "2bb850eb72b69ee7a9122b80a2be1a8372aef087d48400193976deff2cacfc2f"
+    },
+    "results/Zipf4096__BF__q512__contrasts.json": {
+      "bytes": 3636,
+      "sha256": "861b238653df810c48332da31a5e5572cce4a09882a90fa9f06bdd8ae3c11814"
+    },
+    "results/Zipf4096__BF__q512__contrasts.npz": {
+      "bytes": 38780,
+      "sha256": "ebc6934ed9f73ad5fa9d9006a989d421d9cd7adc4bd1baa660e57d890d47e7f7"
+    },
+    "results/Zipf4096__BF__q512__covariance.json": {
+      "bytes": 3569,
+      "sha256": "a28952b3845b35c59f8ad3a21cfe8d41979276bf392960f3dec1ab6e5e65d87e"
+    },
+    "results/Zipf4096__BF__q512__covariance.npz": {
+      "bytes": 2134786,
+      "sha256": "bf3d8d6cd1cf94144141a40048c8a35865d7fbf811bf6e2f5152a9678d0aa75f"
+    },
+    "results/Zipf4096__Generic__q128__answers.json": {
+      "bytes": 3541,
+      "sha256": "abb68607ab04d47deda29e2b96dffeca05b3f996613fa10ac7b6e9255121bf73"
+    },
+    "results/Zipf4096__Generic__q128__answers.npz": {
+      "bytes": 9734,
+      "sha256": "5d4d0c6560c3b9db290fd5a2cfe3a4bfde36e04199bfc46e122db998acc6aab8"
+    },
+    "results/Zipf4096__Generic__q128__contrasts.json": {
+      "bytes": 3644,
+      "sha256": "8ed05a1e94a6b96dff8205df5879b495a379b54e9aa0fa171b0a85cbd934bfa1"
+    },
+    "results/Zipf4096__Generic__q128__contrasts.npz": {
+      "bytes": 11132,
+      "sha256": "317c82b438ccb77a6a0b809ca69ab1ec9972415c34ad9c7a0b933e1c7c54c91e"
+    },
+    "results/Zipf4096__Generic__q128__covariance.json": {
+      "bytes": 3579,
+      "sha256": "62e7c193248cc5fe0d880da5cf42046e5eee7b64abc627fe5e4839a04b44d3b0"
+    },
+    "results/Zipf4096__Generic__q128__covariance.npz": {
+      "bytes": 141058,
+      "sha256": "d17e66b1e38330ac45e43ff6ce124c068082930e67180c834e5a39f1268c1666"
+    },
+    "results/Zipf4096__Generic__q2048__answers.json": {
+      "bytes": 3530,
+      "sha256": "e2bc7fdb23f5429708eb43002f0eabce5cb85d5d355eeddff6837a0d0914dc31"
+    },
+    "results/Zipf4096__Generic__q2048__answers.npz": {
+      "bytes": 147974,
+      "sha256": "d4c34da1b299259612976c7791fdffb5721a550e6dcc322ea98b1e96aba49fd7"
+    },
+    "results/Zipf4096__Generic__q2048__contrasts.json": {
+      "bytes": 3633,
+      "sha256": "c2c5fc5a87a68dff673ea5ec9ce02606dcdae7497e242c57b85ced949d79420a"
+    },
+    "results/Zipf4096__Generic__q2048__contrasts.npz": {
+      "bytes": 149372,
+      "sha256": "dd4082a1f0809d411923a5e14eaa9d60425b178b66b48aad3043527f1a5587cf"
+    },
+    "results/Zipf4096__Generic__q2048__covariance.json": {
+      "bytes": 3578,
+      "sha256": "54fb5480c4d2bed4a1f160d1fb25b5321b13dff513ea1c07f90f8b0560910b6a"
+    },
+    "results/Zipf4096__Generic__q2048__covariance.npz": {
+      "bytes": 33702658,
+      "sha256": "d9239ec0772a993ee2b19f836b603b48f40bd76d2686eee8fb08c6d437ad3f1f"
+    },
+    "results/Zipf4096__Generic__q512__answers.json": {
+      "bytes": 3530,
+      "sha256": "709b96f1560cd6c6016b6863eef4d0518665f044f8c9cc2e1a699115c82e4f81"
+    },
+    "results/Zipf4096__Generic__q512__answers.npz": {
+      "bytes": 37382,
+      "sha256": "fc4aead133a32b22de94caa3cef2eb7e9295fc45c69b8b57a59d292f159462c1"
+    },
+    "results/Zipf4096__Generic__q512__contrasts.json": {
+      "bytes": 3636,
+      "sha256": "35aae21e914350afaa30c02b39120f950759625f5214ebc08e4b9f08ebaee6e7"
+    },
+    "results/Zipf4096__Generic__q512__contrasts.npz": {
+      "bytes": 38780,
+      "sha256": "a94be799095da0ab77ff4e5811b56b05e0b85829d2c6f132af94a91d9feddf17"
+    },
+    "results/Zipf4096__Generic__q512__covariance.json": {
+      "bytes": 3570,
+      "sha256": "d35d93e5cf8c305bdc1b4b5b1e813420d10fc2c01fdfb39886f540ad1e6bf5fc"
+    },
+    "results/Zipf4096__Generic__q512__covariance.npz": {
+      "bytes": 2134786,
+      "sha256": "5409306d26ac1b66abefaef1896bcb69735aa47db8df61f2ece389189ff86992"
+    },
+    "status.json": {
+      "bytes": 83,
+      "sha256": "30245f506d2846efb398261dd024bb12796c7e554a77c78a6c6ee23f7a80f442"
+    }
+  }
+}

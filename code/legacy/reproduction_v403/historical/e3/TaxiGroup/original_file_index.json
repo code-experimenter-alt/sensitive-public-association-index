@@ -1,0 +1,580 @@
+{
+  "case": "TaxiGroup",
+  "host": "spark-ebaf",
+  "native_dir": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup",
+  "result_sha256": "76b1e61dd5721e19bc5ea7be3f373af1aa8b6e737ed08fab5768d08bac5d3f10",
+  "files": [
+    {
+      "relative_path": "agreement_q128.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/agreement_q128.json",
+      "size_bytes": 2135,
+      "sha256": "7d3fdc9c6b3aa9c64098f7e306511625bc895e237e3c0fc4aad24875ba17b219",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "agreement_q2048.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/agreement_q2048.json",
+      "size_bytes": 2141,
+      "sha256": "16f634b77773baeb4bb7a0e2c8aa1847243e9fe71ef14e7419518f216e270a9a",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "agreement_q512.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/agreement_q512.json",
+      "size_bytes": 2136,
+      "sha256": "5cb16e3323585141dec095f43dccdd41de4bdfcf2bdfe1b5c135327026393914",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q128__answers.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q128__answers.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q128__answers.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q128__answers.out",
+      "size_bytes": 112,
+      "sha256": "5f9ed4074c51b3c7feb720ca75d990fb8667cb5cf24834bbe2e8f5831aa95c50",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q128__contrasts.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q128__contrasts.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q128__contrasts.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q128__contrasts.out",
+      "size_bytes": 114,
+      "sha256": "5d28437cbbdf087f94d254201ae782a9488f43019351ae72484be26b77ba5fed",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q128__covariance.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q128__covariance.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q128__covariance.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q128__covariance.out",
+      "size_bytes": 115,
+      "sha256": "8984292cb1aa343a54899136ee6211b8362db2582893f64d3ae93b09ccf7be8d",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q2048__answers.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q2048__answers.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q2048__answers.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q2048__answers.out",
+      "size_bytes": 113,
+      "sha256": "5df7772036fc8e4e66267f7ef0c8887d6e695e0a885514d656e3ecea9da71744",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q2048__contrasts.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q2048__contrasts.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q2048__contrasts.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q2048__contrasts.out",
+      "size_bytes": 115,
+      "sha256": "548b912a7dd5a0e07ad980f425f5563f620e69400d3f9038ff0a8f398875dd88",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q2048__covariance.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q2048__covariance.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q2048__covariance.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q2048__covariance.out",
+      "size_bytes": 115,
+      "sha256": "3b5df4904817ddc0997331e4801f500e39bdbb6f23b4fd78d242bce961e5435d",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q512__answers.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q512__answers.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q512__answers.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q512__answers.out",
+      "size_bytes": 112,
+      "sha256": "67beb39772bbfa130c128244f27b66bbb1111707eda6f24db6f3cdba63698609",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q512__contrasts.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q512__contrasts.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q512__contrasts.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q512__contrasts.out",
+      "size_bytes": 114,
+      "sha256": "d7617e7e81c2c28bc5928937094166a406a7b3ff1b02deca9ca25115dbcbc727",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q512__covariance.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q512__covariance.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__BF__q512__covariance.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__BF__q512__covariance.out",
+      "size_bytes": 114,
+      "sha256": "e427bed4501f03a53e7856f84aa7210bb3402a46efdbab91e69016b7122de9f9",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q128__answers.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q128__answers.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q128__answers.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q128__answers.out",
+      "size_bytes": 118,
+      "sha256": "cfee5b52cca29bd6fcd2b2c6eaa91c5c6416bfc03e5d3696311068e68db0bad0",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q128__contrasts.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q128__contrasts.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q128__contrasts.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q128__contrasts.out",
+      "size_bytes": 120,
+      "sha256": "84e0d2a6e25c3b1d2866eb2195700f58cba0e0a63cfd382d05a6f1e41f971821",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q128__covariance.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q128__covariance.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q128__covariance.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q128__covariance.out",
+      "size_bytes": 120,
+      "sha256": "2f3c50a2a141ae2fd3c80064d29b1a058eed642686bc83f07a7523a3be8d48d3",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q2048__answers.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q2048__answers.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q2048__answers.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q2048__answers.out",
+      "size_bytes": 119,
+      "sha256": "647348dc7236baec955448bb7bbe561c09b2242f385792340178f88ca0dbb6e3",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q2048__contrasts.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q2048__contrasts.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q2048__contrasts.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q2048__contrasts.out",
+      "size_bytes": 120,
+      "sha256": "a7b8b486053fd35446d02df368b801885480d8233883db8e80f1474167353c40",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q2048__covariance.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q2048__covariance.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q2048__covariance.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q2048__covariance.out",
+      "size_bytes": 120,
+      "sha256": "f30fd11dcb5f2dce5617e9a0a3c306cbac35e36d85a217cd37567b6aba47a948",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q512__answers.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q512__answers.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q512__answers.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q512__answers.out",
+      "size_bytes": 118,
+      "sha256": "ad0b3d5f652358f88fe6aa42fd6670bd0be44e1fa82c73db6b2edd89a0695469",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q512__contrasts.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q512__contrasts.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q512__contrasts.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q512__contrasts.out",
+      "size_bytes": 119,
+      "sha256": "74777b0a1899dc36d4bacaa1f537a32c31539dedb7fbf141f164a1a00f2b214c",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q512__covariance.err",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q512__covariance.err",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "logs/TaxiGroup__Generic__q512__covariance.out",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/logs/TaxiGroup__Generic__q512__covariance.out",
+      "size_bytes": 119,
+      "sha256": "02cf77ef5626e8230ee8d8d1d708a43cfb8f5597527d923f924509908baf061f",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "protocol.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/protocol.json",
+      "size_bytes": 2260,
+      "sha256": "fa18f752fb5144d09a81e506f859c49db8e6584cca84a537abd529e3d7a9e445",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "result.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/result.json",
+      "size_bytes": 77008,
+      "sha256": "76b1e61dd5721e19bc5ea7be3f373af1aa8b6e737ed08fab5768d08bac5d3f10",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q128__answers.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q128__answers.json",
+      "size_bytes": 3525,
+      "sha256": "8aeea499a69c3bf58d9b81b144b153fbc7ff675ccb2567ca91da16600ea93bb2",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q128__answers.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q128__answers.npz",
+      "size_bytes": 9734,
+      "sha256": "a6f0278487834c5294c185303aae2b56eaedc0b5aae1b4058098bad7ae87b614",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q128__contrasts.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q128__contrasts.json",
+      "size_bytes": 3640,
+      "sha256": "90a75b03765ab95867cee4ec27a920125ba97a36854f7106b0e2045f8fa35c1e",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q128__contrasts.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q128__contrasts.npz",
+      "size_bytes": 11132,
+      "sha256": "d362a1cc50f1052807baaeedab6e2a778980ef511d6ad3972a5eea342f7a9a0d",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q128__covariance.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q128__covariance.json",
+      "size_bytes": 3582,
+      "sha256": "6d3d809d18512628a4f6d5e20298cef17a049771803ceee9de70ff0c7de8b343",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q128__covariance.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q128__covariance.npz",
+      "size_bytes": 141058,
+      "sha256": "8481001d795fa6f808e6f0ab61926bcedad9890369c144470960d52e3e5ae570",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q2048__answers.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q2048__answers.json",
+      "size_bytes": 3525,
+      "sha256": "fb8595da9bf703d0b4806599ec96d3e7b4edc2b0f211c670ee2b9c0cf18d9fe0",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q2048__answers.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q2048__answers.npz",
+      "size_bytes": 147974,
+      "sha256": "a37408e604c7ae986ff18f26904e43e3289450d28439e1d27e72056b4d54f34a",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q2048__contrasts.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q2048__contrasts.json",
+      "size_bytes": 3638,
+      "sha256": "083aaf1a8ed59ac4352119ab1d79c6e919859a07272ddab4c9975482273973cd",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q2048__contrasts.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q2048__contrasts.npz",
+      "size_bytes": 149372,
+      "sha256": "831cff6b60a12bce22a1477df8664cf6f989a8abd0ebfe8f8631e543ed5c5699",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q2048__covariance.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q2048__covariance.json",
+      "size_bytes": 3571,
+      "sha256": "42b5e428e278423e6d6f13d80d4cbc9dc917cbbc702cf5b63c3ad6bb6782f016",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q2048__covariance.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q2048__covariance.npz",
+      "size_bytes": 33702658,
+      "sha256": "0fcfbc6b48451954133943ced8461ddfec4a442feb356cc2cb473c42e106934b",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q512__answers.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q512__answers.json",
+      "size_bytes": 3524,
+      "sha256": "bab06db10102856fa6a23f6d5b02703bf2a9b3113209c592c73eb559f11895df",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q512__answers.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q512__answers.npz",
+      "size_bytes": 37382,
+      "sha256": "eab763b36ab337fb5c0c129b0b22a6ec9ad56e7feb9a76faf6108fe403f7507e",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q512__contrasts.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q512__contrasts.json",
+      "size_bytes": 3641,
+      "sha256": "2461e01dfd916df7d9ea2625a123ab4df413b631bf60840ab77428742c1c529e",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q512__contrasts.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q512__contrasts.npz",
+      "size_bytes": 38780,
+      "sha256": "1c704895ceffd04946f0af7cb7bc06e2979663dde81af8befc825a45b7f1df84",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q512__covariance.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q512__covariance.json",
+      "size_bytes": 3575,
+      "sha256": "fea37c2634cedb7bf502b6a374ed2ca098d9883bccc4c5347dda1f631ab57a7f",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__BF__q512__covariance.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__BF__q512__covariance.npz",
+      "size_bytes": 2134786,
+      "sha256": "22dee887b959ca398edc51f39b8817cf6a486c6a4ea6297768b23c9d6b7bafb0",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q128__answers.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q128__answers.json",
+      "size_bytes": 3542,
+      "sha256": "e9a4b1f9e43c5704703dd187e9cff65b4ff2f4d4c8545dbc671dd2336b0ccebb",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q128__answers.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q128__answers.npz",
+      "size_bytes": 9734,
+      "sha256": "5f080c7a9ef8e6222c2004b8b2d2c0bb8e80e23d31624293fe9e8a76dcce0ec5",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q128__contrasts.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q128__contrasts.json",
+      "size_bytes": 3657,
+      "sha256": "df6368d44fac8f762b7fe39794e0a4ee66b9b1be7bed989f633c6930ce4ab413",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q128__contrasts.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q128__contrasts.npz",
+      "size_bytes": 11132,
+      "sha256": "cbdce97eba9463e2ab2f63c924d3f889c073118dd871ba747abf20d7869fd068",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q128__covariance.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q128__covariance.json",
+      "size_bytes": 3593,
+      "sha256": "22cc34710cc118421f66d99b537288ac8577a144a9c30879cc6b21e714efbe09",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q128__covariance.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q128__covariance.npz",
+      "size_bytes": 141058,
+      "sha256": "a94aca825404b486173cc3d9581438c29380e7075fc6eb9fcd390e45d54b4ca2",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q2048__answers.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q2048__answers.json",
+      "size_bytes": 3545,
+      "sha256": "abec0df5062e7c3e8e5304fc2142dafc320f680311a24eab9d4f845f735c7199",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q2048__answers.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q2048__answers.npz",
+      "size_bytes": 147974,
+      "sha256": "813b63ee48309f8c0075c04cceb4b1fc5ae2d5845bbb147b28d91bb802910f33",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q2048__contrasts.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q2048__contrasts.json",
+      "size_bytes": 3654,
+      "sha256": "05520723c25afe119adcf502defac6537cdcc9945ce67bd6ebc53a818c369493",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q2048__contrasts.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q2048__contrasts.npz",
+      "size_bytes": 149372,
+      "sha256": "1379e065e69faad70af4693c2476c4ee04561f57ce99d994a0922631eead053f",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q2048__covariance.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q2048__covariance.json",
+      "size_bytes": 3584,
+      "sha256": "103d0d485a20c30ee85d19621c16de32131f9798f86d6220040b85d19f777f6c",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q2048__covariance.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q2048__covariance.npz",
+      "size_bytes": 33702658,
+      "sha256": "e9f259f5bf5b60ec52d2124f2564dce1cea62acf3539f275843984461cc99aeb",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q512__answers.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q512__answers.json",
+      "size_bytes": 3544,
+      "sha256": "ed1ecdc0fb712c5ca852153fdc9f1054ddad3cfe9d5266ee2232879a35bbc09a",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q512__answers.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q512__answers.npz",
+      "size_bytes": 37382,
+      "sha256": "6c66f07f350c4b08f90eda7b3a832f03c9a57819ee0f0573c84c15f72256f0a6",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q512__contrasts.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q512__contrasts.json",
+      "size_bytes": 3653,
+      "sha256": "892e6c7977d79207819ee69f84f6f2b8771d289f2e75f29ff8875601aae653bd",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q512__contrasts.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q512__contrasts.npz",
+      "size_bytes": 38780,
+      "sha256": "cf126c91531e2db10fe8eef87fb649ede4cad2bac7307a0b5a22b756dcc7b7a0",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q512__covariance.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q512__covariance.json",
+      "size_bytes": 3585,
+      "sha256": "23d863a8bf3f5f26c1cd0a293a768cb56e6052baa9a85d754f0b586bd428a504",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "results/TaxiGroup__Generic__q512__covariance.npz",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/results/TaxiGroup__Generic__q512__covariance.npz",
+      "size_bytes": 2134786,
+      "sha256": "409f7a58145f0be77ca8efe4f477278826ba124fbe3a31c84466ec298d74cb20",
+      "host": "spark-ebaf"
+    },
+    {
+      "relative_path": "status.json",
+      "absolute_path": "/home/theta/association_vldb_20261127/work/revision_v400_20261128/results/E3r2_TaxiGroup/status.json",
+      "size_bytes": 82,
+      "sha256": "53cee1f122eeb515b9d69338017433f39eec4806283d6cb4134dc33720270e8b",
+      "host": "spark-ebaf"
+    }
+  ],
+  "packaged_small_files": [
+    "agreement_q128.json",
+    "agreement_q2048.json",
+    "agreement_q512.json",
+    "protocol.json",
+    "result.json",
+    "results/TaxiGroup__BF__q128__answers.json",
+    "results/TaxiGroup__BF__q128__contrasts.json",
+    "results/TaxiGroup__BF__q128__covariance.json",
+    "results/TaxiGroup__BF__q2048__answers.json",
+    "results/TaxiGroup__BF__q2048__contrasts.json",
+    "results/TaxiGroup__BF__q2048__covariance.json",
+    "results/TaxiGroup__BF__q512__answers.json",
+    "results/TaxiGroup__BF__q512__contrasts.json",
+    "results/TaxiGroup__BF__q512__covariance.json",
+    "results/TaxiGroup__Generic__q128__answers.json",
+    "results/TaxiGroup__Generic__q128__contrasts.json",
+    "results/TaxiGroup__Generic__q128__covariance.json",
+    "results/TaxiGroup__Generic__q2048__answers.json",
+    "results/TaxiGroup__Generic__q2048__contrasts.json",
+    "results/TaxiGroup__Generic__q2048__covariance.json",
+    "results/TaxiGroup__Generic__q512__answers.json",
+    "results/TaxiGroup__Generic__q512__contrasts.json",
+    "results/TaxiGroup__Generic__q512__covariance.json",
+    "status.json"
+  ]
+}

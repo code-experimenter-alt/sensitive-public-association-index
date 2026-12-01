@@ -1,0 +1,98 @@
+{
+  "status": "COMPLETE",
+  "id": "Zipf4096__BF__q2048__contrasts",
+  "case": "Zipf4096",
+  "N": 4096,
+  "Q": 2048,
+  "interface": "contrasts",
+  "backend": "BF",
+  "block_rows": 128,
+  "cache": true,
+  "host": "theta",
+  "cpu": 18,
+  "threads": 1,
+  "repetitions": 5,
+  "warmups": 1,
+  "samples_seconds": [
+    0.04482573829591274,
+    0.044748568907380104,
+    0.044612137135118246,
+    0.04424768686294556,
+    0.04427410289645195
+  ],
+  "median_seconds": 0.044612137135118246,
+  "min_seconds": 0.04424768686294556,
+  "max_seconds": 0.04482573829591274,
+  "constructor_seconds": 0.09979431703686714,
+  "projected_load_seconds": 0.0032296287827193737,
+  "preparation_seconds": 0.16044242400676012,
+  "cold_service_seconds": 0.04488026490435004,
+  "cold_service_highwater_bytes": 93302784,
+  "solver_statistics": null,
+  "unique_fine_keys": 1187,
+  "baseline_rss_bytes": 68460544,
+  "baseline_hwm_bytes": 68485120,
+  "prepared_rss_bytes": 86384640,
+  "prepared_hwm_bytes": 93302784,
+  "service_highwater_bytes": 93302784,
+  "service_rss_bytes": 86396928,
+  "full_cov_output_floor_bytes": 0,
+  "state_payload": {
+    "array_payload_bytes": 7966888,
+    "python_metadata_bytes": 3451,
+    "foreign_backing": [],
+    "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+  },
+  "query_sha256": "a7454765ad3bbb737c3d1908efadabbbc43f6bb9248a526fec4aa96e1342575f",
+  "coefficient_sha256": "83d7aa2e6712c55951af21c9fc8bdf63f420b7421d5a2aa68094c2e86d47e4ef",
+  "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+  "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+  "input_fingerprints": {
+    "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+    "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+    "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+    "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+    "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+    "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+    "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+    "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+    "queries": "a7454765ad3bbb737c3d1908efadabbbc43f6bb9248a526fec4aa96e1342575f",
+    "coefficients": "83d7aa2e6712c55951af21c9fc8bdf63f420b7421d5a2aa68094c2e86d47e4ef",
+    "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+  },
+  "projected_state_shape": [
+    4096,
+    216
+  ],
+  "source_sha256": {
+    "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+    "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+    "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+    "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+  },
+  "control_source_sha256": "15ce1f7f819cb291f6c43feff6ac7874f32a7399c2ba81e52bd13d6b5a725cac",
+  "parent_e3_source_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+  "driver_sha256": "7a0563e0d780fa99dab5fae54a8e52baff020d187ecccb674b7d3fe3ef4a4cdd",
+  "protocol_sha256": "1c731bc11798be98be4c6b4fbd924d90423d7b4fcfb26093f16830d29cfe33ee",
+  "output_shapes": {
+    "mean": [
+      2048
+    ],
+    "variance": [
+      8
+    ],
+    "covariance": [
+      8,
+      8
+    ],
+    "contrast_mean": [
+      8
+    ]
+  },
+  "cell_cap_seconds": 240,
+  "timing_scope": "query preparation and retained requested outputs; no serialization",
+  "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+  "serialization_seconds": 0.0003741779364645481,
+  "process_lifetime_peak_rss_bytes": 93302784,
+  "wall_seconds": 0.4811673164367676
+}

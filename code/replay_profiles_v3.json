@@ -1,0 +1,920 @@
+{
+  "schema_version": 1,
+  "description": "Bounded fresh replays, including the completed pair2 configuration; r2 entry/profiles and all measured source versions are preserved.",
+  "profiles": {
+    "budget-r7": {
+      "cpu_count": 2,
+      "default_hours": 0.5,
+      "max_hours": 0.5,
+      "family_cap_seconds": 1800,
+      "python_version": [
+        3,
+        12,
+        3
+      ],
+      "dependencies": {
+        "numpy": "2.3.5",
+        "mpmath": "1.3.0"
+      },
+      "root_relative": "work/revision_web_r2_20261128",
+      "mkdirs": [
+        "work/revision_web_r2_20261128/results",
+        "work/revision_web_r2_20261128/inputs"
+      ],
+      "copies": [
+        {
+          "resource": "legacy.bf",
+          "target": "work/repro/src/basis_free_ieee_v78.py"
+        },
+        {
+          "resource": "legacy.core",
+          "target": "work/repro/src/core_experiment_v78.py"
+        },
+        {
+          "resource": "legacy.e2e5",
+          "target": "work/repro/src/e2e5_taxi_v85.py"
+        },
+        {
+          "resource": "legacy.guard",
+          "target": "work/repro/src/public_interval_runtime_guard_draft.py"
+        },
+        {
+          "resource": "legacy.gate",
+          "target": "work/repro/src/public_physical_plan_gate_v175.py"
+        },
+        {
+          "resource": "legacy.legacy",
+          "target": "work/repro/src/legacy_private_index.py"
+        },
+        {
+          "resource": "legacy.preprocess",
+          "target": "work/repro/src/preprocess_public_freeze.py"
+        },
+        {
+          "resource": "r7.original_pcg",
+          "target": "work/revision_web_r2_20261128/drivers/implicit_pcg.py"
+        },
+        {
+          "resource": "r7.pcg",
+          "target": "work/revision_web_r2_20261128/drivers/pcg_budget_r7/implicit_pcg_r7.py"
+        },
+        {
+          "resource": "r7.qualify",
+          "target": "work/revision_web_r2_20261128/drivers/pcg_budget_r7/qualify_r7.py"
+        },
+        {
+          "resource": "r7.common",
+          "target": "work/revision_web_r2_20261128/drivers/pcg_budget_r7/budget_common_r7.py"
+        },
+        {
+          "resource": "r7.worker",
+          "target": "work/revision_web_r2_20261128/drivers/pcg_budget_r7/budget_worker_r7.py"
+        },
+        {
+          "resource": "r7.supervisor",
+          "target": "work/revision_web_r2_20261128/drivers/pcg_budget_r7/budget_supervise_r7.py"
+        },
+        {
+          "resource": "r7.zipf_identity",
+          "target": "work/revision_web_r2_20261128/inputs/pcg_budget_r5/Zipf_identity_public_zero.npz"
+        },
+        {
+          "resource": "r7.zipf_sother",
+          "target": "work/revision_web_r2_20261128/inputs/pcg_budget_r5/Zipf_Sother_public_zero.npz"
+        },
+        {
+          "resource": "r7.taxi_identity",
+          "target": "work/revision_web_r2_20261128/inputs/pcg_budget_r5/Taxi_HDMM_laplace_identity_public_zero.npz"
+        },
+        {
+          "resource": "r7.zipf_history",
+          "target": "work/revision_web_r2_20261128/inputs/pcg_budget_r5/zipf_measurements.json"
+        },
+        {
+          "resource": "r7.taxi_history",
+          "target": "work/revision_web_r2_20261128/inputs/pcg_budget_r5/taxi_measurements.json"
+        }
+      ],
+      "literal_updates": [
+        {
+          "target": "work/revision_web_r2_20261128/drivers/pcg_budget_r7/budget_common_r7.py",
+          "original_sha256": "3e9a7af8372bf467c1c76b507fbe4d3d7e0e60d93dca88a51dfaf2d2009120f0",
+          "updates": [
+            {
+              "line": 5,
+              "old": 1795884169.1739998,
+              "parameter": "deadline"
+            }
+          ]
+        },
+        {
+          "target": "work/revision_web_r2_20261128/drivers/pcg_budget_r7/qualify_r7.py",
+          "original_sha256": "a8ba73c096094b5c32a6d87a23d4e4bb5c690c840b93b9ccd40a6a906c2d9413",
+          "updates": [
+            {
+              "line": 6,
+              "old": "/home/fuyuespark/association_vldb_20261127/work/revision_web_r2_20261128",
+              "parameter": "root"
+            },
+            {
+              "line": 13,
+              "old": 1795884169.1739998,
+              "parameter": "deadline"
+            },
+            {
+              "line": 25,
+              "old": "aitopatom-ff7e",
+              "parameter": "host"
+            },
+            {
+              "line": 25,
+              "old": 18,
+              "parameter": "cpu"
+            },
+            {
+              "line": 26,
+              "old": 18,
+              "parameter": "cpu"
+            },
+            {
+              "line": 48,
+              "old": "aarch64",
+              "parameter": "machine"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "kind": "command",
+          "label": "qualification",
+          "timeout_seconds": 125,
+          "argv": [
+            "{python}",
+            "-I",
+            "-B",
+            "{root}/drivers/pcg_budget_r7/qualify_r7.py"
+          ],
+          "result_path": "{root}/results/pcg_qualification_r7/result.json",
+          "required_status": "QUALIFIED",
+          "required_checks": 29
+        },
+        {
+          "kind": "json",
+          "resource": "r7.manifest",
+          "original_base": "/home/fuyuespark/association_vldb_20261127",
+          "target": "work/revision_web_r2_20261128/inputs/budget_manifest_replay.json",
+          "values": [
+            {
+              "pointer": "/host",
+              "parameter": "host"
+            },
+            {
+              "pointer": "/cpus",
+              "parameter": "cpus"
+            },
+            {
+              "pointer": "/runtime/machine",
+              "parameter": "machine"
+            },
+            {
+              "pointer": "/factor_qualification/result/sha256",
+              "sha256_of": "{root}/results/pcg_qualification_r7/result.json"
+            },
+            {
+              "pointer": "/factor_qualification/protocol/sha256",
+              "sha256_of": "{root}/results/pcg_qualification_r7/protocol.json"
+            },
+            {
+              "pointer": "/version_scope",
+              "literal": "Explicit future replay of frozen R7; a new <=1800-second family within its declared new clock. Historical failures and measurements are immutable."
+            }
+          ]
+        },
+        {
+          "kind": "exec",
+          "argv": [
+            "{python}",
+            "-I",
+            "-B",
+            "{root}/drivers/pcg_budget_r7/budget_supervise_r7.py",
+            "--manifest",
+            "{root}/inputs/budget_manifest_replay.json",
+            "--manifest-sha",
+            {
+              "sha256_of": "{root}/inputs/budget_manifest_replay.json"
+            }
+          ],
+          "result_path": "{root}/results/pcg_budget_r7/result.json"
+        }
+      ],
+      "runtime_scope": "Declared future replay environment; historical versions remain separately recorded, including unknown FY Python."
+    },
+    "gowalla-new-release": {
+      "cpu_count": 1,
+      "default_hours": 4,
+      "max_hours": 4,
+      "family_cap_seconds": 14400,
+      "python_version": [
+        3,
+        12,
+        3
+      ],
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.16.3",
+        "pyarrow": "22.0.0",
+        "mpmath": "1.3.0"
+      },
+      "root_relative": "work/revision_web_r2_20261128/gowalla_repair1",
+      "mkdirs": [],
+      "copies": [
+        {
+          "resource": "legacy.bf",
+          "target": "work/revision_web_r2_20261128/gowalla_repair1/src/basis_free_ieee_v78.py"
+        },
+        {
+          "resource": "legacy.core",
+          "target": "work/revision_web_r2_20261128/gowalla_repair1/src/core_experiment_v78.py"
+        },
+        {
+          "resource": "legacy.legacy",
+          "target": "work/revision_web_r2_20261128/gowalla_repair1/src/legacy_private_index.py"
+        },
+        {
+          "resource": "legacy.adapter",
+          "target": "work/revision_web_r2_20261128/gowalla_repair1/src/strong_baseline_adapter.py"
+        },
+        {
+          "resource": "legacy.agm",
+          "target": "work/revision_web_r2_20261128/gowalla_repair1/drivers/e2_agm_v401.py"
+        },
+        {
+          "resource": "legacy.bf_preparation",
+          "target": "work/revision_web_r2_20261128/gowalla_repair1/drivers/bf_preparation_v403.py"
+        },
+        {
+          "resource": "gowalla.public",
+          "target": "work/revision_web_r2_20261128/gowalla_repair1/drivers/gowalla_public_r2.py"
+        },
+        {
+          "resource": "gowalla.cell",
+          "target": "work/revision_web_r2_20261128/gowalla_repair1/drivers/gowalla_cell_r2.py"
+        },
+        {
+          "resource": "gowalla.supervisor",
+          "target": "work/revision_web_r2_20261128/gowalla_repair1/drivers/gowalla_supervisor_r2.py"
+        },
+        {
+          "resource": "gowalla.input.counts",
+          "target": "work/repro/data/processed/gowalla_counts.parquet"
+        },
+        {
+          "resource": "gowalla.input.design",
+          "target": "work/repro/metadata/gowalla_graph_design128_v84.json"
+        },
+        {
+          "resource": "gowalla.input.graph",
+          "target": "work/repro/data/processed/gowalla_graph_prior.npy"
+        },
+        {
+          "resource": "gowalla.input.mixture",
+          "target": "work/repro/metadata/gowalla_mixture512.json"
+        },
+        {
+          "resource": "gowalla.input.totals",
+          "target": "work/repro/data/processed/gowalla_time_totals.npy"
+        },
+        {
+          "resource": "gowalla.input.uniform",
+          "target": "work/repro/metadata/gowalla_uniform512.json"
+        },
+        {
+          "resource": "gowalla.input.uniform_prior",
+          "target": "work/repro/data/processed/gowalla_uniform_prior.npy"
+        }
+      ],
+      "literal_updates": [
+        {
+          "target": "work/revision_web_r2_20261128/gowalla_repair1/drivers/gowalla_supervisor_r2.py",
+          "original_sha256": "da4618bd2f8002b4546b486540f550d8b1c9db0d704882149142cd3b0619bda2",
+          "updates": [
+            {
+              "line": 53,
+              "old": "runtime/venv/bin/python",
+              "parameter": "python"
+            },
+            {
+              "line": 54,
+              "old": 1795844059.0088775,
+              "parameter": "start"
+            },
+            {
+              "line": 54,
+              "old": 1795858459.0088775,
+              "parameter": "family_end"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "kind": "exec",
+          "argv": [
+            "{python}",
+            "-I",
+            "-B",
+            "{root}/drivers/gowalla_supervisor_r2.py",
+            "--root",
+            "{root}",
+            "--base",
+            "{base}",
+            "--out",
+            "{root}/outputs/gowalla_r2",
+            "--cpu",
+            "{cpu}",
+            "--global-start",
+            "{start}",
+            "--deadline",
+            "{deadline}"
+          ],
+          "result_path": "{root}/outputs/gowalla_r2/summary.json"
+        }
+      ],
+      "runtime_scope": "Declared future replay environment; historical versions remain separately recorded, including unknown FY Python."
+    },
+    "signed-oracle": {
+      "cpu_count": 1,
+      "default_hours": 0.08333333333333333,
+      "max_hours": 0.08333333333333333,
+      "family_cap_seconds": 300,
+      "python_version": [
+        3,
+        12,
+        3
+      ],
+      "dependencies": {
+        "numpy": "2.3.5",
+        "mpmath": "1.3.0"
+      },
+      "root_relative": "work/revision_web_r2_20261128",
+      "mkdirs": [
+        "work/revision_web_r2_20261128/results"
+      ],
+      "copies": [
+        {
+          "resource": "legacy.bf",
+          "target": "work/revision_web_r2_20261128/src/basis_free_ieee_v78.py"
+        },
+        {
+          "resource": "signed.kernel",
+          "target": "work/revision_r226/signed_basis_r219.py"
+        },
+        {
+          "resource": "signed.driver",
+          "target": "work/revision_web_r2_20261128/drivers/signed_oracle_r5.py"
+        }
+      ],
+      "literal_updates": [
+        {
+          "target": "work/revision_web_r2_20261128/drivers/signed_oracle_r5.py",
+          "original_sha256": "681ac25b3f807bd2ae21106efa9cf373a24fd76e9f7118a124dab88dc5f7a96a",
+          "updates": [
+            {
+              "line": 8,
+              "old": "/home/theta/association_vldb_20261127/work/revision_web_r2_20261128",
+              "parameter": "root"
+            },
+            {
+              "line": 11,
+              "old": 1795840969.1739998,
+              "parameter": "start"
+            },
+            {
+              "line": 12,
+              "old": 1795884169.1739998,
+              "parameter": "deadline"
+            },
+            {
+              "line": 13,
+              "old": "spark-ebaf",
+              "parameter": "host"
+            },
+            {
+              "line": 13,
+              "old": "theta",
+              "parameter": "user"
+            },
+            {
+              "line": 14,
+              "old": 18,
+              "parameter": "cpu"
+            },
+            {
+              "line": 15,
+              "old": 18,
+              "parameter": "cpu"
+            },
+            {
+              "line": 57,
+              "old": 18,
+              "parameter": "cpu"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "kind": "exec",
+          "argv": [
+            "{python}",
+            "-I",
+            "-B",
+            "{root}/drivers/signed_oracle_r5.py"
+          ],
+          "result_path": "{root}/results/signed_oracle_r5/result.json"
+        }
+      ],
+      "runtime_scope": "Declared future replay environment; historical versions remain separately recorded, including unknown FY Python."
+    },
+    "timing-r7-pair0": {
+      "cpu_count": 1,
+      "default_hours": 1.5,
+      "max_hours": 1.5,
+      "family_cap_seconds": 5400,
+      "python_version": [
+        3,
+        12,
+        3
+      ],
+      "dependencies": {
+        "numpy": "2.3.5"
+      },
+      "root_relative": ".",
+      "mkdirs": [],
+      "copies": [
+        {
+          "resource": "legacy.bf",
+          "target": "src/basis_free_ieee_v78.py"
+        },
+        {
+          "resource": "legacy.core",
+          "target": "src/core_experiment_v78.py"
+        },
+        {
+          "resource": "legacy.legacy",
+          "target": "src/legacy_private_index.py"
+        },
+        {
+          "resource": "r7.pcg",
+          "target": "drivers/implicit_pcg.py"
+        },
+        {
+          "resource": "legacy.prior",
+          "target": "inputs/public_prior.npz"
+        },
+        {
+          "resource": "retime.worker",
+          "target": "drivers/scaling_worker_r3.py"
+        },
+        {
+          "resource": "retime.supervisor.original",
+          "target": "drivers/scaling_supervise_r3.py"
+        }
+      ],
+      "literal_updates": [
+        {
+          "target": "drivers/scaling_supervise_r3.py",
+          "original_sha256": "456a8b28098f3999957c8e716a8a89e1fb9cbc3b5293fe97bf47ba8bc23652d3",
+          "updates": [
+            {
+              "line": 73,
+              "old": 1795884169.1739998,
+              "parameter": "deadline"
+            },
+            {
+              "line": 74,
+              "old": 1795840969.1739998,
+              "parameter": "start"
+            },
+            {
+              "line": 91,
+              "old": 1795840969.1739998,
+              "parameter": "start"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "kind": "exec",
+          "argv": [
+            "{python}",
+            "-I",
+            "-B",
+            "{root}/drivers/scaling_supervise_r3.py",
+            "--root",
+            "{root}",
+            "--prior",
+            "{root}/inputs/public_prior.npz",
+            "--out",
+            "{root}/results/scaling_r3",
+            "--cpu",
+            "{cpu}",
+            "--pair-index",
+            "0",
+            "--campaign-start",
+            "{start}",
+            "--deadline",
+            "{deadline}"
+          ],
+          "result_path": "{root}/results/scaling_r3/result.json"
+        }
+      ],
+      "runtime_scope": "Declared future replay environment; historical versions remain separately recorded, including unknown FY Python."
+    },
+    "timing-r7-pair1": {
+      "cpu_count": 1,
+      "default_hours": 1.5,
+      "max_hours": 1.5,
+      "family_cap_seconds": 5400,
+      "python_version": [
+        3,
+        12,
+        3
+      ],
+      "dependencies": {
+        "numpy": "2.3.5"
+      },
+      "root_relative": ".",
+      "mkdirs": [],
+      "copies": [
+        {
+          "resource": "legacy.bf",
+          "target": "src/basis_free_ieee_v78.py"
+        },
+        {
+          "resource": "legacy.core",
+          "target": "src/core_experiment_v78.py"
+        },
+        {
+          "resource": "legacy.legacy",
+          "target": "src/legacy_private_index.py"
+        },
+        {
+          "resource": "r7.pcg",
+          "target": "drivers/implicit_pcg.py"
+        },
+        {
+          "resource": "legacy.prior",
+          "target": "inputs/public_prior.npz"
+        },
+        {
+          "resource": "retime.worker",
+          "target": "drivers/scaling_worker_r3.py"
+        },
+        {
+          "resource": "retime.supervisor.original",
+          "target": "drivers/scaling_supervise_r3.py"
+        }
+      ],
+      "literal_updates": [
+        {
+          "target": "drivers/scaling_supervise_r3.py",
+          "original_sha256": "456a8b28098f3999957c8e716a8a89e1fb9cbc3b5293fe97bf47ba8bc23652d3",
+          "updates": [
+            {
+              "line": 73,
+              "old": 1795884169.1739998,
+              "parameter": "deadline"
+            },
+            {
+              "line": 74,
+              "old": 1795840969.1739998,
+              "parameter": "start"
+            },
+            {
+              "line": 91,
+              "old": 1795840969.1739998,
+              "parameter": "start"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "kind": "exec",
+          "argv": [
+            "{python}",
+            "-I",
+            "-B",
+            "{root}/drivers/scaling_supervise_r3.py",
+            "--root",
+            "{root}",
+            "--prior",
+            "{root}/inputs/public_prior.npz",
+            "--out",
+            "{root}/results/scaling_r3",
+            "--cpu",
+            "{cpu}",
+            "--pair-index",
+            "1",
+            "--campaign-start",
+            "{start}",
+            "--deadline",
+            "{deadline}"
+          ],
+          "result_path": "{root}/results/scaling_r3/result.json"
+        }
+      ],
+      "runtime_scope": "Declared future replay environment; historical versions remain separately recorded, including unknown FY Python."
+    },
+    "timing-r7-pair3": {
+      "cpu_count": 1,
+      "default_hours": 1.5,
+      "max_hours": 1.5,
+      "family_cap_seconds": 5400,
+      "python_version": [
+        3,
+        12,
+        3
+      ],
+      "dependencies": {
+        "numpy": "2.3.5"
+      },
+      "root_relative": ".",
+      "mkdirs": [],
+      "copies": [
+        {
+          "resource": "legacy.bf",
+          "target": "src/basis_free_ieee_v78.py"
+        },
+        {
+          "resource": "legacy.core",
+          "target": "src/core_experiment_v78.py"
+        },
+        {
+          "resource": "legacy.legacy",
+          "target": "src/legacy_private_index.py"
+        },
+        {
+          "resource": "r7.pcg",
+          "target": "drivers/implicit_pcg.py"
+        },
+        {
+          "resource": "legacy.prior",
+          "target": "inputs/public_prior.npz"
+        },
+        {
+          "resource": "retime.worker",
+          "target": "drivers/scaling_worker_r3.py"
+        },
+        {
+          "resource": "retime.supervisor.original",
+          "target": "drivers/scaling_supervise_r3.py"
+        },
+        {
+          "resource": "retime.memory.ready_bound",
+          "target": "drivers/memory_qualify_r3.py"
+        }
+      ],
+      "literal_updates": [
+        {
+          "target": "drivers/scaling_supervise_r3.py",
+          "original_sha256": "456a8b28098f3999957c8e716a8a89e1fb9cbc3b5293fe97bf47ba8bc23652d3",
+          "updates": [
+            {
+              "line": 73,
+              "old": 1795884169.1739998,
+              "parameter": "deadline"
+            },
+            {
+              "line": 74,
+              "old": 1795840969.1739998,
+              "parameter": "start"
+            },
+            {
+              "line": 91,
+              "old": 1795840969.1739998,
+              "parameter": "start"
+            }
+          ]
+        },
+        {
+          "target": "drivers/memory_qualify_r3.py",
+          "original_sha256": "d3057f1e3532c5d952e594ab0ea75f07e79a32c592469ffdfd81a845400557bf",
+          "updates": [
+            {
+              "line": 4,
+              "old": 1795840969.1739998,
+              "parameter": "start"
+            },
+            {
+              "line": 5,
+              "old": 1795884169.1739998,
+              "parameter": "deadline"
+            },
+            {
+              "line": 119,
+              "old": 5,
+              "parameter": "cpu"
+            },
+            {
+              "line": 120,
+              "old": 5,
+              "parameter": "cpu"
+            },
+            {
+              "line": 138,
+              "old": 5,
+              "parameter": "cpu"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "kind": "exec",
+          "argv": [
+            "{python}",
+            "-I",
+            "-B",
+            "{root}/drivers/scaling_supervise_r3.py",
+            "--root",
+            "{root}",
+            "--prior",
+            "{root}/inputs/public_prior.npz",
+            "--out",
+            "{root}/results/scaling_r3",
+            "--cpu",
+            "{cpu}",
+            "--pair-index",
+            "3",
+            "--campaign-start",
+            "{start}",
+            "--deadline",
+            "{deadline}"
+          ],
+          "result_path": "{root}/results/scaling_r3/result.json"
+        }
+      ],
+      "runtime_scope": "Declared future replay environment; historical versions remain separately recorded, including unknown FY Python.",
+      "call_cap_seconds": 480,
+      "memory_followup_scope": "Optional explicit memory_after_timing.py consumes this fresh completed timing protocol, shares the original start/deadline, and does not reset the clock. The replay memory base only moves identity capture after validated READY; its source and derivations are distinct from archived dual-reference measurements."
+    },
+    "timing-r7-pair2": {
+      "cpu_count": 1,
+      "default_hours": 2.5,
+      "max_hours": 2.5,
+      "family_cap_seconds": 9000,
+      "python_version": [
+        3,
+        12,
+        3
+      ],
+      "dependencies": {
+        "numpy": "2.3.5"
+      },
+      "root_relative": ".",
+      "mkdirs": [],
+      "copies": [
+        {
+          "resource": "legacy.bf",
+          "target": "src/basis_free_ieee_v78.py"
+        },
+        {
+          "resource": "legacy.core",
+          "target": "src/core_experiment_v78.py"
+        },
+        {
+          "resource": "legacy.legacy",
+          "target": "src/legacy_private_index.py"
+        },
+        {
+          "resource": "r7.pcg",
+          "target": "drivers/implicit_pcg.py"
+        },
+        {
+          "resource": "legacy.prior",
+          "target": "inputs/public_prior.npz"
+        },
+        {
+          "resource": "retime.worker.wait1200",
+          "target": "drivers/scaling_worker_r3.py"
+        },
+        {
+          "resource": "retime.supervisor.pair2_wait1200",
+          "target": "drivers/scaling_supervise_r3.py"
+        },
+        {
+          "resource": "retime.memory.ready_bound",
+          "target": "drivers/memory_qualify_r3.py"
+        }
+      ],
+      "literal_updates": [
+        {
+          "target": "drivers/scaling_supervise_r3.py",
+          "original_sha256": "a54f129890c5454760243c4a534b5ef9b0ed13941a5aeb03384b88d9b2ad409d",
+          "updates": [
+            {
+              "line": 74,
+              "old": 1795884169.1739998,
+              "parameter": "deadline"
+            },
+            {
+              "line": 75,
+              "old": 1795840969.1739998,
+              "parameter": "start"
+            },
+            {
+              "line": 92,
+              "old": 1795840969.1739998,
+              "parameter": "start"
+            }
+          ]
+        },
+        {
+          "target": "drivers/memory_qualify_r3.py",
+          "original_sha256": "d3057f1e3532c5d952e594ab0ea75f07e79a32c592469ffdfd81a845400557bf",
+          "updates": [
+            {
+              "line": 4,
+              "old": 1795840969.1739998,
+              "parameter": "start"
+            },
+            {
+              "line": 5,
+              "old": 1795884169.1739998,
+              "parameter": "deadline"
+            },
+            {
+              "line": 91,
+              "old": 5400,
+              "parameter": "family_cap_seconds"
+            },
+            {
+              "line": 94,
+              "old": 5400,
+              "parameter": "family_cap_seconds"
+            },
+            {
+              "line": 119,
+              "old": 5,
+              "parameter": "cpu"
+            },
+            {
+              "line": 120,
+              "old": 5,
+              "parameter": "cpu"
+            },
+            {
+              "line": 138,
+              "old": 5,
+              "parameter": "cpu"
+            },
+            {
+              "line": 141,
+              "old": 5400,
+              "parameter": "family_cap_seconds"
+            },
+            {
+              "line": 179,
+              "old": 480,
+              "parameter": "call_cap_seconds"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "kind": "exec",
+          "argv": [
+            "{python}",
+            "-I",
+            "-B",
+            "{root}/drivers/scaling_supervise_r3.py",
+            "--root",
+            "{root}",
+            "--prior",
+            "{root}/inputs/public_prior.npz",
+            "--out",
+            "{root}/results/scaling_r3",
+            "--cpu",
+            "{cpu}",
+            "--pair-index",
+            "2",
+            "--campaign-start",
+            "{start}",
+            "--deadline",
+            "{deadline}"
+          ],
+          "result_path": "{root}/results/scaling_r3/result.json"
+        }
+      ],
+      "runtime_scope": "Declared future replay environment; historical versions remain separately recorded, including unknown FY Python.",
+      "call_cap_seconds": 1200,
+      "memory_followup_scope": "Optional explicit memory_after_timing.py consumes this fresh completed timing protocol, shares the original start/deadline, and does not reset the clock. The replay memory base only moves identity capture after validated READY; its source and derivations are distinct from archived dual-reference measurements.",
+      "source_provenance_scope": "Original follow-on family_kind and parent_campaign metadata remain source-version provenance. The wrapper plan identifies this as a new future replay; no historical protocol or certificate is rewritten."
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "runs": [
+    {
+      "label": "uniform_keys",
+      "relative_directory": "results/collected_v97/fy-compute/results/gowalla_full_v71",
+      "protocol_sha256": "da66610294a7a1250ca7b53905ef811943cff4b7f38dfec22bd128b1d47364b9",
+      "public_design_sha256": "4f29892a6070c2246897729c1afb6101bd9b699ac89e7697291427a06884a66d",
+      "result_sha256": "bfba1d4466989dc56e56a8a76feb494ef44ba870270016837de5a2860620f2ea"
+    },
+    {
+      "label": "graph_weighted_keys",
+      "relative_directory": "results/collected_v97/fy-compute/results/gowalla_full_v84",
+      "protocol_sha256": "05550ffc83fcc305340e50ea72f394b312087619373ec05505d175d64251aaac",
+      "public_design_sha256": "01316f147b795ca567cb8df818c8a72b96216e7910cea4b5ace63f3a3cc1c512",
+      "result_sha256": "6cd9c8292b05eadc673822a76b336e1f0fc349b92c37c93908f4c86ce108935e"
+    }
+  ]
+}

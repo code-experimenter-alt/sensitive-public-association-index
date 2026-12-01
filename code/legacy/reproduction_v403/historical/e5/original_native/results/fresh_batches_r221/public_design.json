@@ -1,0 +1,426 @@
+{
+  "status": "PUBLIC_DESIGN_FROZEN",
+  "choices": [
+    {
+      "pool": "base8",
+      "alpha": 0.0,
+      "id": "ExactTime_Sother",
+      "physical_plan_id": "ExactTime_Sother__Generic_b1",
+      "J_objective": 1026.1492184698016,
+      "charge_design": 2224222
+    },
+    {
+      "pool": "base8",
+      "alpha": 0.01,
+      "id": "ExactTime_identity",
+      "physical_plan_id": "ExactTime_identity__BF_cache0_b1",
+      "J_objective": 1196.5435488267892,
+      "charge_design": 3008172
+    },
+    {
+      "pool": "full12",
+      "alpha": 0.0,
+      "id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b8",
+      "J_objective": 335.1019266097867,
+      "charge_design": 2224226
+    },
+    {
+      "pool": "full12",
+      "alpha": 0.01,
+      "id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache0_b1",
+      "J_objective": 408.44037778390503,
+      "charge_design": 3008172
+    }
+  ],
+  "scores": [
+    {
+      "id": "Identity_identity",
+      "J": {
+        "public128": 4230.441466406689,
+        "uniform512": 4615.797985720798,
+        "mixture512": 5914.325745154998
+      },
+      "physical_plan_id": "Identity_identity__BF_cache0_b1",
+      "charged_peak_bytes": 3008176,
+      "feasible3": true
+    },
+    {
+      "id": "Identity_Sother",
+      "J": {
+        "public128": 3687.8857811706885,
+        "uniform512": 1394847.0605713723,
+        "mixture512": 6021438.5899787005
+      },
+      "physical_plan_id": "Identity_Sother__Generic_b1",
+      "charged_peak_bytes": 2224320,
+      "feasible3": true
+    },
+    {
+      "id": "ExactTime_identity",
+      "J": {
+        "public128": 1194.3052827075003,
+        "uniform512": 1418.1318946363854,
+        "mixture512": 1908.1847622229868
+      },
+      "physical_plan_id": "ExactTime_identity__BF_cache0_b1",
+      "charged_peak_bytes": 3008172,
+      "feasible3": true
+    },
+    {
+      "id": "ExactTime_Sother",
+      "J": {
+        "public128": 1026.1492184698016,
+        "uniform512": 1394743.7521632935,
+        "mixture512": 6021384.937159846
+      },
+      "physical_plan_id": "ExactTime_Sother__Generic_b1",
+      "charged_peak_bytes": 2224222,
+      "feasible3": true
+    },
+    {
+      "id": "HashTime8_identity",
+      "J": {
+        "public128": 4427.830881438925,
+        "uniform512": 61426.272520496714,
+        "mixture512": 219466.39647195622
+      },
+      "physical_plan_id": "HashTime8_identity__BF_cache0_b1",
+      "charged_peak_bytes": 2239348,
+      "feasible3": true
+    },
+    {
+      "id": "HashTime8_Sother",
+      "J": {
+        "public128": 4231.425798272701,
+        "uniform512": 1394916.376490327,
+        "mixture512": 6021522.356273818
+      },
+      "physical_plan_id": "HashTime8_Sother__Generic_b1",
+      "charged_peak_bytes": 1777247,
+      "feasible3": true
+    },
+    {
+      "id": "HashTime64_identity",
+      "J": {
+        "public128": 1629.754387314028,
+        "uniform512": 3397.0412407362583,
+        "mixture512": 7873.143747228727
+      },
+      "physical_plan_id": "HashTime64_identity__BF_cache0_b8",
+      "charged_peak_bytes": 3008061,
+      "feasible3": true
+    },
+    {
+      "id": "HashTime64_Sother",
+      "J": {
+        "public128": 1398.8105845564835,
+        "uniform512": 1394759.145007845,
+        "mixture512": 6021395.298266055
+      },
+      "physical_plan_id": "HashTime64_Sother__Generic_b8",
+      "charged_peak_bytes": 2224217,
+      "feasible3": true
+    },
+    {
+      "id": "HDMM_gaussian_identity",
+      "J": {
+        "public128": 782.2257267549122,
+        "uniform512": 1620.86624767677,
+        "mixture512": 2744.827564079921
+      },
+      "physical_plan_id": "HDMM_gaussian_identity__BF_cache0_b1",
+      "charged_peak_bytes": 3008131,
+      "feasible3": true
+    },
+    {
+      "id": "HDMM_gaussian_Sother",
+      "J": {
+        "public128": 685.7549711309126,
+        "uniform512": 1394752.502168091,
+        "mixture512": 6021387.240129912
+      },
+      "physical_plan_id": "HDMM_gaussian_Sother__Generic_b8",
+      "charged_peak_bytes": 2224275,
+      "feasible3": true
+    },
+    {
+      "id": "HDMM_laplace_identity",
+      "J": {
+        "public128": 381.4538214078002,
+        "uniform512": 3080.109459018284,
+        "mixture512": 5424.545582194658
+      },
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache0_b1",
+      "charged_peak_bytes": 3008172,
+      "feasible3": true
+    },
+    {
+      "id": "HDMM_laplace_Sother",
+      "J": {
+        "public128": 335.1019266097867,
+        "uniform512": 1394801.7673058808,
+        "mixture512": 6021408.386666838
+      },
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b8",
+      "charged_peak_bytes": 2224226,
+      "feasible3": true
+    }
+  ],
+  "fresh_queries_sha": "f774cde7642f06705d15f4da5247ef85b19d3c846f9b2e8ffcaebd28dc0400ed",
+  "gates": [
+    {
+      "id": "ExactTime_Sother__design_keys_new_intervals_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224316,
+      "pass3": true,
+      "report_sha": "bbde0e2d799b267ae4793ddbf7ee220e862dfb3bc42fb729c7a748d857f098f9"
+    },
+    {
+      "id": "ExactTime_Sother__unseen_uniform_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224316,
+      "pass3": true,
+      "report_sha": "67a6f321c4e94f1c3d3ab461fca0d5e2445b7eb2f856df615ea311ebb95f9efa"
+    },
+    {
+      "id": "ExactTime_Sother__unseen_mixture_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224312,
+      "pass3": true,
+      "report_sha": "24fce5caedf78bb9d7ef2525be384810c3dbc96755aed6e81251e8c05cb01c04"
+    },
+    {
+      "id": "ExactTime_Sother__design_keys_new_intervals_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224152,
+      "pass3": true,
+      "report_sha": "88323c9d6bd66807bb7e266a174f40a4cc15c108eba1b54dee10dfef2fed468f"
+    },
+    {
+      "id": "ExactTime_Sother__unseen_uniform_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224316,
+      "pass3": true,
+      "report_sha": "41e51dd66393363e11a5ce963ffec89a309c5158602978cf4d72e11599f8f5f9"
+    },
+    {
+      "id": "ExactTime_Sother__unseen_mixture_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224316,
+      "pass3": true,
+      "report_sha": "fb8662a460f1bb6bba6a21c7133b1cfee072e50cd1c9614d5337f2ade82e4c76"
+    },
+    {
+      "id": "ExactTime_Sother__design_keys_new_intervals_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224271,
+      "pass3": true,
+      "report_sha": "69537617a819f087a10715bffc7276ce7e7e11bac6f76e3c8aba57f1710dfea7"
+    },
+    {
+      "id": "ExactTime_Sother__unseen_uniform_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224316,
+      "pass3": true,
+      "report_sha": "241247845a98d7c3b2b16db60145b3744f51934b7bcc18f9c0bec304364c4431"
+    },
+    {
+      "id": "ExactTime_Sother__unseen_mixture_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224271,
+      "pass3": true,
+      "report_sha": "cda9702507fb39b101e031709ecd8c8e95ce06d2768b398c346f53e833b1a41d"
+    },
+    {
+      "id": "ExactTime_identity__design_keys_new_intervals_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008176,
+      "pass3": true,
+      "report_sha": "84f7db5449b2938ae3dfb1f14b698ae920ecee502cc6f5ee035b538934b3d509"
+    },
+    {
+      "id": "ExactTime_identity__unseen_uniform_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008131,
+      "pass3": true,
+      "report_sha": "2fb0819e7f904e1cecd23ce4e1726b24c07fd015cb37ad5118acf1973f3370a3"
+    },
+    {
+      "id": "ExactTime_identity__unseen_mixture_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008172,
+      "pass3": true,
+      "report_sha": "2e6d3f299ff67f1122f485d1a6ed8081ab5c905660900e83b42995a94421af54"
+    },
+    {
+      "id": "ExactTime_identity__design_keys_new_intervals_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008172,
+      "pass3": true,
+      "report_sha": "bba30e83c1eb58ddb46483c40b596f18a32110dbca7bedb3e9a5c639e9677ad3"
+    },
+    {
+      "id": "ExactTime_identity__unseen_uniform_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008131,
+      "pass3": true,
+      "report_sha": "0b2878b27d67f4830e5dd7cbf83be4ecf4aef9d8378f724063dff67bbb01c396"
+    },
+    {
+      "id": "ExactTime_identity__unseen_mixture_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008260,
+      "pass3": true,
+      "report_sha": "26be11d650fa8cba908e229d103eeb948f1fc9e3e95442aaefe2c0e51a372b2a"
+    },
+    {
+      "id": "ExactTime_identity__design_keys_new_intervals_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008074,
+      "pass3": true,
+      "report_sha": "3a47a54a6e06afd384d791ba5963e8c8cd302d8186ccffaa6da2bbcf354cd81a"
+    },
+    {
+      "id": "ExactTime_identity__unseen_uniform_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008176,
+      "pass3": true,
+      "report_sha": "616cc8e4df5f88b5cdf9b1da4e091f592d76fb9110a7f486bcfe6c7cfd6c0d47"
+    },
+    {
+      "id": "ExactTime_identity__unseen_mixture_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008131,
+      "pass3": true,
+      "report_sha": "6e16e305f19db4bcd83338d5fa3eef958995917dceb85e14c0752a170db34192"
+    },
+    {
+      "id": "HDMM_laplace_Sother__design_keys_new_intervals_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224185,
+      "pass3": true,
+      "report_sha": "931ad7346fa7d66d8f303c273a7d07f8bc2c4d17ce4ad3f89bfab5e4f6530c35"
+    },
+    {
+      "id": "HDMM_laplace_Sother__unseen_uniform_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224275,
+      "pass3": true,
+      "report_sha": "d3f94ec3ffe90a97d0ea06d1d6b2526fbb964099408e0b4a5745d510e8cfecfd"
+    },
+    {
+      "id": "HDMM_laplace_Sother__unseen_mixture_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224316,
+      "pass3": true,
+      "report_sha": "1122dcd48c0ba6ee99a9997b6e1652356e6131e479664583167c991b6577781e"
+    },
+    {
+      "id": "HDMM_laplace_Sother__design_keys_new_intervals_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224271,
+      "pass3": true,
+      "report_sha": "7f20669b2e93f89bb8f3cb99db57fdd1208bf491b4fd578d9b07092fde556cb7"
+    },
+    {
+      "id": "HDMM_laplace_Sother__unseen_uniform_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224275,
+      "pass3": true,
+      "report_sha": "c8b4a881eb5207ec93f2c71826c6a62c18c86ffb9a286da6240b7f32e7fa661d"
+    },
+    {
+      "id": "HDMM_laplace_Sother__unseen_mixture_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224320,
+      "pass3": true,
+      "report_sha": "afc4c68b1088650f4a7789eb608813ed0495c67df6d1e7aa27733e54d628d5b4"
+    },
+    {
+      "id": "HDMM_laplace_Sother__design_keys_new_intervals_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224320,
+      "pass3": true,
+      "report_sha": "cd6ec1ae9844432598cc997dd512aa14f30446551b3516fb0a40a6a80521dd97"
+    },
+    {
+      "id": "HDMM_laplace_Sother__unseen_uniform_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224320,
+      "pass3": true,
+      "report_sha": "449e2408e96ed086f732895bdd0761c047c8b3e583de168b68de6217cb122a3d"
+    },
+    {
+      "id": "HDMM_laplace_Sother__unseen_mixture_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224275,
+      "pass3": true,
+      "report_sha": "e095d6b67f4744792b809c068001cccec95bcc34bc5c247d164d9c57ad6c7f9a"
+    },
+    {
+      "id": "HDMM_laplace_identity__design_keys_new_intervals_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008131,
+      "pass3": true,
+      "report_sha": "ee3466a4aa902bcab70a306395506c92e1aa06dd8cdbd2e217793dfff5267c29"
+    },
+    {
+      "id": "HDMM_laplace_identity__unseen_uniform_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008131,
+      "pass3": true,
+      "report_sha": "bb5f53fef48b9533daced207e3baf1a5edb5ae579efdeb53e36887005d2a8de9"
+    },
+    {
+      "id": "HDMM_laplace_identity__unseen_mixture_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008172,
+      "pass3": true,
+      "report_sha": "95e6c8dd2622fa820d38aea06b2ee66380684fba96e9f0d3c29a9178aa3da1d1"
+    },
+    {
+      "id": "HDMM_laplace_identity__design_keys_new_intervals_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008172,
+      "pass3": true,
+      "report_sha": "8c621fd98839c846f145cf1c43a30106384cc053800779b5467fb3b32c91d34a"
+    },
+    {
+      "id": "HDMM_laplace_identity__unseen_uniform_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008131,
+      "pass3": true,
+      "report_sha": "f62790d8b9a18a2e19f3355bea475298e1c8a32c4c9c7aefc365358f3ebe7aa7"
+    },
+    {
+      "id": "HDMM_laplace_identity__unseen_mixture_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008176,
+      "pass3": true,
+      "report_sha": "4b140e4e85c0742b293537764336e1a2fa38eee2828a7b10cd81308ec3ce5c86"
+    },
+    {
+      "id": "HDMM_laplace_identity__design_keys_new_intervals_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008074,
+      "pass3": true,
+      "report_sha": "ad90e6f35e6e596cb0be56694548a3273d8418e2f5d50c17d3c797b3a3359993"
+    },
+    {
+      "id": "HDMM_laplace_identity__unseen_uniform_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008074,
+      "pass3": true,
+      "report_sha": "67f84e0ab60e869bc9afb9166e9213c9e4aff1e0c15771543ff6fc7588fa0bd7"
+    },
+    {
+      "id": "HDMM_laplace_identity__unseen_mixture_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008119,
+      "pass3": true,
+      "report_sha": "22495f866144351942094eac3a36d768f963925483439cdd319443ddb90ff441"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "status": "COMPLETE",
+  "Q": 128,
+  "agreement": [
+    {
+      "label": "128/answers/mean",
+      "max_abs": 4.0745362639427185e-10,
+      "relative_fro": 5.4388427042470545e-16,
+      "ok": true
+    },
+    {
+      "label": "128/contrasts/mean",
+      "max_abs": 4.0745362639427185e-10,
+      "relative_fro": 5.4388427042470545e-16,
+      "ok": true
+    },
+    {
+      "label": "128/contrasts/variance",
+      "max_abs": 2.431832513138943e-12,
+      "relative_fro": 1.153475738167839e-13,
+      "ok": true
+    },
+    {
+      "label": "128/contrasts/covariance",
+      "max_abs": 2.431832513138943e-12,
+      "relative_fro": 8.616754546787804e-14,
+      "ok": true
+    },
+    {
+      "label": "128/contrasts/contrast_mean",
+      "max_abs": 8.003553375601768e-11,
+      "relative_fro": 7.292165703022242e-16,
+      "ok": true
+    },
+    {
+      "label": "128/covariance/mean",
+      "max_abs": 4.0745362639427185e-10,
+      "relative_fro": 5.4388427042470545e-16,
+      "ok": true
+    },
+    {
+      "label": "128/covariance/covariance",
+      "max_abs": 3.247491164870553e-11,
+      "relative_fro": 7.152884677075702e-14,
+      "ok": true
+    },
+    {
+      "label": "TaxiGroup__BF__q128__direct_vs_full",
+      "max_abs": 2.1316282072803006e-14,
+      "relative_fro": 7.790046822844834e-16,
+      "ok": true
+    },
+    {
+      "label": "TaxiGroup__BF__q128__variance_diagonal",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "TaxiGroup__BF__q128__contrast_mean",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "TaxiGroup__Generic__q128__direct_vs_full",
+      "max_abs": 1.7763568394002505e-14,
+      "relative_fro": 6.741703523726978e-16,
+      "ok": true
+    },
+    {
+      "label": "TaxiGroup__Generic__q128__variance_diagonal",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "TaxiGroup__Generic__q128__contrast_mean",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    }
+  ],
+  "protocol_sha256": "fa18f752fb5144d09a81e506f859c49db8e6584cca84a537abd529e3d7a9e445"
+}

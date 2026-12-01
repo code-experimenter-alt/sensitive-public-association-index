@@ -1,0 +1,783 @@
+{
+  "source": {
+    "run_sha256": "6d53da35a99854b05a3a8725504ec4e412bdadcf48f61eb66b0332a80994cb5e",
+    "summary_sha256": "44e8ab05b1d8bc7155f4e3fe35b4d2a1493635654647cf54fae773ad509307b1",
+    "protocol_sha256": "927c6508375b9f1982ab78e04b8b54555c98e4d27c033657afbf72ac58a6decc",
+    "independent_task": "97913b07524b42d9abd5cd8e8aa365d4",
+    "scope": "VERIFIED_READ_ONLY"
+  },
+  "metrics": [
+    {
+      "J": 5.8817099360948895,
+      "candidate": "S8",
+      "cohort": "Design128",
+      "conditional_mse": 14.648793171883957,
+      "graph_prior_mse": 37.06702586245436,
+      "n": 128,
+      "noise_variance": 0.801064688122791,
+      "squared_bias": 13.847728483761166,
+      "uniform_prior_mse": 237.65529168736805
+    },
+    {
+      "J": 0.3995308192846445,
+      "candidate": "S8",
+      "cohort": "Uniform512",
+      "conditional_mse": 19.59198592520404,
+      "graph_prior_mse": 19.591862444805077,
+      "n": 512,
+      "noise_variance": 3.0056117104250326e-10,
+      "squared_bias": 19.59198592490348,
+      "uniform_prior_mse": 23.92474320850544
+    },
+    {
+      "J": 32.43105906808657,
+      "candidate": "S8",
+      "cohort": "Mixture512",
+      "conditional_mse": 106215.73278022313,
+      "graph_prior_mse": 106190.74457156385,
+      "n": 512,
+      "noise_variance": 0.000004372333002996168,
+      "squared_bias": 106215.7327758508,
+      "uniform_prior_mse": 291.0593134786451
+    },
+    {
+      "J": 10.626487280658587,
+      "candidate": "S8",
+      "cohort": "Stratum0",
+      "conditional_mse": 444.7656535889698,
+      "graph_prior_mse": 1475.9067224610114,
+      "n": 88,
+      "noise_variance": 1.8887443661730365,
+      "squared_bias": 442.87690922279677,
+      "uniform_prior_mse": 569.1377168915599
+    },
+    {
+      "J": 409.1160318277711,
+      "candidate": "S8",
+      "cohort": "Stratum1",
+      "conditional_mse": 2736682.9642786193,
+      "graph_prior_mse": 2736093.640601828,
+      "n": 88,
+      "noise_variance": 0.00008874757851456948,
+      "squared_bias": 2736682.964189871,
+      "uniform_prior_mse": 38792.526111809
+    },
+    {
+      "J": 74.84352138894432,
+      "candidate": "S8",
+      "cohort": "Stratum2",
+      "conditional_mse": 29003.509300586087,
+      "graph_prior_mse": 28998.401796752198,
+      "n": 84,
+      "noise_variance": 7.686166717435532e-7,
+      "squared_bias": 29003.509299817473,
+      "uniform_prior_mse": 7625.743106648847
+    },
+    {
+      "J": 32.41509615236934,
+      "candidate": "S8",
+      "cohort": "Stratum3",
+      "conditional_mse": 13916.923922156926,
+      "graph_prior_mse": 13916.282895726707,
+      "n": 84,
+      "noise_variance": 1.6218948637048304e-7,
+      "squared_bias": 13916.923921994738,
+      "uniform_prior_mse": 15104.076485793894
+    },
+    {
+      "J": 1.6380257089456576,
+      "candidate": "S8",
+      "cohort": "Stratum4",
+      "conditional_mse": 30.31112811256002,
+      "graph_prior_mse": 30.30631040382864,
+      "n": 84,
+      "noise_variance": 1.3578040997176234e-9,
+      "squared_bias": 30.311128111202216,
+      "uniform_prior_mse": 0.7341162026577227
+    },
+    {
+      "J": 1.0431178273757692e-7,
+      "candidate": "S8",
+      "cohort": "Stratum5",
+      "conditional_mse": 4.2077630924660375e-14,
+      "graph_prior_mse": 4.206825923216172e-14,
+      "n": 84,
+      "noise_variance": 1.2018949157662963e-24,
+      "squared_bias": 4.207763092345847e-14,
+      "uniform_prior_mse": 0.6078842472657232
+    },
+    {
+      "J": 6.175894242453104,
+      "candidate": "S64",
+      "cohort": "Design128",
+      "conditional_mse": 73.6030058847667,
+      "graph_prior_mse": 37.06702586245436,
+      "n": 128,
+      "noise_variance": 0.754243484054541,
+      "squared_bias": 72.84876240071218,
+      "uniform_prior_mse": 237.65529168736805
+    },
+    {
+      "J": 0.39953049650897837,
+      "candidate": "S64",
+      "cohort": "Uniform512",
+      "conditional_mse": 19.678625427017785,
+      "graph_prior_mse": 19.591862444805077,
+      "n": 512,
+      "noise_variance": 9.047532125448791e-9,
+      "squared_bias": 19.678625417970252,
+      "uniform_prior_mse": 23.92474320850544
+    },
+    {
+      "J": 12.415644185625958,
+      "candidate": "S64",
+      "cohort": "Mixture512",
+      "conditional_mse": 1539.956787179378,
+      "graph_prior_mse": 106190.74457156385,
+      "n": 512,
+      "noise_variance": 2.2664285422776684,
+      "squared_bias": 1537.6903586371002,
+      "uniform_prior_mse": 291.0593134786451
+    },
+    {
+      "J": 11.388664663970543,
+      "candidate": "S64",
+      "cohort": "Stratum0",
+      "conditional_mse": 352.1268397877277,
+      "graph_prior_mse": 1475.9067224610114,
+      "n": 88,
+      "noise_variance": 1.8319489588086137,
+      "squared_bias": 350.2948908289191,
+      "uniform_prior_mse": 569.1377168915599
+    },
+    {
+      "J": 115.93351758451581,
+      "candidate": "S64",
+      "cohort": "Stratum1",
+      "conditional_mse": 4094.6064910808677,
+      "graph_prior_mse": 2736093.640601828,
+      "n": 88,
+      "noise_variance": 44.09318567315251,
+      "squared_bias": 4050.5133054077146,
+      "uniform_prior_mse": 38792.526111809
+    },
+    {
+      "J": 74.84265287042074,
+      "candidate": "S64",
+      "cohort": "Stratum2",
+      "conditional_mse": 31580.91194323932,
+      "graph_prior_mse": 28998.401796752198,
+      "n": 84,
+      "noise_variance": 0.00002089953902784387,
+      "squared_bias": 31580.911922339783,
+      "uniform_prior_mse": 7625.743106648847
+    },
+    {
+      "J": 32.41491024242326,
+      "candidate": "S64",
+      "cohort": "Stratum3",
+      "conditional_mse": 14133.772592618861,
+      "graph_prior_mse": 13916.282895726707,
+      "n": 84,
+      "noise_variance": 0.000004819278562514602,
+      "squared_bias": 14133.772587799578,
+      "uniform_prior_mse": 15104.076485793894
+    },
+    {
+      "J": 1.6380242294064484,
+      "candidate": "S64",
+      "cohort": "Stratum4",
+      "conditional_mse": 33.72505630940434,
+      "graph_prior_mse": 30.30631040382864,
+      "n": 84,
+      "noise_variance": 3.744416913430903e-8,
+      "squared_bias": 33.72505627196017,
+      "uniform_prior_mse": 0.7341162026577227
+    },
+    {
+      "J": 1.043117827375756e-7,
+      "candidate": "S64",
+      "cohort": "Stratum5",
+      "conditional_mse": 4.651559498383565e-14,
+      "graph_prior_mse": 4.206825923216172e-14,
+      "n": 84,
+      "noise_variance": 2.8739079769532953e-23,
+      "squared_bias": 4.651559495509658e-14,
+      "uniform_prior_mse": 0.6078842472657232
+    },
+    {
+      "J": 6.1876666072301365,
+      "candidate": "S256",
+      "cohort": "Design128",
+      "conditional_mse": 66.50093984587286,
+      "graph_prior_mse": 37.06702586245436,
+      "n": 128,
+      "noise_variance": 0.7499291360714594,
+      "squared_bias": 65.75101070980139,
+      "uniform_prior_mse": 237.65529168736805
+    },
+    {
+      "J": 0.399530196898281,
+      "candidate": "S256",
+      "cohort": "Uniform512",
+      "conditional_mse": 19.76004985825888,
+      "graph_prior_mse": 19.591862444805077,
+      "n": 512,
+      "noise_variance": 1.278972766723647e-8,
+      "squared_bias": 19.76004984546915,
+      "uniform_prior_mse": 23.92474320850544
+    },
+    {
+      "J": 11.267633585716268,
+      "candidate": "S256",
+      "cohort": "Mixture512",
+      "conditional_mse": 422.50341694799107,
+      "graph_prior_mse": 106190.74457156385,
+      "n": 512,
+      "noise_variance": 2.896825659065448,
+      "squared_bias": 419.60659128892564,
+      "uniform_prior_mse": 291.0593134786451
+    },
+    {
+      "J": 11.417939785393303,
+      "candidate": "S256",
+      "cohort": "Stratum0",
+      "conditional_mse": 344.94768744974505,
+      "graph_prior_mse": 1475.9067224610114,
+      "n": 88,
+      "noise_variance": 1.8245484316530307,
+      "squared_bias": 343.123139018092,
+      "uniform_prior_mse": 569.1377168915599
+    },
+    {
+      "J": 117.32177531467687,
+      "candidate": "S256",
+      "cohort": "Stratum1",
+      "conditional_mse": 4057.6061338432337,
+      "graph_prior_mse": 2736093.640601828,
+      "n": 88,
+      "noise_variance": 44.75726356177288,
+      "squared_bias": 4012.8488702814616,
+      "uniform_prior_mse": 38792.526111809
+    },
+    {
+      "J": 44.596377938948486,
+      "candidate": "S256",
+      "cohort": "Stratum2",
+      "conditional_mse": 3738.839543450366,
+      "graph_prior_mse": 28998.401796752198,
+      "n": 84,
+      "noise_variance": 12.81191138927648,
+      "squared_bias": 3726.0276320610888,
+      "uniform_prior_mse": 7625.743106648847
+    },
+    {
+      "J": 32.41473802073532,
+      "candidate": "S256",
+      "cohort": "Stratum3",
+      "conditional_mse": 14324.595254788996,
+      "graph_prior_mse": 13916.282895726707,
+      "n": 84,
+      "noise_variance": 0.000006658303820369307,
+      "squared_bias": 14324.595248130694,
+      "uniform_prior_mse": 15104.076485793894
+    },
+    {
+      "J": 1.6380228597358377,
+      "candidate": "S256",
+      "cohort": "Stratum4",
+      "conditional_mse": 36.578431203663825,
+      "graph_prior_mse": 30.30631040382864,
+      "n": 84,
+      "noise_variance": 5.160205057221501e-8,
+      "squared_bias": 36.578431152061775,
+      "uniform_prior_mse": 0.7341162026577227
+    },
+    {
+      "J": 1.0431178273757433e-7,
+      "candidate": "S256",
+      "cohort": "Stratum5",
+      "conditional_mse": 5.021614016824282e-14,
+      "graph_prior_mse": 4.206825923216172e-14,
+      "n": 84,
+      "noise_variance": 3.8947643159517127e-23,
+      "squared_bias": 5.021614012929518e-14,
+      "uniform_prior_mse": 0.6078842472657232
+    },
+    {
+      "J": 6.191079822229526,
+      "candidate": "S1024",
+      "cohort": "Design128",
+      "conditional_mse": 48.5629037454615,
+      "graph_prior_mse": 37.06702586245436,
+      "n": 128,
+      "noise_variance": 0.7490227701712255,
+      "squared_bias": 47.813880975290274,
+      "uniform_prior_mse": 237.65529168736805
+    },
+    {
+      "J": 0.3995295907793757,
+      "candidate": "S1024",
+      "cohort": "Uniform512",
+      "conditional_mse": 19.937340297160162,
+      "graph_prior_mse": 19.591862444805077,
+      "n": 512,
+      "noise_variance": 1.898602729963407e-8,
+      "squared_bias": 19.937340278174137,
+      "uniform_prior_mse": 23.92474320850544
+    },
+    {
+      "J": 10.795361233368848,
+      "candidate": "S1024",
+      "cohort": "Mixture512",
+      "conditional_mse": 189.40685298140554,
+      "graph_prior_mse": 106190.74457156385,
+      "n": 512,
+      "noise_variance": 3.227168600261848,
+      "squared_bias": 186.17968438114366,
+      "uniform_prior_mse": 291.0593134786451
+    },
+    {
+      "J": 11.42653351101568,
+      "candidate": "S1024",
+      "cohort": "Stratum0",
+      "conditional_mse": 332.43599182577395,
+      "graph_prior_mse": 1475.9067224610114,
+      "n": 88,
+      "noise_variance": 1.8232463168967086,
+      "squared_bias": 330.6127455088772,
+      "uniform_prior_mse": 569.1377168915599
+    },
+    {
+      "J": 117.9320500157283,
+      "candidate": "S1024",
+      "cohort": "Stratum1",
+      "conditional_mse": 4083.3676119874285,
+      "graph_prior_mse": 2736093.640601828,
+      "n": 88,
+      "noise_variance": 45.10945446558576,
+      "squared_bias": 4038.258157521843,
+      "uniform_prior_mse": 38792.526111809
+    },
+    {
+      "J": 44.67242792184824,
+      "candidate": "S1024",
+      "cohort": "Stratum2",
+      "conditional_mse": 3734.3711251082145,
+      "graph_prior_mse": 28998.401796752198,
+      "n": 84,
+      "noise_variance": 12.826658484293965,
+      "squared_bias": 3721.544466623919,
+      "uniform_prior_mse": 7625.743106648847
+    },
+    {
+      "J": 23.881810602153394,
+      "candidate": "S1024",
+      "cohort": "Stratum3",
+      "conditional_mse": 6187.629237117491,
+      "graph_prior_mse": 13916.282895726707,
+      "n": 84,
+      "noise_variance": 4.723705837036659,
+      "squared_bias": 6182.905531280454,
+      "uniform_prior_mse": 15104.076485793894
+    },
+    {
+      "J": 1.6380200911219494,
+      "candidate": "S1024",
+      "cohort": "Stratum4",
+      "conditional_mse": 41.51068907946781,
+      "graph_prior_mse": 30.30631040382864,
+      "n": 84,
+      "noise_variance": 7.474198541656602e-8,
+      "squared_bias": 41.51068900472582,
+      "uniform_prior_mse": 0.7341162026577227
+    },
+    {
+      "J": 1.043117827375718e-7,
+      "candidate": "S1024",
+      "cohort": "Stratum5",
+      "conditional_mse": 5.703788207515423e-14,
+      "graph_prior_mse": 4.206825923216172e-14,
+      "n": 84,
+      "noise_variance": 5.523190712800102e-23,
+      "squared_bias": 5.703788201992233e-14,
+      "uniform_prior_mse": 0.6078842472657232
+    },
+    {
+      "J": 6.192954808440479,
+      "candidate": "identity",
+      "cohort": "Design128",
+      "conditional_mse": 52.78029538152491,
+      "graph_prior_mse": 37.06702586245436,
+      "n": 128,
+      "noise_variance": 0.7488701833867282,
+      "squared_bias": 52.03142519813818,
+      "uniform_prior_mse": 237.65529168736805
+    },
+    {
+      "J": 0.3801270726043568,
+      "candidate": "identity",
+      "cohort": "Uniform512",
+      "conditional_mse": 14.927102839341904,
+      "graph_prior_mse": 19.591862444805077,
+      "n": 512,
+      "noise_variance": 0.017113162166916798,
+      "squared_bias": 14.909989677174991,
+      "uniform_prior_mse": 23.92474320850544
+    },
+    {
+      "J": 10.615076263169236,
+      "candidate": "identity",
+      "cohort": "Mixture512",
+      "conditional_mse": 426.01047160121186,
+      "graph_prior_mse": 106190.74457156385,
+      "n": 512,
+      "noise_variance": 3.424665863425794,
+      "squared_bias": 422.585805737786,
+      "uniform_prior_mse": 291.0593134786451
+    },
+    {
+      "J": 11.431335718049427,
+      "candidate": "identity",
+      "cohort": "Stratum0",
+      "conditional_mse": 779.4113255961588,
+      "graph_prior_mse": 1475.9067224610114,
+      "n": 88,
+      "noise_variance": 1.823356208825195,
+      "squared_bias": 777.5879693873336,
+      "uniform_prior_mse": 569.1377168915599
+    },
+    {
+      "J": 118.49196137094468,
+      "candidate": "identity",
+      "cohort": "Stratum1",
+      "conditional_mse": 4821.36442024542,
+      "graph_prior_mse": 2736093.640601828,
+      "n": 88,
+      "noise_variance": 45.47697854276305,
+      "squared_bias": 4775.887441702656,
+      "uniform_prior_mse": 38792.526111809
+    },
+    {
+      "J": 44.7217884931222,
+      "candidate": "identity",
+      "cohort": "Stratum2",
+      "conditional_mse": 6138.079613162272,
+      "graph_prior_mse": 28998.401796752198,
+      "n": 84,
+      "noise_variance": 12.841790996486184,
+      "squared_bias": 6125.237822165786,
+      "uniform_prior_mse": 7625.743106648847
+    },
+    {
+      "J": 23.8976889751363,
+      "candidate": "identity",
+      "cohort": "Stratum3",
+      "conditional_mse": 5680.611262634063,
+      "graph_prior_mse": 13916.282895726707,
+      "n": 84,
+      "noise_variance": 4.725959835715864,
+      "squared_bias": 5675.885302798347,
+      "uniform_prior_mse": 15104.076485793894
+    },
+    {
+      "J": 1.542161848143552,
+      "candidate": "identity",
+      "cohort": "Stratum4",
+      "conditional_mse": 30.217079602723423,
+      "graph_prior_mse": 30.30631040382864,
+      "n": 84,
+      "noise_variance": 0.08350593371071804,
+      "squared_bias": 30.133573669012694,
+      "uniform_prior_mse": 0.7341162026577227
+    },
+    {
+      "J": 1.0431178260198669e-7,
+      "candidate": "identity",
+      "cohort": "Stratum5",
+      "conditional_mse": 5.712472373769555e-14,
+      "graph_prior_mse": 4.206825923216172e-14,
+      "n": 84,
+      "noise_variance": 1.3558885505105203e-16,
+      "squared_bias": 5.698913488264452e-14,
+      "uniform_prior_mse": 0.6078842472657232
+    }
+  ],
+  "per_candidate": [
+    {
+      "candidate": "S8",
+      "m": 9,
+      "k": 240,
+      "objective": 5.826888144926786,
+      "actual_charge_bytes": 44748011,
+      "public_charge_bytes": 44747963,
+      "projected_state_bytes": 17280,
+      "native_median_seconds": 0.028107856400310993,
+      "native_service_seconds": [
+        0.028107856400310993,
+        0.028338567353785038,
+        0.027637507766485214
+      ],
+      "service_lifetime_peak_rss_bytes": 82784256,
+      "build_lifetime_peak_rss_bytes": 428605440,
+      "build_phases": [
+        {
+          "phase": "read_all_counts",
+          "rss_after_bytes": 244875264,
+          "rss_before_bytes": 125231104,
+          "seconds": 0.6765755517408252
+        },
+        {
+          "phase": "construct_projected_state",
+          "rss_after_bytes": 245526528,
+          "rss_before_bytes": 244875264,
+          "seconds": 0.008230309933423996
+        },
+        {
+          "phase": "private_release",
+          "rss_after_bytes": 245858304,
+          "rss_before_bytes": 245612544,
+          "seconds": 0.00015230942517518997
+        },
+        {
+          "phase": "serialize_release",
+          "rss_after_bytes": 245858304,
+          "rss_before_bytes": 245858304,
+          "seconds": 0.00008964445441961288
+        }
+      ],
+      "service_phases": [
+        {
+          "phase": "load_service_state",
+          "rss_after_bytes": 82132992,
+          "rss_before_bytes": 38002688,
+          "seconds": 0.04115211497992277
+        }
+      ]
+    },
+    {
+      "candidate": "S64",
+      "m": 65,
+      "k": 240,
+      "objective": 6.118130604993662,
+      "actual_charge_bytes": 44856320,
+      "public_charge_bytes": 44856047,
+      "projected_state_bytes": 124800,
+      "native_median_seconds": 0.02738108579069376,
+      "native_service_seconds": [
+        0.02738108579069376,
+        0.02755082957446575,
+        0.026748829521238804
+      ],
+      "service_lifetime_peak_rss_bytes": 82972672,
+      "build_lifetime_peak_rss_bytes": 429494272,
+      "build_phases": [
+        {
+          "phase": "read_all_counts",
+          "rss_after_bytes": 246099968,
+          "rss_before_bytes": 126685184,
+          "seconds": 0.38528837636113167
+        },
+        {
+          "phase": "construct_projected_state",
+          "rss_after_bytes": 246296576,
+          "rss_before_bytes": 246099968,
+          "seconds": 0.007584448903799057
+        },
+        {
+          "phase": "private_release",
+          "rss_after_bytes": 246599680,
+          "rss_before_bytes": 246382592,
+          "seconds": 0.00027792342007160187
+        },
+        {
+          "phase": "serialize_release",
+          "rss_after_bytes": 246599680,
+          "rss_before_bytes": 246599680,
+          "seconds": 0.00011813454329967499
+        }
+      ],
+      "service_phases": [
+        {
+          "phase": "load_service_state",
+          "rss_after_bytes": 82132992,
+          "rss_before_bytes": 38006784,
+          "seconds": 0.04127112869173288
+        }
+      ]
+    },
+    {
+      "candidate": "S256",
+      "m": 257,
+      "k": 240,
+      "objective": 6.129785243126818,
+      "actual_charge_bytes": 45228251,
+      "public_charge_bytes": 45228217,
+      "projected_state_bytes": 493440,
+      "native_median_seconds": 0.027697188779711723,
+      "native_service_seconds": [
+        0.027756975032389164,
+        0.027697188779711723,
+        0.027642293833196163
+      ],
+      "service_lifetime_peak_rss_bytes": 82997248,
+      "build_lifetime_peak_rss_bytes": 429740032,
+      "build_phases": [
+        {
+          "phase": "read_all_counts",
+          "rss_after_bytes": 246087680,
+          "rss_before_bytes": 126595072,
+          "seconds": 0.3823039662092924
+        },
+        {
+          "phase": "construct_projected_state",
+          "rss_after_bytes": 246284288,
+          "rss_before_bytes": 246087680,
+          "seconds": 0.008452130481600761
+        },
+        {
+          "phase": "private_release",
+          "rss_after_bytes": 246611968,
+          "rss_before_bytes": 246370304,
+          "seconds": 0.0007255850359797478
+        },
+        {
+          "phase": "serialize_release",
+          "rss_after_bytes": 246611968,
+          "rss_before_bytes": 246611968,
+          "seconds": 0.00020774081349372864
+        }
+      ],
+      "service_phases": [
+        {
+          "phase": "load_service_state",
+          "rss_after_bytes": 82382848,
+          "rss_before_bytes": 38010880,
+          "seconds": 0.041850446723401546
+        }
+      ]
+    },
+    {
+      "candidate": "S1024",
+      "m": 1025,
+      "k": 240,
+      "objective": 6.133164319915024,
+      "actual_charge_bytes": 46714886,
+      "public_charge_bytes": 46714782,
+      "projected_state_bytes": 1968000,
+      "native_median_seconds": 0.027612388134002686,
+      "native_service_seconds": [
+        0.027829471975564957,
+        0.027612388134002686,
+        0.027295812033116817
+      ],
+      "service_lifetime_peak_rss_bytes": 85282816,
+      "build_lifetime_peak_rss_bytes": 428789760,
+      "build_phases": [
+        {
+          "phase": "read_all_counts",
+          "rss_after_bytes": 246390784,
+          "rss_before_bytes": 126656512,
+          "seconds": 0.38275022339075804
+        },
+        {
+          "phase": "construct_projected_state",
+          "rss_after_bytes": 246587392,
+          "rss_before_bytes": 246390784,
+          "seconds": 0.011987649835646152
+        },
+        {
+          "phase": "private_release",
+          "rss_after_bytes": 246882304,
+          "rss_before_bytes": 246673408,
+          "seconds": 0.0024445978924632072
+        },
+        {
+          "phase": "serialize_release",
+          "rss_after_bytes": 246882304,
+          "rss_before_bytes": 246882304,
+          "seconds": 0.0005305539816617966
+        }
+      ],
+      "service_phases": [
+        {
+          "phase": "load_service_state",
+          "rss_after_bytes": 84627456,
+          "rss_before_bytes": 38346752,
+          "seconds": 0.04336220119148493
+        }
+      ]
+    },
+    {
+      "candidate": "identity",
+      "m": 1048576,
+      "k": 240,
+      "objective": 6.134826531082118,
+      "actual_charge_bytes": 2325927912,
+      "public_charge_bytes": 2325927956,
+      "projected_state_bytes": 2013265920,
+      "native_median_seconds": 0.028074507601559162,
+      "native_service_seconds": [
+        0.028074507601559162,
+        0.028431445360183716,
+        0.027901770547032356
+      ],
+      "service_lifetime_peak_rss_bytes": 2363899904,
+      "build_lifetime_peak_rss_bytes": 2564317184,
+      "build_phases": [
+        {
+          "phase": "read_all_counts",
+          "rss_after_bytes": 299421696,
+          "rss_before_bytes": 143331328,
+          "seconds": 0.2897614138200879
+        },
+        {
+          "phase": "construct_projected_state",
+          "rss_after_bytes": 2330034176,
+          "rss_before_bytes": 299421696,
+          "seconds": 7.34686662722379
+        },
+        {
+          "phase": "private_release",
+          "rss_after_bytes": 2330402816,
+          "rss_before_bytes": 2330193920,
+          "seconds": 2.4419556315988302
+        },
+        {
+          "phase": "serialize_release",
+          "rss_after_bytes": 2330320896,
+          "rss_before_bytes": 2330402816,
+          "seconds": 0.6980134202167392
+        }
+      ],
+      "service_phases": [
+        {
+          "phase": "load_service_state",
+          "rss_after_bytes": 2112880640,
+          "rss_before_bytes": 38240256,
+          "seconds": 7.5333019914105535
+        }
+      ]
+    }
+  ],
+  "selected_by_budget": {
+    "64": "S8",
+    "128": "S8",
+    "256": "S8",
+    "4096": "S8"
+  },
+  "stratum_population_sizes": [
+    8,
+    56,
+    192,
+    768,
+    195567,
+    851985
+  ],
+  "cohort_roles": {
+    "Design128": "0.99 selection weight",
+    "Mixture512": "fixed evaluation; no selection weight",
+    "Stratified512": "fixed public strata; no selection weight",
+    "Uniform512": "coverage-design; 0.01 selection weight"
+  }
+}

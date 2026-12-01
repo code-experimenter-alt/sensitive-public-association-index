@@ -1,0 +1,86 @@
+{
+  "status": "MEASURED_PUBLIC_SERVICE",
+  "measurement_id": "HashTime8_identity",
+  "physical_plan_id": "HashTime8_identity__Generic_b1",
+  "backend": "Generic",
+  "cache": null,
+  "block_rows": 1,
+  "q": 128,
+  "r": 8,
+  "public_J": 1892.2288710021687,
+  "public_J_components": {
+    "public128": 1862.5885280142152,
+    "uniform512": 4826.622826809575
+  },
+  "state": "public_zero",
+  "outputs": {
+    "answers": [
+      128
+    ],
+    "full_cov": [
+      128,
+      128
+    ],
+    "contrast_variance": [
+      8
+    ],
+    "contrast_covariance": [
+      8,
+      8
+    ]
+  },
+  "all_requested_outputs_resident_through_serialization": true,
+  "cold_loading_through_serialization_in_trace": true,
+  "generic_key_svd_preparation_is_separate": true,
+  "bf_mode_cache_construction_in_cold_trace": true,
+  "inventory": {
+    "array_payload_bytes": 146407240,
+    "python_metadata_bytes": 4084,
+    "foreign_backing_types": []
+  },
+  "represented_live_bytes": 146411324,
+  "allocator_traced_current_bytes": 146736705,
+  "allocator_traced_peak_bytes": 157958798,
+  "native_reserve_bytes": 262144,
+  "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+  "charged_peak_bytes": 158220942,
+  "budget_pass": {
+    "16": false,
+    "32": false,
+    "64": false,
+    "128": false,
+    "256": true
+  },
+  "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+  "strict_less": true,
+  "budget_is_process_rss": false,
+  "native_allocator_bound_proved": false,
+  "process_rss_after_imports_bytes": 35815424,
+  "process_rss_end_bytes": 195604480,
+  "process_lifetime_rss_peak_bytes": 1228345344,
+  "input_bundle_sha256": "324d844e927c64a20dca411c77a16160ca38a9bc9f3cce7421ea0e18cbf567ec",
+  "outputs_sha256": "77499830510ec9d9f6811d1c558d68960ec886419726a6148fca67d0ba258aa4",
+  "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+  "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+  "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+  "runtime_guard": {
+    "numpy": "2.3.5",
+    "dynamic_checks": "passed",
+    "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+    "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+  },
+  "instrumented_timings_are_not_latency_results": true,
+  "protected_relation_read": false,
+  "elapsed_end_epoch": 1795813136.1714559,
+  "original_science_deadline": 1795847389.9161437,
+  "nonzero_outputs_sha256": "28150f2907b9aeb93cce02865bbfbca5dc545e5dd9dd1899f27168c4358ae82e",
+  "nonzero_state_sha256": "5cf6aeb9b249d795d798678becc7e58e2d686d9f0742f83ddd4e800fa4dfd2be",
+  "nonzero_state_shape": [
+    4096,
+    216
+  ],
+  "nonzero_public_seed": 1934,
+  "nonzero_check_after_trace": true,
+  "zero_trace_contract_unchanged": true,
+  "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39"
+}

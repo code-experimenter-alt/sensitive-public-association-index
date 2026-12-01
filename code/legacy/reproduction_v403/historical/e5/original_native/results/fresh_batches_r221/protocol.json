@@ -1,0 +1,35 @@
+{
+  "status": "PUBLIC_PROTOCOL_FROZEN",
+  "seeds": [
+    202611271,
+    202611272,
+    202611273
+  ],
+  "cohorts": [
+    "design_keys_new_intervals",
+    "unseen_uniform",
+    "unseen_mixture"
+  ],
+  "per_batch": 128,
+  "batches_per_cohort": 3,
+  "lengths": [
+    1,
+    7,
+    30,
+    90
+  ],
+  "per_length": 32,
+  "normal_days": 365,
+  "exclude_old_query_triples": true,
+  "exclude_design_keys_in_unseen_cohorts": true,
+  "design_objectives": [
+    0,
+    0.01
+  ],
+  "selection_data": "old Public128 and Uniform512 public model only",
+  "selection_budget_mib": 3,
+  "family": "existing 12 layouts and frozen 144 physical plans",
+  "new_query_MSE_not_used_for_selection": true,
+  "deadline": 1795801352.024766,
+  "source_sha": "427c2a5682370ba3746804192232a97282e3fbb9a6c2c5b62a6afee7ed0d647a"
+}

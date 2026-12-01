@@ -1,0 +1,15 @@
+{
+  "N": 1048576,
+  "T": 733,
+  "records": 6442892,
+  "nonzero_rows": 2710119,
+  "logical_sha256": "efa9e0fcbd22b0bbd6d000e8c8250f2d01c61651ec59c71c9401494dee53d13c",
+  "logical_encoding": "<i8 C-order x,y,count rows; sorted(x,y); no header",
+  "parquet_sha256": "a3401ea6523b6d8138c233c39fa7c80fec90878b4576c45fc9a83841afd2a3b5",
+  "source": {
+    "input_records": 6442892,
+    "blank_lines": 0,
+    "anomalies": {},
+    "policy": "all rows; first10 date bytes; y730/731/732 invalid/before/after"
+  }
+}

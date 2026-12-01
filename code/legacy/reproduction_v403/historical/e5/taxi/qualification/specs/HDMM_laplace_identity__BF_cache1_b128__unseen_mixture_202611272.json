@@ -1,0 +1,24 @@
+{
+  "id": "HDMM_laplace_identity__BF_cache1_b128__unseen_mixture_202611272",
+  "measurement_id": "HDMM_laplace_identity",
+  "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+  "batch": "unseen_mixture_202611272",
+  "backend": "BF",
+  "cache": true,
+  "block_rows": 128,
+  "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__BF_cache1_b128.json",
+  "source_bundle_sha256": "5dadc4da7fad1a69a1a38a91a73512aecbe33e1da0e035f9327d327bff93c0ac",
+  "budgets_mib": [
+    3,
+    4,
+    8
+  ],
+  "public_J": 381.4538214078002,
+  "root": "/home/fuyue_spark2/association_vldb_20261127",
+  "cpu": 16,
+  "out": "/home/fuyue_spark2/association_vldb_20261127/work/revision_v400_20261128/results/E5_taxi_fresh/workers/HDMM_laplace_identity__BF_cache1_b128__unseen_mixture_202611272",
+  "bundle": "/home/fuyue_spark2/association_vldb_20261127/work/revision_v400_20261128/results/E5_taxi_fresh/bundles/HDMM_laplace_identity__BF_cache1_b128__unseen_mixture_202611272.npz",
+  "bundle_sha256": "e0156d728893f85cde3f50c233e96e168b2efbadb351b67b7fb45feaa4d3d9af",
+  "deadline_epoch": 1795812531.7478056,
+  "selection_freeze_sha256": "cc612c6b105119df6ba1cec17337e631bbe1fe1f63d5a3a91c45a6f2babad9e6"
+}

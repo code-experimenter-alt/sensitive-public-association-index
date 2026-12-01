@@ -1,0 +1,350 @@
+{
+  "status": "PUBLIC_FIT_EXPORTED",
+  "private_data_read": false,
+  "original_domain": [
+    266,
+    368
+  ],
+  "physical_group_domain": [
+    9,
+    368
+  ],
+  "other_group": 8,
+  "selected_fine_keys": [
+    42,
+    97,
+    115,
+    121,
+    150,
+    171,
+    218,
+    248
+  ],
+  "queries_file": "/home/fuyue_spark2/association_vldb_20261127/work/repro/metadata/taxi_public128.json",
+  "queries_sha256": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+  "queries_compact_noLF_sha256": "7b9bccbdff21812081547d121bb66f2173b354dafa237b58393e4d19ba90e92c",
+  "public_freeze_sha256": "91e10b34832408e9d56ccc7daad099522ef4fc20419c876091cc6845b256cd61",
+  "freeze_verification": "authorized wrapper verifies the full freeze file and passes its member SHA; this driver checks that query-file SHA and the original semantic SHA",
+  "interval_convention": "lo inclusive, hi exclusive",
+  "source_pins": {
+    "hdmm": {
+      "commit": "5aa9df93a46eb0bfd6fdbd6c0cf3df83a84c16bd",
+      "path": "/home/fuyue_spark2/association_vldb_20261127/inputs/vendors/hdmm"
+    },
+    "qs": {
+      "commit": "221015545135c162b79dc850e842d65824b54dd7",
+      "path": "/home/fuyue_spark2/association_vldb_20261127/inputs/vendors/qs"
+    },
+    "rpplus": {
+      "commit": "ff021b7711a19ec08d9cd623f0785466e820d44f",
+      "path": "/home/fuyue_spark2/association_vldb_20261127/inputs/vendors/rpplus"
+    }
+  },
+  "source_file_sha256": {
+    "qs/solver.py": "dbecd37ad331e119cc488e83f87b93687f1990167fdcca75065637ae261e4d4c",
+    "qs/smasher.py": "3808ba3f84755490ae739f409bcf6005c0e37196dee5024d8ceb1f3a786f4f54",
+    "qs/query.py": "a290db82c0940f09c1d1dfc7c9f4153a95a0af5bcce62f947e69b54cbb5f8e46",
+    "rpplus/resplan/ResPlan.py": "60f4ee37d25a2ee9c9205fcdc1f2384bfc6e3e38aa33088102e7c9c317c7f846",
+    "rpplus/resplan/utils.py": "2b786b22bcd1172884de0fb539775b1e88fcdf095e4ab7fa4bc239b887f2e461"
+  },
+  "requested_threads": 1,
+  "time_limit_seconds": 900,
+  "elapsed_seconds": 79.34519634605385,
+  "numpy": "2.3.5",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "pandas": "2.3.3",
+    "torch": "2.9.1+cpu",
+    "cvxpy": "1.7.5"
+  },
+  "export_sha256": "0e76d953f3a63dea469a790979378ad2580f91993bb4cd92ba8727fefdead881",
+  "array_inventory": {
+    "rows_fine": {
+      "role": "public_workload",
+      "shape": [
+        128,
+        3
+      ],
+      "dtype": "int64",
+      "nbytes": 3072
+    },
+    "rows_group": {
+      "role": "public_workload",
+      "shape": [
+        128,
+        3
+      ],
+      "dtype": "int64",
+      "nbytes": 3072
+    },
+    "selected_fine_keys": {
+      "role": "public_group_mapping",
+      "shape": [
+        8
+      ],
+      "dtype": "int64",
+      "nbytes": 64
+    },
+    "fine_to_group": {
+      "role": "public_group_mapping",
+      "shape": [
+        266
+      ],
+      "dtype": "int64",
+      "nbytes": 2128
+    },
+    "b00_B": {
+      "role": "raw_strategy",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 8
+    },
+    "b00_W": {
+      "role": "white_factor_numeric_cache",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 8
+    },
+    "b00_G": {
+      "role": "precision_numeric_cache",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 8
+    },
+    "b01_freq": {
+      "role": "raw_strategy",
+      "shape": [
+        4,
+        1
+      ],
+      "dtype": "int64",
+      "nbytes": 32
+    },
+    "b01_theta": {
+      "role": "raw_noise_variance_parameter",
+      "shape": [
+        4
+      ],
+      "dtype": "float64",
+      "nbytes": 32
+    },
+    "b01_var": {
+      "role": "noise_variance_numeric_cache",
+      "shape": [
+        4
+      ],
+      "dtype": "float64",
+      "nbytes": 32
+    },
+    "b01_std": {
+      "role": "white_coordinate_numeric_cache",
+      "shape": [
+        4
+      ],
+      "dtype": "float64",
+      "nbytes": 32
+    },
+    "b01_self": {
+      "role": "raw_strategy",
+      "shape": [
+        4
+      ],
+      "dtype": "bool",
+      "nbytes": 4
+    },
+    "b01_lambda": {
+      "role": "precision_numeric_cache",
+      "shape": [
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 72
+    },
+    "b02_B": {
+      "role": "raw_strategy",
+      "shape": [
+        367,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 1080448
+    },
+    "b02_W": {
+      "role": "white_factor_numeric_cache",
+      "shape": [
+        367,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 1080448
+    },
+    "b02_G": {
+      "role": "precision_numeric_cache",
+      "shape": [
+        368,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 1083392
+    },
+    "b03_freq": {
+      "role": "raw_strategy",
+      "shape": [
+        1468,
+        2
+      ],
+      "dtype": "int64",
+      "nbytes": 23488
+    },
+    "b03_theta": {
+      "role": "raw_noise_variance_parameter",
+      "shape": [
+        1468
+      ],
+      "dtype": "float64",
+      "nbytes": 11744
+    },
+    "b03_var": {
+      "role": "noise_variance_numeric_cache",
+      "shape": [
+        1468
+      ],
+      "dtype": "float64",
+      "nbytes": 11744
+    },
+    "b03_std": {
+      "role": "white_coordinate_numeric_cache",
+      "shape": [
+        1468
+      ],
+      "dtype": "float64",
+      "nbytes": 11744
+    },
+    "b03_self": {
+      "role": "raw_strategy",
+      "shape": [
+        1468
+      ],
+      "dtype": "bool",
+      "nbytes": 1468
+    },
+    "b03_lambda": {
+      "role": "precision_numeric_cache",
+      "shape": [
+        9,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 26496
+    }
+  },
+  "array_role_note": "cache arrays are optional; count only actually retained representations in serving memory, including all required public model arrays",
+  "precision_note": "raw strategy/noise-factor/variance primitives are authoritative; exported whitening/Gram/FFT caches are numerical evaluations, not outward certificates",
+  "calibration_note": "base native allocations only; apply fixed-time replacement sensitivity and AG calibration before any private release",
+  "method": "QS-convex-public-S+other",
+  "fit_seconds": 78.70181693206541,
+  "origins": {
+    "query": "/home/fuyue_spark2/association_vldb_20261127/inputs/vendors/qs/query.py",
+    "solver": "/home/fuyue_spark2/association_vldb_20261127/inputs/vendors/qs/solver.py",
+    "smasher": "/home/fuyue_spark2/association_vldb_20261127/inputs/vendors/qs/smasher.py"
+  },
+  "blocks": [
+    {
+      "id": "b00",
+      "attributes": [],
+      "class": "convexSolver",
+      "private_under_fixed_time_totals": false,
+      "noise_variance_scale": 163.1081501953089,
+      "native_public_weighted_variance": 4.306193724667052,
+      "kind": "dense_gaussian",
+      "raw_matrix": "b00_B",
+      "white_matrix": "b00_W",
+      "precision_matrix": "b00_G"
+    },
+    {
+      "id": "b01",
+      "attributes": [
+        0
+      ],
+      "class": "FourierSolver",
+      "private_under_fixed_time_totals": true,
+      "noise_variance_scale": 20.38851877440341,
+      "native_public_weighted_variance": 34.44954979735363,
+      "kind": "real_fourier_gaussian",
+      "shape": [
+        9
+      ],
+      "frequencies": "b01_freq",
+      "theta": "b01_theta",
+      "coordinate_variance": "b01_var",
+      "white_std": "b01_std",
+      "self_conjugate": "b01_self",
+      "precision_fft_lambda": "b01_lambda",
+      "precision_action": "prod(shape)*ifftn(lambda*fftn(X)).real",
+      "white_coordinates": "Re FFT/std; also Im FFT/std only for non-self-conjugate canonical frequencies",
+      "coordinate_reduction": "self-conjugate imaginary coordinates have zero signal; conjugate entries duplicate the same independent real/imaginary observations"
+    },
+    {
+      "id": "b02",
+      "attributes": [
+        1
+      ],
+      "class": "convexSolver",
+      "private_under_fixed_time_totals": false,
+      "noise_variance_scale": 10.931878965192789,
+      "native_public_weighted_variance": 64.25018929037354,
+      "kind": "dense_gaussian",
+      "raw_matrix": "b02_B",
+      "white_matrix": "b02_W",
+      "precision_matrix": "b02_G"
+    },
+    {
+      "id": "b03",
+      "attributes": [
+        0,
+        1
+      ],
+      "class": "KronFourierSolver",
+      "private_under_fixed_time_totals": true,
+      "noise_variance_scale": 1.1718571880489097,
+      "native_public_weighted_variance": 599.3693600006955,
+      "kind": "real_fourier_gaussian",
+      "shape": [
+        9,
+        368
+      ],
+      "frequencies": "b03_freq",
+      "theta": "b03_theta",
+      "coordinate_variance": "b03_var",
+      "white_std": "b03_std",
+      "self_conjugate": "b03_self",
+      "precision_fft_lambda": "b03_lambda",
+      "precision_action": "prod(shape)*ifftn(lambda*fftn(X)).real",
+      "white_coordinates": "Re FFT/std; also Im FFT/std only for non-self-conjugate canonical frequencies",
+      "coordinate_reduction": "self-conjugate imaginary coordinates have zero signal; conjugate entries duplicate the same independent real/imaginary observations"
+    }
+  ],
+  "official_settings": {
+    "convex_optimizer": "lbfgsb_fourier",
+    "convex_kwargs": null,
+    "hybrid_kron": false,
+    "use_jax": false,
+    "use_parallel": false
+  },
+  "phase_times": {
+    "decompose": 0.010820388793945312,
+    "solve": 78.68821573257446,
+    "assemble": 0.0027730464935302734
+  }
+}

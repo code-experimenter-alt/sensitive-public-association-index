@@ -1,0 +1,98 @@
+{
+  "status": "FROZEN_PUBLIC_PROTOCOL",
+  "N": 1048576,
+  "T": 733,
+  "epsilon": 0.5,
+  "delta": 1e-06,
+  "beta": 0.0,
+  "references": [
+    "graph",
+    "uniform"
+  ],
+  "time_layouts": [
+    "Identity",
+    "ExactTime",
+    "HashTime8",
+    "HashTime64"
+  ],
+  "selected_keys": [
+    166599,
+    385408,
+    453349,
+    478039,
+    595148,
+    676335,
+    861864,
+    981029
+  ],
+  "partition": "public128 eight singletons plus other",
+  "cohorts": {
+    "public128": 128,
+    "uniform512": 512,
+    "mixture512": 512
+  },
+  "inputs": {
+    "bf": {
+      "path": "/mnt/fy-data/association_vldb_20261127/work/repro/src/basis_free_compact.py",
+      "sha256": "c600b52b8832d5d3d0b6b4406a416761f436fcbfdf5412d5036e93123135860e"
+    },
+    "legacy": {
+      "path": "/mnt/fy-data/association_vldb_20261127/work/repro/src/legacy_private_index.py",
+      "sha256": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+    },
+    "totals": {
+      "path": "/mnt/fy-data/association_vldb_20261127/work/repro/data/processed/gowalla_time_totals.npy",
+      "sha256": "3a4da172c37e7558bb814f603a0226d54b79227aeea27903582e2232d7622f0a"
+    },
+    "counts": {
+      "path": "/mnt/fy-data/association_vldb_20261127/work/repro/data/processed/gowalla_counts.parquet",
+      "sha256": "a3401ea6523b6d8138c233c39fa7c80fec90878b4576c45fc9a83841afd2a3b5"
+    },
+    "references": {
+      "graph": {
+        "path": "/mnt/fy-data/association_vldb_20261127/work/repro/data/processed/gowalla_graph_prior.npy",
+        "sha256": "39cd620f972d808d296aa306040d5f608762407dddcf327f1c285f96441965fb"
+      },
+      "uniform": {
+        "path": "/mnt/fy-data/association_vldb_20261127/work/repro/data/processed/gowalla_uniform_prior.npy",
+        "sha256": "f71d9a3867d946fc04c5e9187e97badf84d29c5489bd664362bd77b61bc504f7"
+      }
+    },
+    "queries": {
+      "public128": {
+        "path": "/mnt/fy-data/association_vldb_20261127/work/repro/metadata/gowalla_public128.json",
+        "sha256": "1a77ae2215dbfc78e48f82fbb18e1323cbdb43bcede8669799cd3159fc33bd9b"
+      },
+      "uniform512": {
+        "path": "/mnt/fy-data/association_vldb_20261127/work/repro/metadata/gowalla_uniform512.json",
+        "sha256": "f8c193cfec7e3bc24ee6c747c132b9a28e3876058159647617c2b3edcff191da"
+      },
+      "mixture512": {
+        "path": "/mnt/fy-data/association_vldb_20261127/work/repro/metadata/gowalla_mixture512.json",
+        "sha256": "4cc1207d72a9ea20ffe24881724018d1e8cfd5bb3ab7f32eebe9e83e3f732489"
+      }
+    },
+    "budget_bytes": 16777216
+  },
+  "counts_logical_sha256_from_preprocessing": "efa9e0fcbd22b0bbd6d000e8c8250f2d01c61651ec59c71c9401494dee53d13c",
+  "selection_rule": "minimum public128 J within EACH reference among public-service budget-feasible, numerically valid layouts",
+  "memory_budget_bytes": 16777216,
+  "budget_sweep_mib": [
+    4,
+    8,
+    16
+  ],
+  "native_reserve_bytes": 262144,
+  "memory_contract": "q128 answers, full covariance and eight fixed pair contrasts simultaneously resident through serialization",
+  "noise_variance_method": "32-query full_cov blocks; q128 full_cov independently checked",
+  "truth_filtering": false,
+  "clipping": false,
+  "reference_cross_J_ranking": false,
+  "shared_deadline_epoch": 1795801352.024766,
+  "node_stop_epoch": 1795771478.2739725,
+  "threads": 1,
+  "node": "fy-SYS-6023H-6023H",
+  "numpy_version": "2.3.5",
+  "driver_sha256": "7d79f5ff2f1f96a854a853fcff0d3f62b78df42081b385b1c2fb2ab7eddb0c03",
+  "privacy_unit": "per-alternative fixed-public-time key replacement; alternatives are offline comparisons"
+}

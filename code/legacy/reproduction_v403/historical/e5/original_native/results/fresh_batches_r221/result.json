@@ -1,0 +1,1272 @@
+{
+  "status": "COMPLETE_FRESH_BATCH_EVALUATION",
+  "choices": [
+    {
+      "pool": "base8",
+      "alpha": 0.0,
+      "id": "ExactTime_Sother",
+      "physical_plan_id": "ExactTime_Sother__Generic_b1",
+      "J_objective": 1026.1492184698016,
+      "charge_design": 2224222
+    },
+    {
+      "pool": "base8",
+      "alpha": 0.01,
+      "id": "ExactTime_identity",
+      "physical_plan_id": "ExactTime_identity__BF_cache0_b1",
+      "J_objective": 1196.5435488267892,
+      "charge_design": 3008172
+    },
+    {
+      "pool": "full12",
+      "alpha": 0.0,
+      "id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b8",
+      "J_objective": 335.1019266097867,
+      "charge_design": 2224226
+    },
+    {
+      "pool": "full12",
+      "alpha": 0.01,
+      "id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache0_b1",
+      "J_objective": 408.44037778390503,
+      "charge_design": 3008172
+    }
+  ],
+  "batches": 9,
+  "queries": 1152,
+  "all_fresh_service_pass3": true,
+  "gates": [
+    {
+      "id": "ExactTime_Sother__design_keys_new_intervals_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224316,
+      "pass3": true,
+      "report_sha": "bbde0e2d799b267ae4793ddbf7ee220e862dfb3bc42fb729c7a748d857f098f9"
+    },
+    {
+      "id": "ExactTime_Sother__unseen_uniform_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224316,
+      "pass3": true,
+      "report_sha": "67a6f321c4e94f1c3d3ab461fca0d5e2445b7eb2f856df615ea311ebb95f9efa"
+    },
+    {
+      "id": "ExactTime_Sother__unseen_mixture_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224312,
+      "pass3": true,
+      "report_sha": "24fce5caedf78bb9d7ef2525be384810c3dbc96755aed6e81251e8c05cb01c04"
+    },
+    {
+      "id": "ExactTime_Sother__design_keys_new_intervals_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224152,
+      "pass3": true,
+      "report_sha": "88323c9d6bd66807bb7e266a174f40a4cc15c108eba1b54dee10dfef2fed468f"
+    },
+    {
+      "id": "ExactTime_Sother__unseen_uniform_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224316,
+      "pass3": true,
+      "report_sha": "41e51dd66393363e11a5ce963ffec89a309c5158602978cf4d72e11599f8f5f9"
+    },
+    {
+      "id": "ExactTime_Sother__unseen_mixture_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224316,
+      "pass3": true,
+      "report_sha": "fb8662a460f1bb6bba6a21c7133b1cfee072e50cd1c9614d5337f2ade82e4c76"
+    },
+    {
+      "id": "ExactTime_Sother__design_keys_new_intervals_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224271,
+      "pass3": true,
+      "report_sha": "69537617a819f087a10715bffc7276ce7e7e11bac6f76e3c8aba57f1710dfea7"
+    },
+    {
+      "id": "ExactTime_Sother__unseen_uniform_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224316,
+      "pass3": true,
+      "report_sha": "241247845a98d7c3b2b16db60145b3744f51934b7bcc18f9c0bec304364c4431"
+    },
+    {
+      "id": "ExactTime_Sother__unseen_mixture_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224271,
+      "pass3": true,
+      "report_sha": "cda9702507fb39b101e031709ecd8c8e95ce06d2768b398c346f53e833b1a41d"
+    },
+    {
+      "id": "ExactTime_identity__design_keys_new_intervals_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008176,
+      "pass3": true,
+      "report_sha": "84f7db5449b2938ae3dfb1f14b698ae920ecee502cc6f5ee035b538934b3d509"
+    },
+    {
+      "id": "ExactTime_identity__unseen_uniform_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008131,
+      "pass3": true,
+      "report_sha": "2fb0819e7f904e1cecd23ce4e1726b24c07fd015cb37ad5118acf1973f3370a3"
+    },
+    {
+      "id": "ExactTime_identity__unseen_mixture_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008172,
+      "pass3": true,
+      "report_sha": "2e6d3f299ff67f1122f485d1a6ed8081ab5c905660900e83b42995a94421af54"
+    },
+    {
+      "id": "ExactTime_identity__design_keys_new_intervals_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008172,
+      "pass3": true,
+      "report_sha": "bba30e83c1eb58ddb46483c40b596f18a32110dbca7bedb3e9a5c639e9677ad3"
+    },
+    {
+      "id": "ExactTime_identity__unseen_uniform_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008131,
+      "pass3": true,
+      "report_sha": "0b2878b27d67f4830e5dd7cbf83be4ecf4aef9d8378f724063dff67bbb01c396"
+    },
+    {
+      "id": "ExactTime_identity__unseen_mixture_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008260,
+      "pass3": true,
+      "report_sha": "26be11d650fa8cba908e229d103eeb948f1fc9e3e95442aaefe2c0e51a372b2a"
+    },
+    {
+      "id": "ExactTime_identity__design_keys_new_intervals_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008074,
+      "pass3": true,
+      "report_sha": "3a47a54a6e06afd384d791ba5963e8c8cd302d8186ccffaa6da2bbcf354cd81a"
+    },
+    {
+      "id": "ExactTime_identity__unseen_uniform_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008176,
+      "pass3": true,
+      "report_sha": "616cc8e4df5f88b5cdf9b1da4e091f592d76fb9110a7f486bcfe6c7cfd6c0d47"
+    },
+    {
+      "id": "ExactTime_identity__unseen_mixture_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008131,
+      "pass3": true,
+      "report_sha": "6e16e305f19db4bcd83338d5fa3eef958995917dceb85e14c0752a170db34192"
+    },
+    {
+      "id": "HDMM_laplace_Sother__design_keys_new_intervals_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224185,
+      "pass3": true,
+      "report_sha": "931ad7346fa7d66d8f303c273a7d07f8bc2c4d17ce4ad3f89bfab5e4f6530c35"
+    },
+    {
+      "id": "HDMM_laplace_Sother__unseen_uniform_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224275,
+      "pass3": true,
+      "report_sha": "d3f94ec3ffe90a97d0ea06d1d6b2526fbb964099408e0b4a5745d510e8cfecfd"
+    },
+    {
+      "id": "HDMM_laplace_Sother__unseen_mixture_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224316,
+      "pass3": true,
+      "report_sha": "1122dcd48c0ba6ee99a9997b6e1652356e6131e479664583167c991b6577781e"
+    },
+    {
+      "id": "HDMM_laplace_Sother__design_keys_new_intervals_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224271,
+      "pass3": true,
+      "report_sha": "7f20669b2e93f89bb8f3cb99db57fdd1208bf491b4fd578d9b07092fde556cb7"
+    },
+    {
+      "id": "HDMM_laplace_Sother__unseen_uniform_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224275,
+      "pass3": true,
+      "report_sha": "c8b4a881eb5207ec93f2c71826c6a62c18c86ffb9a286da6240b7f32e7fa661d"
+    },
+    {
+      "id": "HDMM_laplace_Sother__unseen_mixture_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224320,
+      "pass3": true,
+      "report_sha": "afc4c68b1088650f4a7789eb608813ed0495c67df6d1e7aa27733e54d628d5b4"
+    },
+    {
+      "id": "HDMM_laplace_Sother__design_keys_new_intervals_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224320,
+      "pass3": true,
+      "report_sha": "cd6ec1ae9844432598cc997dd512aa14f30446551b3516fb0a40a6a80521dd97"
+    },
+    {
+      "id": "HDMM_laplace_Sother__unseen_uniform_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224320,
+      "pass3": true,
+      "report_sha": "449e2408e96ed086f732895bdd0761c047c8b3e583de168b68de6217cb122a3d"
+    },
+    {
+      "id": "HDMM_laplace_Sother__unseen_mixture_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 2224275,
+      "pass3": true,
+      "report_sha": "e095d6b67f4744792b809c068001cccec95bcc34bc5c247d164d9c57ad6c7f9a"
+    },
+    {
+      "id": "HDMM_laplace_identity__design_keys_new_intervals_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008131,
+      "pass3": true,
+      "report_sha": "ee3466a4aa902bcab70a306395506c92e1aa06dd8cdbd2e217793dfff5267c29"
+    },
+    {
+      "id": "HDMM_laplace_identity__unseen_uniform_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008131,
+      "pass3": true,
+      "report_sha": "bb5f53fef48b9533daced207e3baf1a5edb5ae579efdeb53e36887005d2a8de9"
+    },
+    {
+      "id": "HDMM_laplace_identity__unseen_mixture_202611271",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008172,
+      "pass3": true,
+      "report_sha": "95e6c8dd2622fa820d38aea06b2ee66380684fba96e9f0d3c29a9178aa3da1d1"
+    },
+    {
+      "id": "HDMM_laplace_identity__design_keys_new_intervals_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008172,
+      "pass3": true,
+      "report_sha": "8c621fd98839c846f145cf1c43a30106384cc053800779b5467fb3b32c91d34a"
+    },
+    {
+      "id": "HDMM_laplace_identity__unseen_uniform_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008131,
+      "pass3": true,
+      "report_sha": "f62790d8b9a18a2e19f3355bea475298e1c8a32c4c9c7aefc365358f3ebe7aa7"
+    },
+    {
+      "id": "HDMM_laplace_identity__unseen_mixture_202611272",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008176,
+      "pass3": true,
+      "report_sha": "4b140e4e85c0742b293537764336e1a2fa38eee2828a7b10cd81308ec3ce5c86"
+    },
+    {
+      "id": "HDMM_laplace_identity__design_keys_new_intervals_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008074,
+      "pass3": true,
+      "report_sha": "ad90e6f35e6e596cb0be56694548a3273d8418e2f5d50c17d3c797b3a3359993"
+    },
+    {
+      "id": "HDMM_laplace_identity__unseen_uniform_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008074,
+      "pass3": true,
+      "report_sha": "67f84e0ab60e869bc9afb9166e9213c9e4aff1e0c15771543ff6fc7588fa0bd7"
+    },
+    {
+      "id": "HDMM_laplace_identity__unseen_mixture_202611273",
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "charge": 3008119,
+      "pass3": true,
+      "report_sha": "22495f866144351942094eac3a36d768f963925483439cdd319443ddb90ff441"
+    }
+  ],
+  "summary": [
+    {
+      "id": "Identity_identity",
+      "batch": "design_keys_new_intervals_202611271",
+      "cohort": "design_keys_new_intervals",
+      "mse": 3720.4582961891574,
+      "bias2": 677.5906956648332,
+      "variance": 3042.867600524324,
+      "J": 4119.874549534055
+    },
+    {
+      "id": "Identity_identity",
+      "batch": "unseen_uniform_202611271",
+      "cohort": "unseen_uniform",
+      "mse": 3932.476796194508,
+      "bias2": 540.6466940046447,
+      "variance": 3391.8301021898633,
+      "J": 4432.498640036164
+    },
+    {
+      "id": "Identity_identity",
+      "batch": "unseen_mixture_202611271",
+      "cohort": "unseen_mixture",
+      "mse": 6767.5409752379655,
+      "bias2": 1333.200512672745,
+      "variance": 5434.340462565218,
+      "J": 5930.205837335966
+    },
+    {
+      "id": "Identity_identity",
+      "batch": "design_keys_new_intervals_202611272",
+      "cohort": "design_keys_new_intervals",
+      "mse": 3709.5211851908316,
+      "bias2": 623.103670562541,
+      "variance": 3086.4175146282905,
+      "J": 4162.7265614176085
+    },
+    {
+      "id": "Identity_identity",
+      "batch": "unseen_uniform_202611272",
+      "cohort": "unseen_uniform",
+      "mse": 4277.485359640732,
+      "bias2": 652.0356332428382,
+      "variance": 3625.4497263978933,
+      "J": 4492.744865384542
+    },
+    {
+      "id": "Identity_identity",
+      "batch": "unseen_mixture_202611272",
+      "cohort": "unseen_mixture",
+      "mse": 6834.048159923665,
+      "bias2": 1158.632423954465,
+      "variance": 5675.415735969198,
+      "J": 6129.857837697995
+    },
+    {
+      "id": "Identity_identity",
+      "batch": "design_keys_new_intervals_202611273",
+      "cohort": "design_keys_new_intervals",
+      "mse": 3631.2187473905233,
+      "bias2": 570.5412270057934,
+      "variance": 3060.6775203847296,
+      "J": 4124.561427844668
+    },
+    {
+      "id": "Identity_identity",
+      "batch": "unseen_uniform_202611273",
+      "cohort": "unseen_uniform",
+      "mse": 4833.870593395249,
+      "bias2": 703.3409106357628,
+      "variance": 4130.5296827594875,
+      "J": 4925.669794705692
+    },
+    {
+      "id": "Identity_identity",
+      "batch": "unseen_mixture_202611273",
+      "cohort": "unseen_mixture",
+      "mse": 5853.983156547896,
+      "bias2": 1006.5547859459364,
+      "variance": 4847.42837060196,
+      "J": 5408.210316480148
+    },
+    {
+      "id": "Identity_Sother",
+      "batch": "design_keys_new_intervals_202611271",
+      "cohort": "design_keys_new_intervals",
+      "mse": 3248.672895653771,
+      "bias2": 628.1507640250389,
+      "variance": 2620.5221316287325,
+      "J": 3598.2911862428064
+    },
+    {
+      "id": "Identity_Sother",
+      "batch": "unseen_uniform_202611271",
+      "cohort": "unseen_uniform",
+      "mse": 16997276.03398094,
+      "bias2": 16997275.791878767,
+      "variance": 0.2421021722356006,
+      "J": 703195.4903989951
+    },
+    {
+      "id": "Identity_Sother",
+      "batch": "unseen_mixture_202611271",
+      "cohort": "unseen_mixture",
+      "mse": 438001759.53851044,
+      "bias2": 438001756.9576264,
+      "variance": 2.580884010798715,
+      "J": 6042255.614740705
+    },
+    {
+      "id": "Identity_Sother",
+      "batch": "design_keys_new_intervals_202611272",
+      "cohort": "design_keys_new_intervals",
+      "mse": 3267.6038030655372,
+      "bias2": 608.9139372001359,
+      "variance": 2658.689865865401,
+      "J": 3637.0871600866326
+    },
+    {
+      "id": "Identity_Sother",
+      "batch": "unseen_uniform_202611272",
+      "cohort": "unseen_uniform",
+      "mse": 153478709.036961,
+      "bias2": 153478708.1298457,
+      "variance": 0.9071152682804586,
+      "J": 2077835.5221842919
+    },
+    {
+      "id": "Identity_Sother",
+      "batch": "unseen_mixture_202611272",
+      "cohort": "unseen_mixture",
+      "mse": 370589022.46316636,
+      "bias2": 370589019.9388672,
+      "variance": 2.5242991358768183,
+      "J": 5857581.895391634
+    },
+    {
+      "id": "Identity_Sother",
+      "batch": "design_keys_new_intervals_202611273",
+      "cohort": "design_keys_new_intervals",
+      "mse": 3172.315721619311,
+      "bias2": 538.2420316729713,
+      "variance": 2634.0736899463395,
+      "J": 3602.472809628611
+    },
+    {
+      "id": "Identity_Sother",
+      "batch": "unseen_uniform_202611273",
+      "cohort": "unseen_uniform",
+      "mse": 88529920.45927368,
+      "bias2": 88529919.9210101,
+      "variance": 0.5382635579145342,
+      "J": 1989480.914882172
+    },
+    {
+      "id": "Identity_Sother",
+      "batch": "unseen_mixture_202611273",
+      "cohort": "unseen_mixture",
+      "mse": 100433848.22312033,
+      "bias2": 100433846.69737858,
+      "variance": 1.5257417772281217,
+      "J": 3980553.307330636
+    },
+    {
+      "id": "ExactTime_identity",
+      "batch": "design_keys_new_intervals_202611271",
+      "cohort": "design_keys_new_intervals",
+      "mse": 886.033771657044,
+      "bias2": 12.74720169509852,
+      "variance": 873.2865699619454,
+      "J": 1149.3683593070452
+    },
+    {
+      "id": "ExactTime_identity",
+      "batch": "unseen_uniform_202611271",
+      "cohort": "unseen_uniform",
+      "mse": 1123.6656100389841,
+      "bias2": 23.874199889849812,
+      "variance": 1099.7914101491344,
+      "J": 1387.2364944633657
+    },
+    {
+      "id": "ExactTime_identity",
+      "batch": "unseen_mixture_202611271",
+      "cohort": "unseen_mixture",
+      "mse": 1903.9841004984,
+      "bias2": 13.444641663416409,
+      "variance": 1890.5394588349836,
+      "J": 2026.7186719802396
+    },
+    {
+      "id": "ExactTime_identity",
+      "batch": "design_keys_new_intervals_202611272",
+      "cohort": "design_keys_new_intervals",
+      "mse": 886.4146852269135,
+      "bias2": 10.1501368297108,
+      "variance": 876.2645483972027,
+      "J": 1162.407943460993
+    },
+    {
+      "id": "ExactTime_identity",
+      "batch": "unseen_uniform_202611272",
+      "cohort": "unseen_uniform",
+      "mse": 1140.2114706727948,
+      "bias2": 13.151159376457457,
+      "variance": 1127.0603112963374,
+      "J": 1381.2065283750542
+    },
+    {
+      "id": "ExactTime_identity",
+      "batch": "unseen_mixture_202611272",
+      "cohort": "unseen_mixture",
+      "mse": 1951.6732077919964,
+      "bias2": 29.834132576649104,
+      "variance": 1921.8390752153473,
+      "J": 2047.5550188832667
+    },
+    {
+      "id": "ExactTime_identity",
+      "batch": "design_keys_new_intervals_202611273",
+      "cohort": "design_keys_new_intervals",
+      "mse": 906.0466408536108,
+      "bias2": 11.022782414554424,
+      "variance": 895.0238584390563,
+      "J": 1180.0292646413586
+    },
+    {
+      "id": "ExactTime_identity",
+      "batch": "unseen_uniform_202611273",
+      "cohort": "unseen_uniform",
+      "mse": 1215.2812423485743,
+      "bias2": 31.607724449735194,
+      "variance": 1183.673517898839,
+      "J": 1449.410257331052
+    },
+    {
+      "id": "ExactTime_identity",
+      "batch": "unseen_mixture_202611273",
+      "cohort": "unseen_mixture",
+      "mse": 1579.7935367436517,
+      "bias2": 56.401959337136674,
+      "variance": 1523.391577406515,
+      "J": 1694.9552976263244
+    },
+    {
+      "id": "ExactTime_Sother",
+      "batch": "design_keys_new_intervals_202611271",
+      "cohort": "design_keys_new_intervals",
+      "mse": 751.012121262876,
+      "bias2": 11.769390452963776,
+      "variance": 739.2427308099122,
+      "J": 990.1226031785034
+    },
+    {
+      "id": "ExactTime_Sother",
+      "batch": "unseen_uniform_202611271",
+      "cohort": "unseen_uniform",
+      "mse": 16997666.020961124,
+      "bias2": 16997665.88380108,
+      "variance": 0.1371600432833881,
+      "J": 703195.3881066408
+    },
+    {
+      "id": "ExactTime_Sother",
+      "batch": "unseen_mixture_202611271",
+      "cohort": "unseen_mixture",
+      "mse": 437994129.9291245,
+      "bias2": 437994129.076316,
+      "variance": 0.8528084135699219,
+      "J": 6042253.834894694
+    },
+    {
+      "id": "ExactTime_Sother",
+      "batch": "design_keys_new_intervals_202611272",
+      "cohort": "design_keys_new_intervals",
+      "mse": 754.1317744538003,
+      "bias2": 9.413828368422731,
+      "variance": 744.7179460853777,
+      "J": 1003.1910897274481
+    },
+    {
+      "id": "ExactTime_Sother",
+      "batch": "unseen_uniform_202611272",
+      "cohort": "unseen_uniform",
+      "mse": 153479558.92365867,
+      "bias2": 153479558.6488883,
+      "variance": 0.27477038975101775,
+      "J": 2077834.867175524
+    },
+    {
+      "id": "ExactTime_Sother",
+      "batch": "unseen_mixture_202611272",
+      "cohort": "unseen_mixture",
+      "mse": 370580987.0222908,
+      "bias2": 370580986.2119032,
+      "variance": 0.8103876299476936,
+      "J": 5857580.129286751
+    },
+    {
+      "id": "ExactTime_Sother",
+      "batch": "design_keys_new_intervals_202611273",
+      "cohort": "design_keys_new_intervals",
+      "mse": 767.3977005626821,
+      "bias2": 10.444570877967198,
+      "variance": 756.953129684715,
+      "J": 1014.1074174926223
+    },
+    {
+      "id": "ExactTime_Sother",
+      "batch": "unseen_uniform_202611273",
+      "cohort": "unseen_uniform",
+      "mse": 88529694.52579011,
+      "bias2": 88529694.37571043,
+      "variance": 0.15007969372014435,
+      "J": 1989480.5135531132
+    },
+    {
+      "id": "ExactTime_Sother",
+      "batch": "unseen_mixture_202611273",
+      "cohort": "unseen_mixture",
+      "mse": 100436732.5867549,
+      "bias2": 100436732.06890312,
+      "variance": 0.5178517775813293,
+      "J": 3980552.265447207
+    },
+    {
+      "id": "HashTime8_identity",
+      "batch": "design_keys_new_intervals_202611271",
+      "cohort": "design_keys_new_intervals",
+      "mse": 984.6762928621297,
+      "bias2": 93.18355137523955,
+      "variance": 891.4927414868902,
+      "J": 4726.496947198948
+    },
+    {
+      "id": "HashTime8_identity",
+      "batch": "unseen_uniform_202611271",
+      "cohort": "unseen_uniform",
+      "mse": 13760.278726794368,
+      "bias2": 11593.224487926027,
+      "variance": 2167.0542388683407,
+      "J": 48197.658351241065
+    },
+    {
+      "id": "HashTime8_identity",
+      "batch": "unseen_mixture_202611271",
+      "cohort": "unseen_mixture",
+      "mse": 318827.3828612844,
+      "bias2": 311551.7623396101,
+      "variance": 7275.620521674289,
+      "J": 253769.5214561721
+    },
+    {
+      "id": "HashTime8_identity",
+      "batch": "design_keys_new_intervals_202611272",
+      "cohort": "design_keys_new_intervals",
+      "mse": 1005.6761906499867,
+      "bias2": 113.98578457279677,
+      "variance": 891.6904060771897,
+      "J": 4586.993126301049
+    },
+    {
+      "id": "HashTime8_identity",
+      "batch": "unseen_uniform_202611272",
+      "cohort": "unseen_uniform",
+      "mse": 94677.96823574431,
+      "bias2": 92613.91482273811,
+      "variance": 2064.053413006188,
+      "J": 83470.24816625236
+    },
+    {
+      "id": "HashTime8_identity",
+      "batch": "unseen_mixture_202611272",
+      "cohort": "unseen_mixture",
+      "mse": 291316.0073591367,
+      "bias2": 284486.2031588389,
+      "variance": 6829.80420029776,
+      "J": 236378.01839106495
+    },
+    {
+      "id": "HashTime8_identity",
+      "batch": "design_keys_new_intervals_202611273",
+      "cohort": "design_keys_new_intervals",
+      "mse": 1028.7704978928068,
+      "bias2": 100.90716517921337,
+      "variance": 927.8633327135935,
+      "J": 4686.6552112025765
+    },
+    {
+      "id": "HashTime8_identity",
+      "batch": "unseen_uniform_202611273",
+      "cohort": "unseen_uniform",
+      "mse": 90635.59405029769,
+      "bias2": 88188.87120502454,
+      "variance": 2446.72284527316,
+      "J": 61452.22653371546
+    },
+    {
+      "id": "HashTime8_identity",
+      "batch": "unseen_mixture_202611273",
+      "cohort": "unseen_mixture",
+      "mse": 103324.65875523965,
+      "bias2": 98269.44001324862,
+      "variance": 5055.218741991039,
+      "J": 156639.61756509723
+    },
+    {
+      "id": "HashTime8_Sother",
+      "batch": "design_keys_new_intervals_202611271",
+      "cohort": "design_keys_new_intervals",
+      "mse": 862.5992276373825,
+      "bias2": 89.44555341645696,
+      "variance": 773.1536742209255,
+      "J": 4519.61151523018
+    },
+    {
+      "id": "HashTime8_Sother",
+      "batch": "unseen_uniform_202611271",
+      "cohort": "unseen_uniform",
+      "mse": 16997879.863010924,
+      "bias2": 16997879.697522733,
+      "variance": 0.16548819472651152,
+      "J": 703197.509422221
+    },
+    {
+      "id": "HashTime8_Sother",
+      "batch": "unseen_mixture_202611271",
+      "cohort": "unseen_mixture",
+      "mse": 437987903.97645795,
+      "bias2": 437987902.7661246,
+      "variance": 1.2103333403728203,
+      "J": 6042268.021675807
+    },
+    {
+      "id": "HashTime8_Sother",
+      "batch": "design_keys_new_intervals_202611272",
+      "cohort": "design_keys_new_intervals",
+      "mse": 877.4946332286731,
+      "bias2": 99.81343357684628,
+      "variance": 777.6811996518268,
+      "J": 4373.367105717896
+    },
+    {
+      "id": "HashTime8_Sother",
+      "batch": "unseen_uniform_202611272",
+      "cohort": "unseen_uniform",
+      "mse": 153477583.5838459,
+      "bias2": 153477583.2239702,
+      "variance": 0.3598756733496657,
+      "J": 2077839.1047533122
+    },
+    {
+      "id": "HashTime8_Sother",
+      "batch": "unseen_mixture_202611272",
+      "cohort": "unseen_mixture",
+      "mse": 370570818.451054,
+      "bias2": 370570817.3593516,
+      "variance": 1.091702500386492,
+      "J": 5857592.3823217405
+    },
+    {
+      "id": "HashTime8_Sother",
+      "batch": "design_keys_new_intervals_202611273",
+      "cohort": "design_keys_new_intervals",
+      "mse": 890.6649805000206,
+      "bias2": 90.83772375799522,
+      "variance": 799.8272567420256,
+      "J": 4468.5888941845205
+    },
+    {
+      "id": "HashTime8_Sother",
+      "batch": "unseen_uniform_202611273",
+      "cohort": "unseen_uniform",
+      "mse": 88531395.63779855,
+      "bias2": 88531395.46440478,
+      "variance": 0.1733937690166331,
+      "J": 1989482.7417182173
+    },
+    {
+      "id": "HashTime8_Sother",
+      "batch": "unseen_mixture_202611273",
+      "cohort": "unseen_mixture",
+      "mse": 100434958.09272957,
+      "bias2": 100434957.3241107,
+      "variance": 0.768618859571078,
+      "J": 3980560.53648348
+    },
+    {
+      "id": "HashTime64_identity",
+      "batch": "design_keys_new_intervals_202611271",
+      "cohort": "design_keys_new_intervals",
+      "mse": 980.043916405006,
+      "bias2": 17.59338243147011,
+      "variance": 962.4505339735358,
+      "J": 1514.9634272906376
+    },
+    {
+      "id": "HashTime64_identity",
+      "batch": "unseen_uniform_202611271",
+      "cohort": "unseen_uniform",
+      "mse": 2441.2002319939343,
+      "bias2": 496.9593884242091,
+      "variance": 1944.2408435697255,
+      "J": 2990.0738261275847
+    },
+    {
+      "id": "HashTime64_identity",
+      "batch": "unseen_mixture_202611271",
+      "cohort": "unseen_mixture",
+      "mse": 9123.374009181176,
+      "bias2": 3124.7070347483896,
+      "variance": 5998.666974432786,
+      "J": 9272.288779955481
+    },
+    {
+      "id": "HashTime64_identity",
+      "batch": "design_keys_new_intervals_202611272",
+      "cohort": "design_keys_new_intervals",
+      "mse": 974.775732563895,
+      "bias2": 16.192027952519492,
+      "variance": 958.5837046113754,
+      "J": 1538.6260279381893
+    },
+    {
+      "id": "HashTime64_identity",
+      "batch": "unseen_uniform_202611272",
+      "cohort": "unseen_uniform",
+      "mse": 3333.589417207246,
+      "bias2": 809.6162024150899,
+      "variance": 2523.9732147921563,
+      "J": 3932.0917412260605
+    },
+    {
+      "id": "HashTime64_identity",
+      "batch": "unseen_mixture_202611272",
+      "cohort": "unseen_mixture",
+      "mse": 7844.0215244344345,
+      "bias2": 1813.775968993053,
+      "variance": 6030.245555441381,
+      "J": 9062.133849335816
+    },
+    {
+      "id": "HashTime64_identity",
+      "batch": "design_keys_new_intervals_202611273",
+      "cohort": "design_keys_new_intervals",
+      "mse": 991.9843107597167,
+      "bias2": 17.610530570613122,
+      "variance": 974.3737801891034,
+      "J": 1584.6126356788236
+    },
+    {
+      "id": "HashTime64_identity",
+      "batch": "unseen_uniform_202611273",
+      "cohort": "unseen_uniform",
+      "mse": 2890.7352204128656,
+      "bias2": 566.684696669357,
+      "variance": 2324.0505237435086,
+      "J": 3568.7906868369705
+    },
+    {
+      "id": "HashTime64_identity",
+      "batch": "unseen_mixture_202611273",
+      "cohort": "unseen_mixture",
+      "mse": 4720.331012978513,
+      "bias2": 991.2887204390892,
+      "variance": 3729.042292539424,
+      "J": 5488.828066812743
+    },
+    {
+      "id": "HashTime64_Sother",
+      "batch": "design_keys_new_intervals_202611271",
+      "cohort": "design_keys_new_intervals",
+      "mse": 842.569655217226,
+      "bias2": 17.740270162144505,
+      "variance": 824.8293850550813,
+      "J": 1302.6799808446312
+    },
+    {
+      "id": "HashTime64_Sother",
+      "batch": "unseen_uniform_202611271",
+      "cohort": "unseen_uniform",
+      "mse": 16997587.789282303,
+      "bias2": 16997587.581760384,
+      "variance": 0.20752192132513042,
+      "J": 703195.5818980543
+    },
+    {
+      "id": "HashTime64_Sother",
+      "batch": "unseen_mixture_202611271",
+      "cohort": "unseen_mixture",
+      "mse": 437992650.0071808,
+      "bias2": 437992648.6969352,
+      "variance": 1.310245784332237,
+      "J": 6042255.007089347
+    },
+    {
+      "id": "HashTime64_Sother",
+      "batch": "design_keys_new_intervals_202611272",
+      "cohort": "design_keys_new_intervals",
+      "mse": 840.5358341412566,
+      "bias2": 15.509316473324827,
+      "variance": 825.0265176679318,
+      "J": 1326.603615560805
+    },
+    {
+      "id": "HashTime64_Sother",
+      "batch": "unseen_uniform_202611272",
+      "cohort": "unseen_uniform",
+      "mse": 153478880.63719052,
+      "bias2": 153478880.2087959,
+      "variance": 0.42839463593464455,
+      "J": 2077835.2453080337
+    },
+    {
+      "id": "HashTime64_Sother",
+      "batch": "unseen_mixture_202611272",
+      "cohort": "unseen_mixture",
+      "mse": 370580082.85352576,
+      "bias2": 370580081.6420057,
+      "variance": 1.2115200226556095,
+      "J": 5857581.223539138
+    },
+    {
+      "id": "HashTime64_Sother",
+      "batch": "design_keys_new_intervals_202611273",
+      "cohort": "design_keys_new_intervals",
+      "mse": 856.4093629240851,
+      "bias2": 16.866237468873038,
+      "variance": 839.543125455212,
+      "J": 1365.2342979508744
+    },
+    {
+      "id": "HashTime64_Sother",
+      "batch": "unseen_uniform_202611273",
+      "cohort": "unseen_uniform",
+      "mse": 88529018.97403738,
+      "bias2": 88529018.75129238,
+      "variance": 0.22274500572044262,
+      "J": 1989480.7114342907
+    },
+    {
+      "id": "HashTime64_Sother",
+      "batch": "unseen_mixture_202611273",
+      "cohort": "unseen_mixture",
+      "mse": 100436959.96244322,
+      "bias2": 100436959.18563649,
+      "variance": 0.7768067329825689,
+      "J": 3980552.906100025
+    },
+    {
+      "id": "HDMM_gaussian_identity",
+      "batch": "design_keys_new_intervals_202611271",
+      "cohort": "design_keys_new_intervals",
+      "mse": 1004.5679716977434,
+      "bias2": 23.365310218619754,
+      "variance": 981.2026614791237,
+      "J": 1253.4247686404983
+    },
+    {
+      "id": "HDMM_gaussian_identity",
+      "batch": "unseen_uniform_202611271",
+      "cohort": "unseen_uniform",
+      "mse": 1238.9723763549964,
+      "bias2": 48.09881226012409,
+      "variance": 1190.8735640948726,
+      "J": 1484.4454813689244
+    },
+    {
+      "id": "HDMM_gaussian_identity",
+      "batch": "unseen_mixture_202611271",
+      "cohort": "unseen_mixture",
+      "mse": 2359.013928425711,
+      "bias2": 123.57353061835627,
+      "variance": 2235.4403978073547,
+      "J": 3104.048141450662
+    },
+    {
+      "id": "HDMM_gaussian_identity",
+      "batch": "design_keys_new_intervals_202611272",
+      "cohort": "design_keys_new_intervals",
+      "mse": 1009.2623432043897,
+      "bias2": 22.46572976657868,
+      "variance": 986.7966134378112,
+      "J": 1261.495125444445
+    },
+    {
+      "id": "HDMM_gaussian_identity",
+      "batch": "unseen_uniform_202611272",
+      "cohort": "unseen_uniform",
+      "mse": 1519.2630284286788,
+      "bias2": 202.71501368809743,
+      "variance": 1316.5480147405815,
+      "J": 2878.595101622196
+    },
+    {
+      "id": "HDMM_gaussian_identity",
+      "batch": "unseen_mixture_202611272",
+      "cohort": "unseen_mixture",
+      "mse": 2275.5353044370754,
+      "bias2": 254.4339038250349,
+      "variance": 2021.1014006120404,
+      "J": 2205.903238026387
+    },
+    {
+      "id": "HDMM_gaussian_identity",
+      "batch": "design_keys_new_intervals_202611273",
+      "cohort": "design_keys_new_intervals",
+      "mse": 1035.4780670495059,
+      "bias2": 30.979342791422965,
+      "variance": 1004.4987242580828,
+      "J": 1315.1671135427268
+    },
+    {
+      "id": "HDMM_gaussian_identity",
+      "batch": "unseen_uniform_202611273",
+      "cohort": "unseen_uniform",
+      "mse": 1404.0371693537572,
+      "bias2": 68.21338929133401,
+      "variance": 1335.8237800624233,
+      "J": 1608.5440729721274
+    },
+    {
+      "id": "HDMM_gaussian_identity",
+      "batch": "unseen_mixture_202611273",
+      "cohort": "unseen_mixture",
+      "mse": 1934.3220304072431,
+      "bias2": 91.1361896745955,
+      "variance": 1843.1858407326479,
+      "J": 2062.2744510778302
+    },
+    {
+      "id": "HDMM_gaussian_Sother",
+      "batch": "design_keys_new_intervals_202611271",
+      "cohort": "design_keys_new_intervals",
+      "mse": 868.1282021325449,
+      "bias2": 22.015189893262537,
+      "variance": 846.1130122392824,
+      "J": 1086.4053499829904
+    },
+    {
+      "id": "HDMM_gaussian_Sother",
+      "batch": "unseen_uniform_202611271",
+      "cohort": "unseen_uniform",
+      "mse": 16997713.879832264,
+      "bias2": 16997713.787744466,
+      "variance": 0.09208779566965407,
+      "J": 703195.339901596
+    },
+    {
+      "id": "HDMM_gaussian_Sother",
+      "batch": "unseen_mixture_202611271",
+      "cohort": "unseen_mixture",
+      "mse": 437996491.9524729,
+      "bias2": 437996491.0408738,
+      "variance": 0.911599145711437,
+      "J": 6042253.969654018
+    },
+    {
+      "id": "HDMM_gaussian_Sother",
+      "batch": "design_keys_new_intervals_202611272",
+      "cohort": "design_keys_new_intervals",
+      "mse": 869.1828506118345,
+      "bias2": 19.31822612649181,
+      "variance": 849.8646244853427,
+      "J": 1088.4177607541815
+    },
+    {
+      "id": "HDMM_gaussian_Sother",
+      "batch": "unseen_uniform_202611272",
+      "cohort": "unseen_uniform",
+      "mse": 153480260.8097288,
+      "bias2": 153480260.53523922,
+      "variance": 0.27448955396692054,
+      "J": 2077834.9411332873
+    },
+    {
+      "id": "HDMM_gaussian_Sother",
+      "batch": "unseen_mixture_202611272",
+      "cohort": "unseen_mixture",
+      "mse": 370582254.8196312,
+      "bias2": 370582254.05404896,
+      "variance": 0.7655822836364464,
+      "J": 5857580.118787911
+    },
+    {
+      "id": "HDMM_gaussian_Sother",
+      "batch": "design_keys_new_intervals_202611273",
+      "cohort": "design_keys_new_intervals",
+      "mse": 899.1354075024677,
+      "bias2": 31.310859989847916,
+      "variance": 867.8245475126198,
+      "J": 1138.6464131520336
+    },
+    {
+      "id": "HDMM_gaussian_Sother",
+      "batch": "unseen_uniform_202611273",
+      "cohort": "unseen_uniform",
+      "mse": 88530062.8834207,
+      "bias2": 88530062.74963032,
+      "variance": 0.133790385357413,
+      "J": 1989480.496059205
+    },
+    {
+      "id": "HDMM_gaussian_Sother",
+      "batch": "unseen_mixture_202611273",
+      "cohort": "unseen_mixture",
+      "mse": 100437487.57798363,
+      "bias2": 100437487.04531178,
+      "variance": 0.5326718480058118,
+      "J": 3980552.3071637573
+    },
+    {
+      "id": "HDMM_laplace_identity",
+      "batch": "design_keys_new_intervals_202611271",
+      "cohort": "design_keys_new_intervals",
+      "mse": 996.1055365878184,
+      "bias2": 41.72237395779838,
+      "variance": 954.38316263002,
+      "J": 1578.679109652615
+    },
+    {
+      "id": "HDMM_laplace_identity",
+      "batch": "unseen_uniform_202611271",
+      "cohort": "unseen_uniform",
+      "mse": 2014.1144656505753,
+      "bias2": 112.17596638425778,
+      "variance": 1901.9384992663172,
+      "J": 2632.9078141596065
+    },
+    {
+      "id": "HDMM_laplace_identity",
+      "batch": "unseen_mixture_202611271",
+      "cohort": "unseen_mixture",
+      "mse": 6251.7796541823245,
+      "bias2": 249.19434130181185,
+      "variance": 6002.585312880512,
+      "J": 6575.474876572686
+    },
+    {
+      "id": "HDMM_laplace_identity",
+      "batch": "design_keys_new_intervals_202611272",
+      "cohort": "design_keys_new_intervals",
+      "mse": 1052.3345187038803,
+      "bias2": 54.237574733321196,
+      "variance": 998.0969439705591,
+      "J": 1618.446554051176
+    },
+    {
+      "id": "HDMM_laplace_identity",
+      "batch": "unseen_uniform_202611272",
+      "cohort": "unseen_uniform",
+      "mse": 3016.5322630753008,
+      "bias2": 101.26712640432474,
+      "variance": 2915.265136670976,
+      "J": 3425.9903492093845
+    },
+    {
+      "id": "HDMM_laplace_identity",
+      "batch": "unseen_mixture_202611272",
+      "cohort": "unseen_mixture",
+      "mse": 4507.143874036474,
+      "bias2": 273.038002326159,
+      "variance": 4234.105871710315,
+      "J": 4663.7355500378035
+    },
+    {
+      "id": "HDMM_laplace_identity",
+      "batch": "design_keys_new_intervals_202611273",
+      "cohort": "design_keys_new_intervals",
+      "mse": 1001.8610149751769,
+      "bias2": 33.13029509435901,
+      "variance": 968.7307198808179,
+      "J": 1616.9919753641848
+    },
+    {
+      "id": "HDMM_laplace_identity",
+      "batch": "unseen_uniform_202611273",
+      "cohort": "unseen_uniform",
+      "mse": 1792.001683294217,
+      "bias2": 129.75861681082705,
+      "variance": 1662.2430664833896,
+      "J": 2133.567588595099
+    },
+    {
+      "id": "HDMM_laplace_identity",
+      "batch": "unseen_mixture_202611273",
+      "cohort": "unseen_mixture",
+      "mse": 3837.373331070841,
+      "bias2": 140.8526710124875,
+      "variance": 3696.5206600583538,
+      "J": 4081.747048523917
+    },
+    {
+      "id": "HDMM_laplace_Sother",
+      "batch": "design_keys_new_intervals_202611271",
+      "cohort": "design_keys_new_intervals",
+      "mse": 812.6366857668005,
+      "bias2": 28.363070812849145,
+      "variance": 784.2736149539512,
+      "J": 1280.3181409560275
+    },
+    {
+      "id": "HDMM_laplace_Sother",
+      "batch": "unseen_uniform_202611271",
+      "cohort": "unseen_uniform",
+      "mse": 16997686.495896775,
+      "bias2": 16997686.18340202,
+      "variance": 0.31249475520498127,
+      "J": 703195.6392619482
+    },
+    {
+      "id": "HDMM_laplace_Sother",
+      "batch": "unseen_mixture_202611271",
+      "cohort": "unseen_mixture",
+      "mse": 437997017.4948863,
+      "bias2": 437997015.56653655,
+      "variance": 1.9283498028579984,
+      "J": 6042255.35356307
+    },
+    {
+      "id": "HDMM_laplace_Sother",
+      "batch": "design_keys_new_intervals_202611272",
+      "cohort": "design_keys_new_intervals",
+      "mse": 846.6548108483748,
+      "bias2": 33.020797218088646,
+      "variance": 813.6340136302863,
+      "J": 1313.2280407739006
+    },
+    {
+      "id": "HDMM_laplace_Sother",
+      "batch": "unseen_uniform_202611272",
+      "cohort": "unseen_uniform",
+      "mse": 153479835.7363247,
+      "bias2": 153479834.9359848,
+      "variance": 0.8003399415120918,
+      "J": 2077835.5902643672
+    },
+    {
+      "id": "HDMM_laplace_Sother",
+      "batch": "unseen_mixture_202611272",
+      "cohort": "unseen_mixture",
+      "mse": 370580559.7359709,
+      "bias2": 370580558.2905748,
+      "variance": 1.4453961650750635,
+      "J": 5857581.098422017
+    },
+    {
+      "id": "HDMM_laplace_Sother",
+      "batch": "design_keys_new_intervals_202611273",
+      "cohort": "design_keys_new_intervals",
+      "mse": 823.7465231975459,
+      "bias2": 26.380945958350335,
+      "variance": 797.3655772391955,
+      "J": 1319.9890361734194
+    },
+    {
+      "id": "HDMM_laplace_Sother",
+      "batch": "unseen_uniform_202611273",
+      "cohort": "unseen_uniform",
+      "mse": 88530458.17567825,
+      "bias2": 88530457.92140584,
+      "variance": 0.2542723872889302,
+      "J": 1989480.6753477587
+    },
+    {
+      "id": "HDMM_laplace_Sother",
+      "batch": "unseen_mixture_202611273",
+      "cohort": "unseen_mixture",
+      "mse": 100435706.34736398,
+      "bias2": 100435705.357496,
+      "variance": 0.9898679969573143,
+      "J": 3980552.9334674026
+    }
+  ],
+  "public_design_sha": "9fedee5d9985ca2ced87a82dd57df30895db68022bb36ebf68d442e515df7043",
+  "elapsed": 16.94028377532959,
+  "deadline": 1795801352.024766,
+  "source_sha": "427c2a5682370ba3746804192232a97282e3fbb9a6c2c5b62a6afee7ed0d647a"
+}

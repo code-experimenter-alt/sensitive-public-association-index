@@ -1,0 +1,1012 @@
+{
+  "status": "SELECTED_FRESH_SERVICE_PROTOCOL_FROZEN",
+  "tasks": [
+    {
+      "id": "HashTime8_Sother__Generic_b32__design_keys_new_intervals_202611271",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__Generic_b32",
+      "batch": "design_keys_new_intervals_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_Sother__Generic_b32.json",
+      "source_bundle_sha256": "f55badfacc78064055191622ada2091d955a8f9fd27c66271a5a1c0ac4a8a7e5",
+      "budgets_mib": [
+        2
+      ],
+      "public_J": 4231.425798272701
+    },
+    {
+      "id": "HashTime8_Sother__Generic_b32__design_keys_new_intervals_202611272",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__Generic_b32",
+      "batch": "design_keys_new_intervals_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_Sother__Generic_b32.json",
+      "source_bundle_sha256": "f55badfacc78064055191622ada2091d955a8f9fd27c66271a5a1c0ac4a8a7e5",
+      "budgets_mib": [
+        2
+      ],
+      "public_J": 4231.425798272701
+    },
+    {
+      "id": "HashTime8_Sother__Generic_b32__design_keys_new_intervals_202611273",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__Generic_b32",
+      "batch": "design_keys_new_intervals_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_Sother__Generic_b32.json",
+      "source_bundle_sha256": "f55badfacc78064055191622ada2091d955a8f9fd27c66271a5a1c0ac4a8a7e5",
+      "budgets_mib": [
+        2
+      ],
+      "public_J": 4231.425798272701
+    },
+    {
+      "id": "HashTime8_Sother__Generic_b32__unseen_mixture_202611271",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__Generic_b32",
+      "batch": "unseen_mixture_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_Sother__Generic_b32.json",
+      "source_bundle_sha256": "f55badfacc78064055191622ada2091d955a8f9fd27c66271a5a1c0ac4a8a7e5",
+      "budgets_mib": [
+        2
+      ],
+      "public_J": 4231.425798272701
+    },
+    {
+      "id": "HashTime8_Sother__Generic_b32__unseen_mixture_202611272",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__Generic_b32",
+      "batch": "unseen_mixture_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_Sother__Generic_b32.json",
+      "source_bundle_sha256": "f55badfacc78064055191622ada2091d955a8f9fd27c66271a5a1c0ac4a8a7e5",
+      "budgets_mib": [
+        2
+      ],
+      "public_J": 4231.425798272701
+    },
+    {
+      "id": "HashTime8_Sother__Generic_b32__unseen_mixture_202611273",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__Generic_b32",
+      "batch": "unseen_mixture_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_Sother__Generic_b32.json",
+      "source_bundle_sha256": "f55badfacc78064055191622ada2091d955a8f9fd27c66271a5a1c0ac4a8a7e5",
+      "budgets_mib": [
+        2
+      ],
+      "public_J": 4231.425798272701
+    },
+    {
+      "id": "HashTime8_Sother__Generic_b32__unseen_uniform_202611271",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__Generic_b32",
+      "batch": "unseen_uniform_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_Sother__Generic_b32.json",
+      "source_bundle_sha256": "f55badfacc78064055191622ada2091d955a8f9fd27c66271a5a1c0ac4a8a7e5",
+      "budgets_mib": [
+        2
+      ],
+      "public_J": 4231.425798272701
+    },
+    {
+      "id": "HashTime8_Sother__Generic_b32__unseen_uniform_202611272",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__Generic_b32",
+      "batch": "unseen_uniform_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_Sother__Generic_b32.json",
+      "source_bundle_sha256": "f55badfacc78064055191622ada2091d955a8f9fd27c66271a5a1c0ac4a8a7e5",
+      "budgets_mib": [
+        2
+      ],
+      "public_J": 4231.425798272701
+    },
+    {
+      "id": "HashTime8_Sother__Generic_b32__unseen_uniform_202611273",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__Generic_b32",
+      "batch": "unseen_uniform_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_Sother__Generic_b32.json",
+      "source_bundle_sha256": "f55badfacc78064055191622ada2091d955a8f9fd27c66271a5a1c0ac4a8a7e5",
+      "budgets_mib": [
+        2
+      ],
+      "public_J": 4231.425798272701
+    },
+    {
+      "id": "HDMM_laplace_identity__BF_cache1_b128__design_keys_new_intervals_202611271",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+      "batch": "design_keys_new_intervals_202611271",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__BF_cache1_b128.json",
+      "source_bundle_sha256": "5dadc4da7fad1a69a1a38a91a73512aecbe33e1da0e035f9327d327bff93c0ac",
+      "budgets_mib": [
+        3,
+        4,
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__BF_cache1_b128__design_keys_new_intervals_202611272",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+      "batch": "design_keys_new_intervals_202611272",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__BF_cache1_b128.json",
+      "source_bundle_sha256": "5dadc4da7fad1a69a1a38a91a73512aecbe33e1da0e035f9327d327bff93c0ac",
+      "budgets_mib": [
+        3,
+        4,
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__BF_cache1_b128__design_keys_new_intervals_202611273",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+      "batch": "design_keys_new_intervals_202611273",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__BF_cache1_b128.json",
+      "source_bundle_sha256": "5dadc4da7fad1a69a1a38a91a73512aecbe33e1da0e035f9327d327bff93c0ac",
+      "budgets_mib": [
+        3,
+        4,
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__BF_cache1_b128__unseen_mixture_202611271",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+      "batch": "unseen_mixture_202611271",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__BF_cache1_b128.json",
+      "source_bundle_sha256": "5dadc4da7fad1a69a1a38a91a73512aecbe33e1da0e035f9327d327bff93c0ac",
+      "budgets_mib": [
+        3,
+        4,
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__BF_cache1_b128__unseen_mixture_202611272",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+      "batch": "unseen_mixture_202611272",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__BF_cache1_b128.json",
+      "source_bundle_sha256": "5dadc4da7fad1a69a1a38a91a73512aecbe33e1da0e035f9327d327bff93c0ac",
+      "budgets_mib": [
+        3,
+        4,
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__BF_cache1_b128__unseen_mixture_202611273",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+      "batch": "unseen_mixture_202611273",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__BF_cache1_b128.json",
+      "source_bundle_sha256": "5dadc4da7fad1a69a1a38a91a73512aecbe33e1da0e035f9327d327bff93c0ac",
+      "budgets_mib": [
+        3,
+        4,
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__BF_cache1_b128__unseen_uniform_202611271",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+      "batch": "unseen_uniform_202611271",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__BF_cache1_b128.json",
+      "source_bundle_sha256": "5dadc4da7fad1a69a1a38a91a73512aecbe33e1da0e035f9327d327bff93c0ac",
+      "budgets_mib": [
+        3,
+        4,
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__BF_cache1_b128__unseen_uniform_202611272",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+      "batch": "unseen_uniform_202611272",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__BF_cache1_b128.json",
+      "source_bundle_sha256": "5dadc4da7fad1a69a1a38a91a73512aecbe33e1da0e035f9327d327bff93c0ac",
+      "budgets_mib": [
+        3,
+        4,
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__BF_cache1_b128__unseen_uniform_202611273",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache1_b128",
+      "batch": "unseen_uniform_202611273",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__BF_cache1_b128.json",
+      "source_bundle_sha256": "5dadc4da7fad1a69a1a38a91a73512aecbe33e1da0e035f9327d327bff93c0ac",
+      "budgets_mib": [
+        3,
+        4,
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b32__design_keys_new_intervals_202611271",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b32",
+      "batch": "design_keys_new_intervals_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b32.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        3
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b32__design_keys_new_intervals_202611272",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b32",
+      "batch": "design_keys_new_intervals_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b32.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        3
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b32__design_keys_new_intervals_202611273",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b32",
+      "batch": "design_keys_new_intervals_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b32.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        3
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b32__unseen_mixture_202611271",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b32",
+      "batch": "unseen_mixture_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b32.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        3
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b32__unseen_mixture_202611272",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b32",
+      "batch": "unseen_mixture_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b32.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        3
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b32__unseen_mixture_202611273",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b32",
+      "batch": "unseen_mixture_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b32.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        3
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b32__unseen_uniform_202611271",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b32",
+      "batch": "unseen_uniform_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b32.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        3
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b32__unseen_uniform_202611272",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b32",
+      "batch": "unseen_uniform_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b32.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        3
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b32__unseen_uniform_202611273",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b32",
+      "batch": "unseen_uniform_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b32.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        3
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__BF_cache1_b128__design_keys_new_intervals_202611271",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__BF_cache1_b128",
+      "batch": "design_keys_new_intervals_202611271",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__BF_cache1_b128.json",
+      "source_bundle_sha256": "7b89fb9dd79e71fd5f0ca81d4f09c039d32a9e45c239ba51492c68aa00b1f79c",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__BF_cache1_b128__design_keys_new_intervals_202611272",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__BF_cache1_b128",
+      "batch": "design_keys_new_intervals_202611272",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__BF_cache1_b128.json",
+      "source_bundle_sha256": "7b89fb9dd79e71fd5f0ca81d4f09c039d32a9e45c239ba51492c68aa00b1f79c",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__BF_cache1_b128__design_keys_new_intervals_202611273",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__BF_cache1_b128",
+      "batch": "design_keys_new_intervals_202611273",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__BF_cache1_b128.json",
+      "source_bundle_sha256": "7b89fb9dd79e71fd5f0ca81d4f09c039d32a9e45c239ba51492c68aa00b1f79c",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__BF_cache1_b128__unseen_mixture_202611271",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__BF_cache1_b128",
+      "batch": "unseen_mixture_202611271",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__BF_cache1_b128.json",
+      "source_bundle_sha256": "7b89fb9dd79e71fd5f0ca81d4f09c039d32a9e45c239ba51492c68aa00b1f79c",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__BF_cache1_b128__unseen_mixture_202611272",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__BF_cache1_b128",
+      "batch": "unseen_mixture_202611272",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__BF_cache1_b128.json",
+      "source_bundle_sha256": "7b89fb9dd79e71fd5f0ca81d4f09c039d32a9e45c239ba51492c68aa00b1f79c",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__BF_cache1_b128__unseen_mixture_202611273",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__BF_cache1_b128",
+      "batch": "unseen_mixture_202611273",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__BF_cache1_b128.json",
+      "source_bundle_sha256": "7b89fb9dd79e71fd5f0ca81d4f09c039d32a9e45c239ba51492c68aa00b1f79c",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__BF_cache1_b128__unseen_uniform_202611271",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__BF_cache1_b128",
+      "batch": "unseen_uniform_202611271",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__BF_cache1_b128.json",
+      "source_bundle_sha256": "7b89fb9dd79e71fd5f0ca81d4f09c039d32a9e45c239ba51492c68aa00b1f79c",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__BF_cache1_b128__unseen_uniform_202611272",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__BF_cache1_b128",
+      "batch": "unseen_uniform_202611272",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__BF_cache1_b128.json",
+      "source_bundle_sha256": "7b89fb9dd79e71fd5f0ca81d4f09c039d32a9e45c239ba51492c68aa00b1f79c",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__BF_cache1_b128__unseen_uniform_202611273",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__BF_cache1_b128",
+      "batch": "unseen_uniform_202611273",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__BF_cache1_b128.json",
+      "source_bundle_sha256": "7b89fb9dd79e71fd5f0ca81d4f09c039d32a9e45c239ba51492c68aa00b1f79c",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b128__design_keys_new_intervals_202611271",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b128",
+      "batch": "design_keys_new_intervals_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b128.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b128__design_keys_new_intervals_202611272",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b128",
+      "batch": "design_keys_new_intervals_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b128.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b128__design_keys_new_intervals_202611273",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b128",
+      "batch": "design_keys_new_intervals_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b128.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b128__unseen_mixture_202611271",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b128",
+      "batch": "unseen_mixture_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b128.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b128__unseen_mixture_202611272",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b128",
+      "batch": "unseen_mixture_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b128.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b128__unseen_mixture_202611273",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b128",
+      "batch": "unseen_mixture_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b128.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b128__unseen_uniform_202611271",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b128",
+      "batch": "unseen_uniform_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b128.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b128__unseen_uniform_202611272",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b128",
+      "batch": "unseen_uniform_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b128.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HDMM_laplace_Sother__Generic_b128__unseen_uniform_202611273",
+      "measurement_id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b128",
+      "batch": "unseen_uniform_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_Sother__Generic_b128.json",
+      "source_bundle_sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "budgets_mib": [
+        4,
+        8
+      ],
+      "public_J": 335.1019266097867
+    },
+    {
+      "id": "HashTime8_identity__Generic_b128__design_keys_new_intervals_202611271",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__Generic_b128",
+      "batch": "design_keys_new_intervals_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_identity__Generic_b128.json",
+      "source_bundle_sha256": "85ee3decfdc8d09fd6ca72d211c71b846c6ab9bfe335d99f5e8b1c1a6ae0c9b1",
+      "budgets_mib": [
+        4
+      ],
+      "public_J": 4427.830881438925
+    },
+    {
+      "id": "HashTime8_identity__Generic_b128__design_keys_new_intervals_202611272",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__Generic_b128",
+      "batch": "design_keys_new_intervals_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_identity__Generic_b128.json",
+      "source_bundle_sha256": "85ee3decfdc8d09fd6ca72d211c71b846c6ab9bfe335d99f5e8b1c1a6ae0c9b1",
+      "budgets_mib": [
+        4
+      ],
+      "public_J": 4427.830881438925
+    },
+    {
+      "id": "HashTime8_identity__Generic_b128__design_keys_new_intervals_202611273",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__Generic_b128",
+      "batch": "design_keys_new_intervals_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_identity__Generic_b128.json",
+      "source_bundle_sha256": "85ee3decfdc8d09fd6ca72d211c71b846c6ab9bfe335d99f5e8b1c1a6ae0c9b1",
+      "budgets_mib": [
+        4
+      ],
+      "public_J": 4427.830881438925
+    },
+    {
+      "id": "HashTime8_identity__Generic_b128__unseen_mixture_202611271",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__Generic_b128",
+      "batch": "unseen_mixture_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_identity__Generic_b128.json",
+      "source_bundle_sha256": "85ee3decfdc8d09fd6ca72d211c71b846c6ab9bfe335d99f5e8b1c1a6ae0c9b1",
+      "budgets_mib": [
+        4
+      ],
+      "public_J": 4427.830881438925
+    },
+    {
+      "id": "HashTime8_identity__Generic_b128__unseen_mixture_202611272",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__Generic_b128",
+      "batch": "unseen_mixture_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_identity__Generic_b128.json",
+      "source_bundle_sha256": "85ee3decfdc8d09fd6ca72d211c71b846c6ab9bfe335d99f5e8b1c1a6ae0c9b1",
+      "budgets_mib": [
+        4
+      ],
+      "public_J": 4427.830881438925
+    },
+    {
+      "id": "HashTime8_identity__Generic_b128__unseen_mixture_202611273",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__Generic_b128",
+      "batch": "unseen_mixture_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_identity__Generic_b128.json",
+      "source_bundle_sha256": "85ee3decfdc8d09fd6ca72d211c71b846c6ab9bfe335d99f5e8b1c1a6ae0c9b1",
+      "budgets_mib": [
+        4
+      ],
+      "public_J": 4427.830881438925
+    },
+    {
+      "id": "HashTime8_identity__Generic_b128__unseen_uniform_202611271",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__Generic_b128",
+      "batch": "unseen_uniform_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_identity__Generic_b128.json",
+      "source_bundle_sha256": "85ee3decfdc8d09fd6ca72d211c71b846c6ab9bfe335d99f5e8b1c1a6ae0c9b1",
+      "budgets_mib": [
+        4
+      ],
+      "public_J": 4427.830881438925
+    },
+    {
+      "id": "HashTime8_identity__Generic_b128__unseen_uniform_202611272",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__Generic_b128",
+      "batch": "unseen_uniform_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_identity__Generic_b128.json",
+      "source_bundle_sha256": "85ee3decfdc8d09fd6ca72d211c71b846c6ab9bfe335d99f5e8b1c1a6ae0c9b1",
+      "budgets_mib": [
+        4
+      ],
+      "public_J": 4427.830881438925
+    },
+    {
+      "id": "HashTime8_identity__Generic_b128__unseen_uniform_202611273",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__Generic_b128",
+      "batch": "unseen_uniform_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HashTime8_identity__Generic_b128.json",
+      "source_bundle_sha256": "85ee3decfdc8d09fd6ca72d211c71b846c6ab9bfe335d99f5e8b1c1a6ae0c9b1",
+      "budgets_mib": [
+        4
+      ],
+      "public_J": 4427.830881438925
+    },
+    {
+      "id": "HDMM_laplace_identity__Generic_b128__design_keys_new_intervals_202611271",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__Generic_b128",
+      "batch": "design_keys_new_intervals_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__Generic_b128.json",
+      "source_bundle_sha256": "6305605fecd5ee694b9a62b653fc6a55022cb32db0cfa764a8c6270e9021e06f",
+      "budgets_mib": [
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__Generic_b128__design_keys_new_intervals_202611272",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__Generic_b128",
+      "batch": "design_keys_new_intervals_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__Generic_b128.json",
+      "source_bundle_sha256": "6305605fecd5ee694b9a62b653fc6a55022cb32db0cfa764a8c6270e9021e06f",
+      "budgets_mib": [
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__Generic_b128__design_keys_new_intervals_202611273",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__Generic_b128",
+      "batch": "design_keys_new_intervals_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__Generic_b128.json",
+      "source_bundle_sha256": "6305605fecd5ee694b9a62b653fc6a55022cb32db0cfa764a8c6270e9021e06f",
+      "budgets_mib": [
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__Generic_b128__unseen_mixture_202611271",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__Generic_b128",
+      "batch": "unseen_mixture_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__Generic_b128.json",
+      "source_bundle_sha256": "6305605fecd5ee694b9a62b653fc6a55022cb32db0cfa764a8c6270e9021e06f",
+      "budgets_mib": [
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__Generic_b128__unseen_mixture_202611272",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__Generic_b128",
+      "batch": "unseen_mixture_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__Generic_b128.json",
+      "source_bundle_sha256": "6305605fecd5ee694b9a62b653fc6a55022cb32db0cfa764a8c6270e9021e06f",
+      "budgets_mib": [
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__Generic_b128__unseen_mixture_202611273",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__Generic_b128",
+      "batch": "unseen_mixture_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__Generic_b128.json",
+      "source_bundle_sha256": "6305605fecd5ee694b9a62b653fc6a55022cb32db0cfa764a8c6270e9021e06f",
+      "budgets_mib": [
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__Generic_b128__unseen_uniform_202611271",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__Generic_b128",
+      "batch": "unseen_uniform_202611271",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__Generic_b128.json",
+      "source_bundle_sha256": "6305605fecd5ee694b9a62b653fc6a55022cb32db0cfa764a8c6270e9021e06f",
+      "budgets_mib": [
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__Generic_b128__unseen_uniform_202611272",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__Generic_b128",
+      "batch": "unseen_uniform_202611272",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__Generic_b128.json",
+      "source_bundle_sha256": "6305605fecd5ee694b9a62b653fc6a55022cb32db0cfa764a8c6270e9021e06f",
+      "budgets_mib": [
+        8
+      ],
+      "public_J": 381.4538214078002
+    },
+    {
+      "id": "HDMM_laplace_identity__Generic_b128__unseen_uniform_202611273",
+      "measurement_id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__Generic_b128",
+      "batch": "unseen_uniform_202611273",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "source_spec": "results/physical_plan_v175/specs/HDMM_laplace_identity__Generic_b128.json",
+      "source_bundle_sha256": "6305605fecd5ee694b9a62b653fc6a55022cb32db0cfa764a8c6270e9021e06f",
+      "budgets_mib": [
+        8
+      ],
+      "public_J": 381.4538214078002
+    }
+  ],
+  "selection_freeze_sha256": "cc612c6b105119df6ba1cec17337e631bbe1fe1f63d5a3a91c45a6f2babad9e6",
+  "requests_sha256": "16a78d57bfd033d545e9d353c06e93aabae3e6c25597727ae2168749eab64b05",
+  "fresh_query_sha256": "f774cde7642f06705d15f4da5247ef85b19d3c846f9b2e8ffcaebd28dc0400ed",
+  "source_sha256": {
+    "public_physical_plan_gate_v175.py": "c27291723489339b96a8412b24dca208d110215a1950b8cbdc6f646baa90bd28",
+    "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+    "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+    "public_interval_runtime_guard_draft.py": "bdda04ac16b70e8becb1ff40c35a44ec8722f8d5687963204932fc763054513e",
+    "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+    "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+  },
+  "driver_sha256": "3b197249179c98ce1954dfdeedb59ed7bf26a23628d201d60aa090710e80e312",
+  "max_seconds": 600,
+  "worker_seconds": 30,
+  "global_deadline_epoch": 1795847389.9161437,
+  "node_deadline_epoch": 1795813099.4020724,
+  "generic_key_svd_preparation_is_separate": true,
+  "cold_bf_cache_construction_charged": true,
+  "warm_timings_reused_unchanged": true,
+  "new_fits": 0,
+  "new_private_releases": 0,
+  "protected_counts_read": false,
+  "old_source_files_modified": false,
+  "cpu": 16,
+  "host": "aitopatom-0372",
+  "threads": 1
+}

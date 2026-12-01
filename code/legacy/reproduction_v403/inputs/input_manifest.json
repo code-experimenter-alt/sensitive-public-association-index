@@ -1,0 +1,141 @@
+{
+  "files": {
+    "results/hdmm_common_e0p1_v89/gaussian_public_time.npz": {
+      "sha256": "1274a190679b2e850e83ce99cdfbf20a7632772ff67cdeab4b92516656ef5a38",
+      "size_bytes": 5425472
+    },
+    "results/hdmm_common_e0p1_v89/laplace_public_time.npz": {
+      "sha256": "05da922e6ecdfd3a4228efbac8d9e1d9e7009347ebb97711da828627576bd73a",
+      "size_bytes": 5560712
+    },
+    "results/hdmm_common_e0p1_v89/public_design.json": {
+      "sha256": "d54aca894f7b22b84f42d1f5f14555f39aab8104d4f2c0fc09849ecb694e3f54",
+      "size_bytes": 6778
+    },
+    "results/hdmm_common_e0p25_v89/gaussian_public_time.npz": {
+      "sha256": "911f7008c2dd32e90c30dd85b1cc9c8bfb99f57f959ad005af4a710d566c0bf2",
+      "size_bytes": 5425472
+    },
+    "results/hdmm_common_e0p25_v89/laplace_public_time.npz": {
+      "sha256": "9f881b997627753aaf464626e3cb551952e3d20a63b00e4e83e338be85396da9",
+      "size_bytes": 5560712
+    },
+    "results/hdmm_common_e0p25_v89/public_design.json": {
+      "sha256": "ce8607b2c46aa9d4ccd170c476d55000fb1f05d7a54e2b5e6a9ba866cc810c9e",
+      "size_bytes": 6776
+    },
+    "results/hdmm_common_e0p5_v89/gaussian_public_time.npz": {
+      "sha256": "d293d397230ce7195f85ed3f4ba8447322154690ffc21bdebc3c0df1ee8c2c26",
+      "size_bytes": 5425472
+    },
+    "results/hdmm_common_e0p5_v89/laplace_public_time.npz": {
+      "sha256": "371ce3bfb8cef1b990c65e4afb883f7d9251a5d0f7114f7e55b684b1c82a6191",
+      "size_bytes": 5560712
+    },
+    "results/hdmm_common_e0p5_v89/public_design.json": {
+      "sha256": "20424cbe6c347c75e5497d9f5edf43ab287265c59f195851708450b186db6cbf",
+      "size_bytes": 6775
+    },
+    "results/hdmm_common_e1p0_v89/gaussian_public_time.npz": {
+      "sha256": "775a6bf01512873f63d4bec8f9be60e714d02c7ffcf3190c9d22d72355290f4e",
+      "size_bytes": 5425472
+    },
+    "results/hdmm_common_e1p0_v89/laplace_public_time.npz": {
+      "sha256": "714a53e5f5774a89596d74d7a6cf7ff1496faabb674df5363aac206d765d7130",
+      "size_bytes": 5560712
+    },
+    "results/hdmm_common_e1p0_v89/public_design.json": {
+      "sha256": "e61eb3fd07f47538d40266d3246ab49ab664f356cc56fa515b8aa8308f6bc766",
+      "size_bytes": 6767
+    },
+    "results/hdmm_common_e2p0_v89/gaussian_public_time.npz": {
+      "sha256": "c357bb037521fe3277738955f1d0ce94179a6eee395c85574b175e984bfe9e44",
+      "size_bytes": 5425472
+    },
+    "results/hdmm_common_e2p0_v89/laplace_public_time.npz": {
+      "sha256": "40f14995737f8f2ee2e0047c4342a1f11751013b556fc92fce04ea7f8a592a28",
+      "size_bytes": 5560712
+    },
+    "results/hdmm_common_e2p0_v89/public_design.json": {
+      "sha256": "79a111f11ebccf784fe25bab3ce0bddb69624c7939e306b440a5fb87eedf1215",
+      "size_bytes": 6773
+    },
+    "results/physical_plan_v175/measurements.json": {
+      "sha256": "1a62b64f7086ec3c39909b0f7c1793e76b9bf0e65f67ef45e816f89c4ffbc1fc",
+      "size_bytes": 421852
+    },
+    "results/physical_plan_v175/original_public_bundles.zip": {
+      "sha256": "fc0980764a8f29f361deebf0634769b787b10e1a5644bea2d13d3bfa854fde05",
+      "size_bytes": 19577737
+    },
+    "results/physical_plan_v175/original_public_bundles_manifest.json": {
+      "sha256": "c0f460555da18c734d0c300d8770afa57f864e29a4c822e65a929ee2f7cb20a1",
+      "size_bytes": 11396
+    },
+    "results/qs_rpp_public_v47/qs/public_strategy.json": {
+      "sha256": "95d66379546b12096c9ea3aa83d3373cba25aeb7bd0e8c6b3d59a74bbf2616df",
+      "size_bytes": 9425
+    },
+    "results/qs_rpp_public_v47/qs/public_strategy.npz": {
+      "sha256": "0e76d953f3a63dea469a790979378ad2580f91993bb4cd92ba8727fefdead881",
+      "size_bytes": 3345018
+    },
+    "results/qs_rpp_public_v47/rpp/public_strategy.json": {
+      "sha256": "937eb8e16f41363a5d56ca87ac7799232269b18831df0960afef48b9d0fe5d1d",
+      "size_bytes": 15695
+    },
+    "results/qs_rpp_public_v47/rpp/public_strategy.npz": {
+      "sha256": "76ebb0b944dd9b9f176df1ac62badb2a0042f3fd3a1c88a682c2f62f83907fe0",
+      "size_bytes": 15174010
+    },
+    "results/taxi_core_e05_v78/public_design.json": {
+      "sha256": "57f5601ae07ed57ca854a34f95507259a344be767aad62f8dc31ac95821c8eef",
+      "size_bytes": 350062
+    },
+    "results/taxi_core_e05_v78/public_prior.npz": {
+      "sha256": "040c7724076782816b3968f9846c49cde9157abe3e710798fd55dabd53d1ff7f",
+      "size_bytes": 794490
+    },
+    "results/taxi_core_e05_v78/queries_1152.json": {
+      "sha256": "2ddaf91c8fc630476dd833bbcf12eb234da31c56a2e5c03663ac7f242eb9bedb",
+      "size_bytes": 50829
+    },
+    "work/repro/data/processed/taxi_2023_counts.parquet": {
+      "sha256": "e64eda6234fe204a8558f72f099a5ac2be9fbf95fefc1cdc804c021fb412e43a",
+      "size_bytes": 179185
+    },
+    "work/repro/src/basis_free_ieee_v78.py": {
+      "sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "size_bytes": 14178
+    },
+    "work/repro/src/core_experiment_v78.py": {
+      "sha256": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+      "size_bytes": 7648
+    },
+    "work/repro/src/e2e5_taxi_v85.py": {
+      "sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "size_bytes": 17240
+    },
+    "work/repro/src/legacy_private_index.py": {
+      "sha256": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f",
+      "size_bytes": 16411
+    },
+    "work/repro/src/preprocess_public_freeze.py": {
+      "sha256": "7bc9c2468f6becf6d2796a0dc7fced41908e604b15e3c03c05fec2810654bb01",
+      "size_bytes": 8341
+    },
+    "work/repro/src/public_interval_runtime_guard_draft.py": {
+      "sha256": "bdda04ac16b70e8becb1ff40c35a44ec8722f8d5687963204932fc763054513e",
+      "size_bytes": 2218
+    },
+    "work/repro/src/public_physical_plan_gate_v175.py": {
+      "sha256": "c27291723489339b96a8412b24dca208d110215a1950b8cbdc6f646baa90bd28",
+      "size_bytes": 29183
+    },
+    "work/repro/src/strong_baseline_adapter.py": {
+      "sha256": "5254c87d182a76d58134069951263ed1dd6acd5da1e1af9f98213e1d0f221f24",
+      "size_bytes": 37883
+    }
+  },
+  "schema_version": 1
+}

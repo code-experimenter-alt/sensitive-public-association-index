@@ -1,0 +1,22 @@
+{
+  "id": "HashTime8_Sother__Generic_b32__unseen_uniform_202611271",
+  "measurement_id": "HashTime8_Sother",
+  "physical_plan_id": "HashTime8_Sother__Generic_b32",
+  "batch": "unseen_uniform_202611271",
+  "backend": "Generic",
+  "cache": null,
+  "block_rows": 32,
+  "source_spec": "results/physical_plan_v175/specs/HashTime8_Sother__Generic_b32.json",
+  "source_bundle_sha256": "f55badfacc78064055191622ada2091d955a8f9fd27c66271a5a1c0ac4a8a7e5",
+  "budgets_mib": [
+    2
+  ],
+  "public_J": 4231.425798272701,
+  "root": "/home/fuyue_spark2/association_vldb_20261127",
+  "cpu": 16,
+  "out": "/home/fuyue_spark2/association_vldb_20261127/work/revision_v400_20261128/results/E5_taxi_fresh/workers/HashTime8_Sother__Generic_b32__unseen_uniform_202611271",
+  "bundle": "/home/fuyue_spark2/association_vldb_20261127/work/revision_v400_20261128/results/E5_taxi_fresh/bundles/HashTime8_Sother__Generic_b32__unseen_uniform_202611271.npz",
+  "bundle_sha256": "0e4a7d9aaf5a2d9a27b2cd47a684ce32a258ac3f131ef555ed2ee8f400a578fd",
+  "deadline_epoch": 1795812530.1251297,
+  "selection_freeze_sha256": "cc612c6b105119df6ba1cec17337e631bbe1fe1f63d5a3a91c45a6f2babad9e6"
+}

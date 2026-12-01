@@ -1,0 +1,39 @@
+{
+  "records": [
+    {
+      "original_record_relative_path": "work/repro/metadata/gowalla_counts.json",
+      "package_path": "historical/provenance/gowalla_counts.json",
+      "scope": "exact original text supplied by the retrieved native-record snapshot; no remote fetch by this augmenter",
+      "sha256": "a1cdc305bd041fff33d3df8a46c34daa893d47631e032dab9440f72a7e0a9a08",
+      "source_snapshot_sha256": "f2d147979132f919ec728ee5e543ccd62f519a253861a1128100e4f4c25b2576"
+    },
+    {
+      "original_record_relative_path": "setup/DOWNLOAD_RESULT_v20.json",
+      "package_path": "historical/provenance/gowalla_download_receipt_v20.json",
+      "scope": "exact original text supplied by the retrieved native-record snapshot; no remote fetch by this augmenter",
+      "sha256": "da9af38b290b8fb80a60abdde7f58adfeab05c8d5828349bcb1e2073d1bccda9",
+      "source_snapshot_sha256": "7e30f57d67675212586a146bb7978388fee9902484c540b1650c44ae1218d3fc"
+    },
+    {
+      "original_record_relative_path": "setup/PROTECTED_RESULT_v35.json",
+      "package_path": "historical/provenance/protected_preprocess_receipt_v35.json",
+      "scope": "exact original text supplied by the retrieved native-record snapshot; no remote fetch by this augmenter",
+      "sha256": "a71868b2f0d1f52662c526f34d79c21a7ba8e0f34a5cdaf900211c5c532e9b1b",
+      "source_snapshot_sha256": "7e30f57d67675212586a146bb7978388fee9902484c540b1650c44ae1218d3fc"
+    },
+    {
+      "original_record_relative_path": "setup/data_definition_v181.stdout",
+      "package_path": "historical/provenance/data_definition_v181.stdout",
+      "scope": "exact original text supplied by the retrieved native-record snapshot; no remote fetch by this augmenter",
+      "sha256": "24372e4347f4ab26e8204c83dd12222dd68d99cabeeb7d115b663d6b86edb8a1",
+      "source_snapshot_sha256": "7e30f57d67675212586a146bb7978388fee9902484c540b1650c44ae1218d3fc"
+    },
+    {
+      "original_record_relative_path": "work/repro/metadata/public_freeze.json",
+      "package_path": "historical/provenance/gowalla_fy_public_freeze.json",
+      "scope": "exact original text supplied by the retrieved native-record snapshot; no remote fetch by this augmenter",
+      "sha256": "7c403350336e3610808850a6f5d622e38d84f543bdb5f07d509b3f53548b20f7",
+      "source_snapshot_sha256": "f2d147979132f919ec728ee5e543ccd62f519a253861a1128100e4f4c25b2576"
+    }
+  ]
+}

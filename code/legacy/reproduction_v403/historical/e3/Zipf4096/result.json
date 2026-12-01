@@ -1,0 +1,1786 @@
+{
+  "status": "COMPLETE",
+  "rows": [
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__BF__q128__answers",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 128,
+      "interface": "answers",
+      "backend": "BF",
+      "block_rows": 128,
+      "cache": true,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        0.0022086729295551777,
+        0.0021975371055305004,
+        0.0021966733038425446,
+        0.0021803691051900387,
+        0.0021732812747359276
+      ],
+      "median_seconds": 0.0021966733038425446,
+      "min_seconds": 0.0021732812747359276,
+      "max_seconds": 0.0022086729295551777,
+      "constructor_seconds": 0.1004210701212287,
+      "preparation_seconds": 0.18351466115564108,
+      "baseline_rss_bytes": 68378624,
+      "baseline_hwm_bytes": 68259840,
+      "prepared_rss_bytes": 86212608,
+      "prepared_hwm_bytes": 93196288,
+      "service_highwater_bytes": 93196288,
+      "service_rss_bytes": 86216704,
+      "full_cov_output_floor_bytes": 0,
+      "state_payload": {
+        "array_payload_bytes": 7966888,
+        "python_metadata_bytes": 3451,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+      "coefficient_sha256": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+        "coefficients": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          128
+        ]
+      },
+      "cell_cap_seconds": 240,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.0002577160485088825,
+      "process_lifetime_peak_rss_bytes": 93196288,
+      "wall_seconds": 0.31880664825439453
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__Generic__q128__answers",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 128,
+      "interface": "answers",
+      "backend": "Generic",
+      "block_rows": 128,
+      "cache": null,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        0.0038471929728984833,
+        0.003810552880167961,
+        0.0037784241139888763,
+        0.0037720571272075176,
+        0.003792824223637581
+      ],
+      "median_seconds": 0.003792824223637581,
+      "min_seconds": 0.0037720571272075176,
+      "max_seconds": 0.0038471929728984833,
+      "constructor_seconds": 22.573445735964924,
+      "preparation_seconds": 22.751573550980538,
+      "baseline_rss_bytes": 68411392,
+      "baseline_hwm_bytes": 68546560,
+      "prepared_rss_bytes": 230625280,
+      "prepared_hwm_bytes": 1226186752,
+      "service_highwater_bytes": 1226186752,
+      "service_rss_bytes": 231936000,
+      "full_cov_output_floor_bytes": 0,
+      "state_payload": {
+        "array_payload_bytes": 142069000,
+        "python_metadata_bytes": 2154,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+      "coefficient_sha256": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+        "coefficients": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          128
+        ]
+      },
+      "cell_cap_seconds": 240,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.00026718759909272194,
+      "process_lifetime_peak_rss_bytes": 1226186752,
+      "wall_seconds": 22.82440710067749
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__Generic__q128__contrasts",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 128,
+      "interface": "contrasts",
+      "backend": "Generic",
+      "block_rows": 128,
+      "cache": null,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        0.0928386258892715,
+        0.09276961721479893,
+        0.09262527897953987,
+        0.09085618099197745,
+        0.09126321086660028
+      ],
+      "median_seconds": 0.09262527897953987,
+      "min_seconds": 0.09085618099197745,
+      "max_seconds": 0.0928386258892715,
+      "constructor_seconds": 22.607023504562676,
+      "preparation_seconds": 22.777934664860368,
+      "baseline_rss_bytes": 68395008,
+      "baseline_hwm_bytes": 68526080,
+      "prepared_rss_bytes": 230621184,
+      "prepared_hwm_bytes": 1226186752,
+      "service_highwater_bytes": 1226186752,
+      "service_rss_bytes": 236195840,
+      "full_cov_output_floor_bytes": 0,
+      "state_payload": {
+        "array_payload_bytes": 142069000,
+        "python_metadata_bytes": 2154,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+      "coefficient_sha256": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+        "coefficients": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          128
+        ],
+        "variance": [
+          8
+        ],
+        "covariance": [
+          8,
+          8
+        ],
+        "contrast_mean": [
+          8
+        ]
+      },
+      "cell_cap_seconds": 240,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.0003133169375360012,
+      "process_lifetime_peak_rss_bytes": 1226186752,
+      "wall_seconds": 23.38347578048706
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__BF__q128__contrasts",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 128,
+      "interface": "contrasts",
+      "backend": "BF",
+      "block_rows": 128,
+      "cache": true,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        0.007364619988948107,
+        0.007357196416705847,
+        0.007314843125641346,
+        0.0073405238799750805,
+        0.007326587103307247
+      ],
+      "median_seconds": 0.0073405238799750805,
+      "min_seconds": 0.007314843125641346,
+      "max_seconds": 0.007364619988948107,
+      "constructor_seconds": 0.09894957998767495,
+      "preparation_seconds": 0.15733226016163826,
+      "baseline_rss_bytes": 68395008,
+      "baseline_hwm_bytes": 68390912,
+      "prepared_rss_bytes": 86220800,
+      "prepared_hwm_bytes": 93138944,
+      "service_highwater_bytes": 93138944,
+      "service_rss_bytes": 86228992,
+      "full_cov_output_floor_bytes": 0,
+      "state_payload": {
+        "array_payload_bytes": 7966888,
+        "python_metadata_bytes": 3451,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+      "coefficient_sha256": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+        "coefficients": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          128
+        ],
+        "variance": [
+          8
+        ],
+        "covariance": [
+          8,
+          8
+        ],
+        "contrast_mean": [
+          8
+        ]
+      },
+      "cell_cap_seconds": 240,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.00030842097476124763,
+      "process_lifetime_peak_rss_bytes": 93138944,
+      "wall_seconds": 0.2512178421020508
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__BF__q128__covariance",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 128,
+      "interface": "covariance",
+      "backend": "BF",
+      "block_rows": 128,
+      "cache": true,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        0.010911183897405863,
+        0.010852670762687922,
+        0.01087382435798645,
+        0.010819614864885807,
+        0.0108249899931252
+      ],
+      "median_seconds": 0.010852670762687922,
+      "min_seconds": 0.010819614864885807,
+      "max_seconds": 0.010911183897405863,
+      "constructor_seconds": 0.09887170605361462,
+      "preparation_seconds": 0.15753527218475938,
+      "baseline_rss_bytes": 68407296,
+      "baseline_hwm_bytes": 68550656,
+      "prepared_rss_bytes": 86224896,
+      "prepared_hwm_bytes": 93143040,
+      "service_highwater_bytes": 93143040,
+      "service_rss_bytes": 86228992,
+      "full_cov_output_floor_bytes": 131072,
+      "state_payload": {
+        "array_payload_bytes": 7966888,
+        "python_metadata_bytes": 3451,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+      "coefficient_sha256": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+        "coefficients": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          128
+        ],
+        "covariance": [
+          128,
+          128
+        ]
+      },
+      "cell_cap_seconds": 240,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.0003193640150129795,
+      "process_lifetime_peak_rss_bytes": 93143040,
+      "wall_seconds": 0.2726449966430664
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__Generic__q128__covariance",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 128,
+      "interface": "covariance",
+      "backend": "Generic",
+      "block_rows": 128,
+      "cache": null,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        0.3392563140951097,
+        0.3393654362298548,
+        0.3393407929688692,
+        0.3406521719880402,
+        0.3473974051885307
+      ],
+      "median_seconds": 0.3393654362298548,
+      "min_seconds": 0.3392563140951097,
+      "max_seconds": 0.3473974051885307,
+      "constructor_seconds": 22.606472908053547,
+      "preparation_seconds": 22.773719624150544,
+      "baseline_rss_bytes": 68407296,
+      "baseline_hwm_bytes": 68550656,
+      "prepared_rss_bytes": 230617088,
+      "prepared_hwm_bytes": 1226186752,
+      "service_highwater_bytes": 1226186752,
+      "service_rss_bytes": 236187648,
+      "full_cov_output_floor_bytes": 131072,
+      "state_payload": {
+        "array_payload_bytes": 142069000,
+        "python_metadata_bytes": 2154,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+      "coefficient_sha256": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+        "coefficients": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          128
+        ],
+        "covariance": [
+          128,
+          128
+        ]
+      },
+      "cell_cap_seconds": 240,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.0003628367558121681,
+      "process_lifetime_peak_rss_bytes": 1226186752,
+      "wall_seconds": 24.870436906814575
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__Generic__q512__answers",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 512,
+      "interface": "answers",
+      "backend": "Generic",
+      "block_rows": 128,
+      "cache": null,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        0.02329293778166175,
+        0.022228075191378593,
+        0.02255495870485902,
+        0.022692065685987473,
+        0.02481985604390502
+      ],
+      "median_seconds": 0.022692065685987473,
+      "min_seconds": 0.022228075191378593,
+      "max_seconds": 0.02481985604390502,
+      "constructor_seconds": 33.654704216867685,
+      "preparation_seconds": 33.85508894128725,
+      "baseline_rss_bytes": 68411392,
+      "baseline_hwm_bytes": 68546560,
+      "prepared_rss_bytes": 230629376,
+      "prepared_hwm_bytes": 1226194944,
+      "service_highwater_bytes": 1226194944,
+      "service_rss_bytes": 257110016,
+      "full_cov_output_floor_bytes": 0,
+      "state_payload": {
+        "array_payload_bytes": 142069000,
+        "python_metadata_bytes": 2154,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "1c3a8a91647598ada7c747d3dafcb5d61994d6bd642d8ddb4f7c508f620656c0",
+      "coefficient_sha256": "c7258d5a5a7e5b12ec402610fb16d2b73618dbf033dcf8b371000ae088b5a30a",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "1c3a8a91647598ada7c747d3dafcb5d61994d6bd642d8ddb4f7c508f620656c0",
+        "coefficients": "c7258d5a5a7e5b12ec402610fb16d2b73618dbf033dcf8b371000ae088b5a30a",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          512
+        ]
+      },
+      "cell_cap_seconds": 240,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.0005130148492753506,
+      "process_lifetime_peak_rss_bytes": 1226194944,
+      "wall_seconds": 34.05071997642517
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__BF__q512__answers",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 512,
+      "interface": "answers",
+      "backend": "BF",
+      "block_rows": 128,
+      "cache": true,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        0.0035038101486861706,
+        0.0034757768735289574,
+        0.0034707048907876015,
+        0.0034773461520671844,
+        0.003467617090791464
+      ],
+      "median_seconds": 0.0034757768735289574,
+      "min_seconds": 0.003467617090791464,
+      "max_seconds": 0.0035038101486861706,
+      "constructor_seconds": 0.10087538091465831,
+      "preparation_seconds": 0.170427774079144,
+      "baseline_rss_bytes": 68399104,
+      "baseline_hwm_bytes": 68399104,
+      "prepared_rss_bytes": 86237184,
+      "prepared_hwm_bytes": 93155328,
+      "service_highwater_bytes": 93155328,
+      "service_rss_bytes": 86245376,
+      "full_cov_output_floor_bytes": 0,
+      "state_payload": {
+        "array_payload_bytes": 7966888,
+        "python_metadata_bytes": 3451,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "1c3a8a91647598ada7c747d3dafcb5d61994d6bd642d8ddb4f7c508f620656c0",
+      "coefficient_sha256": "c7258d5a5a7e5b12ec402610fb16d2b73618dbf033dcf8b371000ae088b5a30a",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "1c3a8a91647598ada7c747d3dafcb5d61994d6bd642d8ddb4f7c508f620656c0",
+        "coefficients": "c7258d5a5a7e5b12ec402610fb16d2b73618dbf033dcf8b371000ae088b5a30a",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          512
+        ]
+      },
+      "cell_cap_seconds": 240,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.00036600511521101,
+      "process_lifetime_peak_rss_bytes": 93155328,
+      "wall_seconds": 0.26489782333374023
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__BF__q512__contrasts",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 512,
+      "interface": "contrasts",
+      "backend": "BF",
+      "block_rows": 128,
+      "cache": true,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        0.015380873810499907,
+        0.015362008940428495,
+        0.015310776885598898,
+        0.015302905347198248,
+        0.015320041216909885
+      ],
+      "median_seconds": 0.015320041216909885,
+      "min_seconds": 0.015302905347198248,
+      "max_seconds": 0.015380873810499907,
+      "constructor_seconds": 0.10031417198479176,
+      "preparation_seconds": 0.17396368039771914,
+      "baseline_rss_bytes": 68395008,
+      "baseline_hwm_bytes": 68395008,
+      "prepared_rss_bytes": 86237184,
+      "prepared_hwm_bytes": 93155328,
+      "service_highwater_bytes": 93155328,
+      "service_rss_bytes": 86245376,
+      "full_cov_output_floor_bytes": 0,
+      "state_payload": {
+        "array_payload_bytes": 7966888,
+        "python_metadata_bytes": 3451,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "1c3a8a91647598ada7c747d3dafcb5d61994d6bd642d8ddb4f7c508f620656c0",
+      "coefficient_sha256": "c7258d5a5a7e5b12ec402610fb16d2b73618dbf033dcf8b371000ae088b5a30a",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "1c3a8a91647598ada7c747d3dafcb5d61994d6bd642d8ddb4f7c508f620656c0",
+        "coefficients": "c7258d5a5a7e5b12ec402610fb16d2b73618dbf033dcf8b371000ae088b5a30a",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          512
+        ],
+        "variance": [
+          8
+        ],
+        "covariance": [
+          8,
+          8
+        ],
+        "contrast_mean": [
+          8
+        ]
+      },
+      "cell_cap_seconds": 240,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.0005756239406764507,
+      "process_lifetime_peak_rss_bytes": 93155328,
+      "wall_seconds": 0.344959020614624
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__Generic__q512__contrasts",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 512,
+      "interface": "contrasts",
+      "backend": "Generic",
+      "block_rows": 128,
+      "cache": null,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        0.6125341854058206,
+        0.6193481809459627,
+        0.6340132770128548,
+        0.6205128957517445,
+        0.6197142722085118
+      ],
+      "median_seconds": 0.6197142722085118,
+      "min_seconds": 0.6125341854058206,
+      "max_seconds": 0.6340132770128548,
+      "constructor_seconds": 34.67790702916682,
+      "preparation_seconds": 34.89297230215743,
+      "baseline_rss_bytes": 68407296,
+      "baseline_hwm_bytes": 68542464,
+      "prepared_rss_bytes": 230617088,
+      "prepared_hwm_bytes": 1226182656,
+      "service_highwater_bytes": 1226182656,
+      "service_rss_bytes": 257163264,
+      "full_cov_output_floor_bytes": 0,
+      "state_payload": {
+        "array_payload_bytes": 142069000,
+        "python_metadata_bytes": 2154,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "1c3a8a91647598ada7c747d3dafcb5d61994d6bd642d8ddb4f7c508f620656c0",
+      "coefficient_sha256": "c7258d5a5a7e5b12ec402610fb16d2b73618dbf033dcf8b371000ae088b5a30a",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "1c3a8a91647598ada7c747d3dafcb5d61994d6bd642d8ddb4f7c508f620656c0",
+        "coefficients": "c7258d5a5a7e5b12ec402610fb16d2b73618dbf033dcf8b371000ae088b5a30a",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          512
+        ],
+        "variance": [
+          8
+        ],
+        "covariance": [
+          8,
+          8
+        ],
+        "contrast_mean": [
+          8
+        ]
+      },
+      "cell_cap_seconds": 240,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.0003850129432976246,
+      "process_lifetime_peak_rss_bytes": 1226182656,
+      "wall_seconds": 38.65763878822327
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__Generic__q512__covariance",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 512,
+      "interface": "covariance",
+      "backend": "Generic",
+      "block_rows": 128,
+      "cache": null,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        8.443236119113863,
+        8.537105397786945,
+        8.865850368980318,
+        8.969420917797834,
+        8.205772400833666
+      ],
+      "median_seconds": 8.537105397786945,
+      "min_seconds": 8.205772400833666,
+      "max_seconds": 8.969420917797834,
+      "constructor_seconds": 27.619320482946932,
+      "preparation_seconds": 27.79255276499316,
+      "baseline_rss_bytes": 68395008,
+      "baseline_hwm_bytes": 68538368,
+      "prepared_rss_bytes": 230604800,
+      "prepared_hwm_bytes": 1226174464,
+      "service_highwater_bytes": 1226174464,
+      "service_rss_bytes": 257216512,
+      "full_cov_output_floor_bytes": 2097152,
+      "state_payload": {
+        "array_payload_bytes": 142069000,
+        "python_metadata_bytes": 2154,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "1c3a8a91647598ada7c747d3dafcb5d61994d6bd642d8ddb4f7c508f620656c0",
+      "coefficient_sha256": "c7258d5a5a7e5b12ec402610fb16d2b73618dbf033dcf8b371000ae088b5a30a",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "1c3a8a91647598ada7c747d3dafcb5d61994d6bd642d8ddb4f7c508f620656c0",
+        "coefficients": "c7258d5a5a7e5b12ec402610fb16d2b73618dbf033dcf8b371000ae088b5a30a",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          512
+        ],
+        "covariance": [
+          512,
+          512
+        ]
+      },
+      "cell_cap_seconds": 900,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.0010455339215695858,
+      "process_lifetime_peak_rss_bytes": 1226174464,
+      "wall_seconds": 78.44482326507568
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__BF__q512__covariance",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 512,
+      "interface": "covariance",
+      "backend": "BF",
+      "block_rows": 128,
+      "cache": true,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        0.10020696697756648,
+        0.09954143827781081,
+        0.10006856499239802,
+        0.10192803014069796,
+        0.1016406980343163
+      ],
+      "median_seconds": 0.10020696697756648,
+      "min_seconds": 0.09954143827781081,
+      "max_seconds": 0.10192803014069796,
+      "constructor_seconds": 0.09902408672496676,
+      "preparation_seconds": 0.15881600277498364,
+      "baseline_rss_bytes": 68411392,
+      "baseline_hwm_bytes": 68550656,
+      "prepared_rss_bytes": 86233088,
+      "prepared_hwm_bytes": 93151232,
+      "service_highwater_bytes": 93151232,
+      "service_rss_bytes": 87650304,
+      "full_cov_output_floor_bytes": 2097152,
+      "state_payload": {
+        "array_payload_bytes": 7966888,
+        "python_metadata_bytes": 3451,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "1c3a8a91647598ada7c747d3dafcb5d61994d6bd642d8ddb4f7c508f620656c0",
+      "coefficient_sha256": "c7258d5a5a7e5b12ec402610fb16d2b73618dbf033dcf8b371000ae088b5a30a",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "1c3a8a91647598ada7c747d3dafcb5d61994d6bd642d8ddb4f7c508f620656c0",
+        "coefficients": "c7258d5a5a7e5b12ec402610fb16d2b73618dbf033dcf8b371000ae088b5a30a",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          512
+        ],
+        "covariance": [
+          512,
+          512
+        ]
+      },
+      "cell_cap_seconds": 900,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.0015464527532458305,
+      "process_lifetime_peak_rss_bytes": 93151232,
+      "wall_seconds": 0.8151586055755615
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__BF__q2048__answers",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 2048,
+      "interface": "answers",
+      "backend": "BF",
+      "block_rows": 128,
+      "cache": true,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        0.007651414256542921,
+        0.007607445120811462,
+        0.007611157838255167,
+        0.007633828558027744,
+        0.007597413379698992
+      ],
+      "median_seconds": 0.007611157838255167,
+      "min_seconds": 0.007597413379698992,
+      "max_seconds": 0.007651414256542921,
+      "constructor_seconds": 0.10037516104057431,
+      "preparation_seconds": 0.16009909193962812,
+      "baseline_rss_bytes": 68390912,
+      "baseline_hwm_bytes": 68390912,
+      "prepared_rss_bytes": 86274048,
+      "prepared_hwm_bytes": 93192192,
+      "service_highwater_bytes": 93192192,
+      "service_rss_bytes": 86274048,
+      "full_cov_output_floor_bytes": 0,
+      "state_payload": {
+        "array_payload_bytes": 7966888,
+        "python_metadata_bytes": 3451,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "a7454765ad3bbb737c3d1908efadabbbc43f6bb9248a526fec4aa96e1342575f",
+      "coefficient_sha256": "83d7aa2e6712c55951af21c9fc8bdf63f420b7421d5a2aa68094c2e86d47e4ef",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "a7454765ad3bbb737c3d1908efadabbbc43f6bb9248a526fec4aa96e1342575f",
+        "coefficients": "83d7aa2e6712c55951af21c9fc8bdf63f420b7421d5a2aa68094c2e86d47e4ef",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          2048
+        ]
+      },
+      "cell_cap_seconds": 240,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.0003071241080760956,
+      "process_lifetime_peak_rss_bytes": 93192192,
+      "wall_seconds": 0.2572033405303955
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__Generic__q2048__answers",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 2048,
+      "interface": "answers",
+      "backend": "Generic",
+      "block_rows": 128,
+      "cache": null,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        0.09786070883274078,
+        0.09448072779923677,
+        0.09811752801761031,
+        0.09672128595411777,
+        0.09793522208929062
+      ],
+      "median_seconds": 0.09786070883274078,
+      "min_seconds": 0.09448072779923677,
+      "max_seconds": 0.09811752801761031,
+      "constructor_seconds": 29.929872965905815,
+      "preparation_seconds": 30.13656074507162,
+      "baseline_rss_bytes": 68411392,
+      "baseline_hwm_bytes": 68542464,
+      "prepared_rss_bytes": 230629376,
+      "prepared_hwm_bytes": 1226194944,
+      "service_highwater_bytes": 1226194944,
+      "service_rss_bytes": 297746432,
+      "full_cov_output_floor_bytes": 0,
+      "state_payload": {
+        "array_payload_bytes": 142069000,
+        "python_metadata_bytes": 2154,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "a7454765ad3bbb737c3d1908efadabbbc43f6bb9248a526fec4aa96e1342575f",
+      "coefficient_sha256": "83d7aa2e6712c55951af21c9fc8bdf63f420b7421d5a2aa68094c2e86d47e4ef",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "a7454765ad3bbb737c3d1908efadabbbc43f6bb9248a526fec4aa96e1342575f",
+        "coefficients": "83d7aa2e6712c55951af21c9fc8bdf63f420b7421d5a2aa68094c2e86d47e4ef",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          2048
+        ]
+      },
+      "cell_cap_seconds": 240,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.0006503122858703136,
+      "process_lifetime_peak_rss_bytes": 1226194944,
+      "wall_seconds": 30.776741981506348
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__Generic__q2048__contrasts",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 2048,
+      "interface": "contrasts",
+      "backend": "Generic",
+      "block_rows": 128,
+      "cache": null,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        2.559299477841705,
+        2.6322555039077997,
+        2.5465713371522725,
+        2.589280955027789,
+        2.50500775501132
+      ],
+      "median_seconds": 2.559299477841705,
+      "min_seconds": 2.50500775501132,
+      "max_seconds": 2.6322555039077997,
+      "constructor_seconds": 31.0486287237145,
+      "preparation_seconds": 31.261539346072823,
+      "baseline_rss_bytes": 68411392,
+      "baseline_hwm_bytes": 68546560,
+      "prepared_rss_bytes": 230645760,
+      "prepared_hwm_bytes": 1226211328,
+      "service_highwater_bytes": 1226211328,
+      "service_rss_bytes": 299139072,
+      "full_cov_output_floor_bytes": 0,
+      "state_payload": {
+        "array_payload_bytes": 142069000,
+        "python_metadata_bytes": 2154,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "a7454765ad3bbb737c3d1908efadabbbc43f6bb9248a526fec4aa96e1342575f",
+      "coefficient_sha256": "83d7aa2e6712c55951af21c9fc8bdf63f420b7421d5a2aa68094c2e86d47e4ef",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "a7454765ad3bbb737c3d1908efadabbbc43f6bb9248a526fec4aa96e1342575f",
+        "coefficients": "83d7aa2e6712c55951af21c9fc8bdf63f420b7421d5a2aa68094c2e86d47e4ef",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          2048
+        ],
+        "variance": [
+          8
+        ],
+        "covariance": [
+          8,
+          8
+        ],
+        "contrast_mean": [
+          8
+        ]
+      },
+      "cell_cap_seconds": 240,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.0009759971871972084,
+      "process_lifetime_peak_rss_bytes": 1226211328,
+      "wall_seconds": 46.644418239593506
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__BF__q2048__contrasts",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 2048,
+      "interface": "contrasts",
+      "backend": "BF",
+      "block_rows": 128,
+      "cache": true,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        0.04517035698518157,
+        0.04520109295845032,
+        0.045651258900761604,
+        0.04579489165917039,
+        0.046413187868893147
+      ],
+      "median_seconds": 0.045651258900761604,
+      "min_seconds": 0.04517035698518157,
+      "max_seconds": 0.046413187868893147,
+      "constructor_seconds": 0.10182044468820095,
+      "preparation_seconds": 0.17087403777986765,
+      "baseline_rss_bytes": 68407296,
+      "baseline_hwm_bytes": 68558848,
+      "prepared_rss_bytes": 86282240,
+      "prepared_hwm_bytes": 93200384,
+      "service_highwater_bytes": 93200384,
+      "service_rss_bytes": 86290432,
+      "full_cov_output_floor_bytes": 0,
+      "state_payload": {
+        "array_payload_bytes": 7966888,
+        "python_metadata_bytes": 3451,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "a7454765ad3bbb737c3d1908efadabbbc43f6bb9248a526fec4aa96e1342575f",
+      "coefficient_sha256": "83d7aa2e6712c55951af21c9fc8bdf63f420b7421d5a2aa68094c2e86d47e4ef",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "a7454765ad3bbb737c3d1908efadabbbc43f6bb9248a526fec4aa96e1342575f",
+        "coefficients": "83d7aa2e6712c55951af21c9fc8bdf63f420b7421d5a2aa68094c2e86d47e4ef",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          2048
+        ],
+        "variance": [
+          8
+        ],
+        "covariance": [
+          8,
+          8
+        ],
+        "contrast_mean": [
+          8
+        ]
+      },
+      "cell_cap_seconds": 240,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.0006896560080349445,
+      "process_lifetime_peak_rss_bytes": 93200384,
+      "wall_seconds": 0.5203070640563965
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__BF__q2048__covariance",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 2048,
+      "interface": "covariance",
+      "backend": "BF",
+      "block_rows": 128,
+      "cache": true,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        2.2483525429852307,
+        2.2671758462674916,
+        2.259116788394749,
+        2.2069572447799146,
+        2.2819760013371706
+      ],
+      "median_seconds": 2.259116788394749,
+      "min_seconds": 2.2069572447799146,
+      "max_seconds": 2.2819760013371706,
+      "constructor_seconds": 0.10190249374136329,
+      "preparation_seconds": 0.17072829185053706,
+      "baseline_rss_bytes": 68411392,
+      "baseline_hwm_bytes": 68546560,
+      "prepared_rss_bytes": 86282240,
+      "prepared_hwm_bytes": 93200384,
+      "service_highwater_bytes": 120963072,
+      "service_rss_bytes": 121253888,
+      "full_cov_output_floor_bytes": 33554432,
+      "state_payload": {
+        "array_payload_bytes": 7966888,
+        "python_metadata_bytes": 3451,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "a7454765ad3bbb737c3d1908efadabbbc43f6bb9248a526fec4aa96e1342575f",
+      "coefficient_sha256": "83d7aa2e6712c55951af21c9fc8bdf63f420b7421d5a2aa68094c2e86d47e4ef",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "a7454765ad3bbb737c3d1908efadabbbc43f6bb9248a526fec4aa96e1342575f",
+        "coefficients": "83d7aa2e6712c55951af21c9fc8bdf63f420b7421d5a2aa68094c2e86d47e4ef",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          2048
+        ],
+        "covariance": [
+          2048,
+          2048
+        ]
+      },
+      "cell_cap_seconds": 5400,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.045557493809610605,
+      "process_lifetime_peak_rss_bytes": 139968512,
+      "wall_seconds": 13.825692176818848
+    },
+    {
+      "status": "COMPLETE",
+      "id": "Zipf4096__Generic__q2048__covariance",
+      "case": "Zipf4096",
+      "N": 4096,
+      "Q": 2048,
+      "interface": "covariance",
+      "backend": "Generic",
+      "block_rows": 128,
+      "cache": null,
+      "host": "theta",
+      "cpu": 19,
+      "threads": 1,
+      "repetitions": 5,
+      "warmups": 1,
+      "samples_seconds": [
+        143.42400651192293,
+        128.12212156085297,
+        128.02446310361847,
+        128.080741006881,
+        127.98976143309847
+      ],
+      "median_seconds": 128.080741006881,
+      "min_seconds": 127.98976143309847,
+      "max_seconds": 143.42400651192293,
+      "constructor_seconds": 40.33506213640794,
+      "preparation_seconds": 40.51160228578374,
+      "baseline_rss_bytes": 68415488,
+      "baseline_hwm_bytes": 68558848,
+      "prepared_rss_bytes": 230633472,
+      "prepared_hwm_bytes": 1226203136,
+      "service_highwater_bytes": 1226203136,
+      "service_rss_bytes": 331304960,
+      "full_cov_output_floor_bytes": 33554432,
+      "state_payload": {
+        "array_payload_bytes": 142069000,
+        "python_metadata_bytes": 2154,
+        "foreign_backing": [],
+        "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+      },
+      "query_sha256": "a7454765ad3bbb737c3d1908efadabbbc43f6bb9248a526fec4aa96e1342575f",
+      "coefficient_sha256": "83d7aa2e6712c55951af21c9fc8bdf63f420b7421d5a2aa68094c2e86d47e4ef",
+      "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+      "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+      "input_fingerprints": {
+        "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+        "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+        "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+        "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+        "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+        "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+        "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+        "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+        "queries": "a7454765ad3bbb737c3d1908efadabbbc43f6bb9248a526fec4aa96e1342575f",
+        "coefficients": "83d7aa2e6712c55951af21c9fc8bdf63f420b7421d5a2aa68094c2e86d47e4ef",
+        "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+      },
+      "projected_state_shape": [
+        4096,
+        216
+      ],
+      "source_sha256": {
+        "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+        "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+        "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+        "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+      },
+      "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+      "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+      "output_shapes": {
+        "mean": [
+          2048
+        ],
+        "covariance": [
+          2048,
+          2048
+        ]
+      },
+      "cell_cap_seconds": 5400,
+      "timing_scope": "query preparation and retained requested outputs; no serialization",
+      "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+      "serialization_seconds": 0.019925938919186592,
+      "process_lifetime_peak_rss_bytes": 1226203136,
+      "wall_seconds": 851.502592086792
+    }
+  ],
+  "agreement": [
+    {
+      "label": "128/answers/mean",
+      "max_abs": 9.313225746154785e-10,
+      "relative_fro": 5.511981912937259e-16,
+      "ok": true
+    },
+    {
+      "label": "128/contrasts/mean",
+      "max_abs": 9.313225746154785e-10,
+      "relative_fro": 5.511981912937259e-16,
+      "ok": true
+    },
+    {
+      "label": "128/contrasts/variance",
+      "max_abs": 1.1823431123048067e-11,
+      "relative_fro": 1.1466573486294974e-15,
+      "ok": true
+    },
+    {
+      "label": "128/contrasts/covariance",
+      "max_abs": 1.318767317570746e-11,
+      "relative_fro": 3.6421032853355e-15,
+      "ok": true
+    },
+    {
+      "label": "128/contrasts/contrast_mean",
+      "max_abs": 2.0372681319713593e-10,
+      "relative_fro": 6.687079509559204e-16,
+      "ok": true
+    },
+    {
+      "label": "128/covariance/mean",
+      "max_abs": 9.313225746154785e-10,
+      "relative_fro": 5.511981912937259e-16,
+      "ok": true
+    },
+    {
+      "label": "128/covariance/covariance",
+      "max_abs": 3.710738383233547e-10,
+      "relative_fro": 5.232726981637473e-15,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__BF__q128__direct_vs_full",
+      "max_abs": 2.7284841053187847e-12,
+      "relative_fro": 3.6618780385521284e-16,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__BF__q128__variance_diagonal",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__BF__q128__contrast_mean",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__Generic__q128__direct_vs_full",
+      "max_abs": 2.0463630789890885e-12,
+      "relative_fro": 4.216031115514233e-16,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__Generic__q128__variance_diagonal",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__Generic__q128__contrast_mean",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "512/answers/mean",
+      "max_abs": 1.3969838619232178e-09,
+      "relative_fro": 5.689043075444262e-16,
+      "ok": true
+    },
+    {
+      "label": "512/contrasts/mean",
+      "max_abs": 1.3969838619232178e-09,
+      "relative_fro": 5.689043075444262e-16,
+      "ok": true
+    },
+    {
+      "label": "512/contrasts/variance",
+      "max_abs": 5.9117155615240335e-12,
+      "relative_fro": 6.735736169881887e-16,
+      "ok": true
+    },
+    {
+      "label": "512/contrasts/covariance",
+      "max_abs": 6.139089236967266e-12,
+      "relative_fro": 1.7775648750503955e-15,
+      "ok": true
+    },
+    {
+      "label": "512/contrasts/contrast_mean",
+      "max_abs": 2.0372681319713593e-10,
+      "relative_fro": 5.751683464715628e-16,
+      "ok": true
+    },
+    {
+      "label": "512/covariance/mean",
+      "max_abs": 1.3969838619232178e-09,
+      "relative_fro": 5.689043075444262e-16,
+      "ok": true
+    },
+    {
+      "label": "512/covariance/covariance",
+      "max_abs": 3.710738383233547e-10,
+      "relative_fro": 3.788934828704731e-15,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__BF__q512__direct_vs_full",
+      "max_abs": 3.637978807091713e-12,
+      "relative_fro": 5.843704941590344e-16,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__BF__q512__variance_diagonal",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__BF__q512__contrast_mean",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__Generic__q512__direct_vs_full",
+      "max_abs": 4.092726157978177e-12,
+      "relative_fro": 6.489263030145217e-16,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__Generic__q512__variance_diagonal",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__Generic__q512__contrast_mean",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "2048/answers/mean",
+      "max_abs": 1.6298145055770874e-09,
+      "relative_fro": 5.04647956515224e-16,
+      "ok": true
+    },
+    {
+      "label": "2048/contrasts/mean",
+      "max_abs": 1.6298145055770874e-09,
+      "relative_fro": 5.04647956515224e-16,
+      "ok": true
+    },
+    {
+      "label": "2048/contrasts/variance",
+      "max_abs": 7.275957614183426e-12,
+      "relative_fro": 8.567500046914756e-16,
+      "ok": true
+    },
+    {
+      "label": "2048/contrasts/covariance",
+      "max_abs": 7.275957614183426e-12,
+      "relative_fro": 1.3838187989195103e-15,
+      "ok": true
+    },
+    {
+      "label": "2048/contrasts/contrast_mean",
+      "max_abs": 2.764863893389702e-10,
+      "relative_fro": 7.599963141171906e-16,
+      "ok": true
+    },
+    {
+      "label": "2048/covariance/mean",
+      "max_abs": 1.6298145055770874e-09,
+      "relative_fro": 5.04647956515224e-16,
+      "ok": true
+    },
+    {
+      "label": "2048/covariance/covariance",
+      "max_abs": 3.710738383233547e-10,
+      "relative_fro": 2.8976324266208718e-15,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__BF__q2048__direct_vs_full",
+      "max_abs": 8.185452315956354e-12,
+      "relative_fro": 1.052935867101433e-15,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__BF__q2048__variance_diagonal",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__BF__q2048__contrast_mean",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__Generic__q2048__direct_vs_full",
+      "max_abs": 9.094947017729282e-12,
+      "relative_fro": 1.1494572171113056e-15,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__Generic__q2048__variance_diagonal",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "Zipf4096__Generic__q2048__contrast_mean",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 1169.3951396942139,
+  "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+  "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b"
+}

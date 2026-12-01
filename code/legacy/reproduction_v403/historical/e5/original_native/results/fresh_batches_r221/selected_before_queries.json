@@ -1,0 +1,171 @@
+{
+  "choices": [
+    {
+      "pool": "base8",
+      "alpha": 0.0,
+      "id": "ExactTime_Sother",
+      "physical_plan_id": "ExactTime_Sother__Generic_b1",
+      "J_objective": 1026.1492184698016,
+      "charge_design": 2224222
+    },
+    {
+      "pool": "base8",
+      "alpha": 0.01,
+      "id": "ExactTime_identity",
+      "physical_plan_id": "ExactTime_identity__BF_cache0_b1",
+      "J_objective": 1196.5435488267892,
+      "charge_design": 3008172
+    },
+    {
+      "pool": "full12",
+      "alpha": 0.0,
+      "id": "HDMM_laplace_Sother",
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b8",
+      "J_objective": 335.1019266097867,
+      "charge_design": 2224226
+    },
+    {
+      "pool": "full12",
+      "alpha": 0.01,
+      "id": "HDMM_laplace_identity",
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache0_b1",
+      "J_objective": 408.44037778390503,
+      "charge_design": 3008172
+    }
+  ],
+  "scores": [
+    {
+      "id": "Identity_identity",
+      "J": {
+        "public128": 4230.441466406689,
+        "uniform512": 4615.797985720798,
+        "mixture512": 5914.325745154998
+      },
+      "physical_plan_id": "Identity_identity__BF_cache0_b1",
+      "charged_peak_bytes": 3008176,
+      "feasible3": true
+    },
+    {
+      "id": "Identity_Sother",
+      "J": {
+        "public128": 3687.8857811706885,
+        "uniform512": 1394847.0605713723,
+        "mixture512": 6021438.5899787005
+      },
+      "physical_plan_id": "Identity_Sother__Generic_b1",
+      "charged_peak_bytes": 2224320,
+      "feasible3": true
+    },
+    {
+      "id": "ExactTime_identity",
+      "J": {
+        "public128": 1194.3052827075003,
+        "uniform512": 1418.1318946363854,
+        "mixture512": 1908.1847622229868
+      },
+      "physical_plan_id": "ExactTime_identity__BF_cache0_b1",
+      "charged_peak_bytes": 3008172,
+      "feasible3": true
+    },
+    {
+      "id": "ExactTime_Sother",
+      "J": {
+        "public128": 1026.1492184698016,
+        "uniform512": 1394743.7521632935,
+        "mixture512": 6021384.937159846
+      },
+      "physical_plan_id": "ExactTime_Sother__Generic_b1",
+      "charged_peak_bytes": 2224222,
+      "feasible3": true
+    },
+    {
+      "id": "HashTime8_identity",
+      "J": {
+        "public128": 4427.830881438925,
+        "uniform512": 61426.272520496714,
+        "mixture512": 219466.39647195622
+      },
+      "physical_plan_id": "HashTime8_identity__BF_cache0_b1",
+      "charged_peak_bytes": 2239348,
+      "feasible3": true
+    },
+    {
+      "id": "HashTime8_Sother",
+      "J": {
+        "public128": 4231.425798272701,
+        "uniform512": 1394916.376490327,
+        "mixture512": 6021522.356273818
+      },
+      "physical_plan_id": "HashTime8_Sother__Generic_b1",
+      "charged_peak_bytes": 1777247,
+      "feasible3": true
+    },
+    {
+      "id": "HashTime64_identity",
+      "J": {
+        "public128": 1629.754387314028,
+        "uniform512": 3397.0412407362583,
+        "mixture512": 7873.143747228727
+      },
+      "physical_plan_id": "HashTime64_identity__BF_cache0_b8",
+      "charged_peak_bytes": 3008061,
+      "feasible3": true
+    },
+    {
+      "id": "HashTime64_Sother",
+      "J": {
+        "public128": 1398.8105845564835,
+        "uniform512": 1394759.145007845,
+        "mixture512": 6021395.298266055
+      },
+      "physical_plan_id": "HashTime64_Sother__Generic_b8",
+      "charged_peak_bytes": 2224217,
+      "feasible3": true
+    },
+    {
+      "id": "HDMM_gaussian_identity",
+      "J": {
+        "public128": 782.2257267549122,
+        "uniform512": 1620.86624767677,
+        "mixture512": 2744.827564079921
+      },
+      "physical_plan_id": "HDMM_gaussian_identity__BF_cache0_b1",
+      "charged_peak_bytes": 3008131,
+      "feasible3": true
+    },
+    {
+      "id": "HDMM_gaussian_Sother",
+      "J": {
+        "public128": 685.7549711309126,
+        "uniform512": 1394752.502168091,
+        "mixture512": 6021387.240129912
+      },
+      "physical_plan_id": "HDMM_gaussian_Sother__Generic_b8",
+      "charged_peak_bytes": 2224275,
+      "feasible3": true
+    },
+    {
+      "id": "HDMM_laplace_identity",
+      "J": {
+        "public128": 381.4538214078002,
+        "uniform512": 3080.109459018284,
+        "mixture512": 5424.545582194658
+      },
+      "physical_plan_id": "HDMM_laplace_identity__BF_cache0_b1",
+      "charged_peak_bytes": 3008172,
+      "feasible3": true
+    },
+    {
+      "id": "HDMM_laplace_Sother",
+      "J": {
+        "public128": 335.1019266097867,
+        "uniform512": 1394801.7673058808,
+        "mixture512": 6021408.386666838
+      },
+      "physical_plan_id": "HDMM_laplace_Sother__Generic_b8",
+      "charged_peak_bytes": 2224226,
+      "feasible3": true
+    }
+  ],
+  "public_only": true
+}

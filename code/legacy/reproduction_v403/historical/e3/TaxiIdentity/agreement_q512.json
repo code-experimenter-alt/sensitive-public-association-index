@@ -1,0 +1,85 @@
+{
+  "status": "COMPLETE",
+  "Q": 512,
+  "agreement": [
+    {
+      "label": "512/answers/mean",
+      "max_abs": 4.656612873077393e-10,
+      "relative_fro": 5.378812114891855e-16,
+      "ok": true
+    },
+    {
+      "label": "512/contrasts/mean",
+      "max_abs": 4.656612873077393e-10,
+      "relative_fro": 5.378812114891855e-16,
+      "ok": true
+    },
+    {
+      "label": "512/contrasts/variance",
+      "max_abs": 3.637978807091713e-12,
+      "relative_fro": 3.499211128929615e-16,
+      "ok": true
+    },
+    {
+      "label": "512/contrasts/covariance",
+      "max_abs": 3.637978807091713e-12,
+      "relative_fro": 4.299284271264284e-16,
+      "ok": true
+    },
+    {
+      "label": "512/contrasts/contrast_mean",
+      "max_abs": 1.4551915228366852e-10,
+      "relative_fro": 7.494283615406294e-16,
+      "ok": true
+    },
+    {
+      "label": "512/covariance/mean",
+      "max_abs": 4.656612873077393e-10,
+      "relative_fro": 5.378812114891855e-16,
+      "ok": true
+    },
+    {
+      "label": "512/covariance/covariance",
+      "max_abs": 8.731149137020111e-11,
+      "relative_fro": 1.0945954205216657e-15,
+      "ok": true
+    },
+    {
+      "label": "TaxiIdentity__BF__q512__direct_vs_full",
+      "max_abs": 9.094947017729282e-12,
+      "relative_fro": 6.952977950390068e-16,
+      "ok": true
+    },
+    {
+      "label": "TaxiIdentity__BF__q512__variance_diagonal",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "TaxiIdentity__BF__q512__contrast_mean",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "TaxiIdentity__Generic__q512__direct_vs_full",
+      "max_abs": 5.4569682106375694e-12,
+      "relative_fro": 5.683113356782289e-16,
+      "ok": true
+    },
+    {
+      "label": "TaxiIdentity__Generic__q512__variance_diagonal",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    },
+    {
+      "label": "TaxiIdentity__Generic__q512__contrast_mean",
+      "max_abs": 0.0,
+      "relative_fro": 0.0,
+      "ok": true
+    }
+  ],
+  "protocol_sha256": "100fa24e7790d2e76541262e304e11f06fbc5ac4439b9398b003e4c7fe746d8e"
+}

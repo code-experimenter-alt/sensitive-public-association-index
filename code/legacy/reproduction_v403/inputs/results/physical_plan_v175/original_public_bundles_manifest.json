@@ -1,0 +1,208 @@
+{
+  "archive": {
+    "path": "results/physical_plan_v175/original_public_bundles.zip",
+    "sha256": "fc0980764a8f29f361deebf0634769b787b10e1a5644bea2d13d3bfa854fde05",
+    "size_bytes": 19577737
+  },
+  "backend_count": 2,
+  "layout_count": 12,
+  "members": {
+    "results/physical_plan_v175/bundles/ExactTime_Sother/BF_public_zero.npz": {
+      "backend": "BF",
+      "host": "aitopatom-0372",
+      "measurement_id": "ExactTime_Sother",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/ExactTime_Sother/BF_public_zero.npz",
+      "sha256": "36bad2e235d195b24490427de8b90c34f99324babc1e1925e6023fd4815abf75",
+      "size_bytes": 1136589
+    },
+    "results/physical_plan_v175/bundles/ExactTime_Sother/Generic_public_zero.npz": {
+      "backend": "Generic",
+      "host": "aitopatom-0372",
+      "measurement_id": "ExactTime_Sother",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/ExactTime_Sother/Generic_public_zero.npz",
+      "sha256": "210098bf021df09c2872a71efecc961f47be6098b65dcc4a99a0d921aba5cfcb",
+      "size_bytes": 1157235
+    },
+    "results/physical_plan_v175/bundles/ExactTime_identity/BF_public_zero.npz": {
+      "backend": "BF",
+      "host": "aitopatom-0372",
+      "measurement_id": "ExactTime_identity",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/ExactTime_identity/BF_public_zero.npz",
+      "sha256": "086e2542dcdfc8569dd610c461e81a4946c47b39a3c41d86e5255c45219637ed",
+      "size_bytes": 1891077
+    },
+    "results/physical_plan_v175/bundles/ExactTime_identity/Generic_public_zero.npz": {
+      "backend": "Generic",
+      "host": "aitopatom-0372",
+      "measurement_id": "ExactTime_identity",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/ExactTime_identity/Generic_public_zero.npz",
+      "sha256": "3e78f062af1c3d4034cd7ac47cb459955ed8970d36978faa9961e5025ca8e4d5",
+      "size_bytes": 2460027
+    },
+    "results/physical_plan_v175/bundles/HDMM_gaussian_Sother/BF_public_zero.npz": {
+      "backend": "BF",
+      "host": "aitopatom-0372",
+      "measurement_id": "HDMM_gaussian_Sother",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HDMM_gaussian_Sother/BF_public_zero.npz",
+      "sha256": "8679ee07f5c2612a083f8d142ac94ab498eceabd4a5fba90c5c86d1e6971b01d",
+      "size_bytes": 1136589
+    },
+    "results/physical_plan_v175/bundles/HDMM_gaussian_Sother/Generic_public_zero.npz": {
+      "backend": "Generic",
+      "host": "aitopatom-0372",
+      "measurement_id": "HDMM_gaussian_Sother",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HDMM_gaussian_Sother/Generic_public_zero.npz",
+      "sha256": "444707ee913e0550268cc3fc79e0fe235318012b05b220634e4982bcbfecd1cc",
+      "size_bytes": 1157235
+    },
+    "results/physical_plan_v175/bundles/HDMM_gaussian_identity/BF_public_zero.npz": {
+      "backend": "BF",
+      "host": "aitopatom-0372",
+      "measurement_id": "HDMM_gaussian_identity",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HDMM_gaussian_identity/BF_public_zero.npz",
+      "sha256": "ff4a9a1a4d7f63c8d716e268999c8d305d68032af95743acf9a63daba20a88bd",
+      "size_bytes": 1891077
+    },
+    "results/physical_plan_v175/bundles/HDMM_gaussian_identity/Generic_public_zero.npz": {
+      "backend": "Generic",
+      "host": "aitopatom-0372",
+      "measurement_id": "HDMM_gaussian_identity",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HDMM_gaussian_identity/Generic_public_zero.npz",
+      "sha256": "ae0b02e198fb009793266e8c0228773c95fc3bcc54160db60f1ce20daa4525cd",
+      "size_bytes": 2460027
+    },
+    "results/physical_plan_v175/bundles/HDMM_laplace_Sother/BF_public_zero.npz": {
+      "backend": "BF",
+      "host": "aitopatom-0372",
+      "measurement_id": "HDMM_laplace_Sother",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HDMM_laplace_Sother/BF_public_zero.npz",
+      "sha256": "7b89fb9dd79e71fd5f0ca81d4f09c039d32a9e45c239ba51492c68aa00b1f79c",
+      "size_bytes": 1136589
+    },
+    "results/physical_plan_v175/bundles/HDMM_laplace_Sother/Generic_public_zero.npz": {
+      "backend": "Generic",
+      "host": "aitopatom-0372",
+      "measurement_id": "HDMM_laplace_Sother",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HDMM_laplace_Sother/Generic_public_zero.npz",
+      "sha256": "ff68ea3715deed7f4a9e0c627404da7bd191ae652978d23e1bc6e7e854973851",
+      "size_bytes": 1157235
+    },
+    "results/physical_plan_v175/bundles/HDMM_laplace_identity/BF_public_zero.npz": {
+      "backend": "BF",
+      "host": "aitopatom-0372",
+      "measurement_id": "HDMM_laplace_identity",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HDMM_laplace_identity/BF_public_zero.npz",
+      "sha256": "5dadc4da7fad1a69a1a38a91a73512aecbe33e1da0e035f9327d327bff93c0ac",
+      "size_bytes": 1891077
+    },
+    "results/physical_plan_v175/bundles/HDMM_laplace_identity/Generic_public_zero.npz": {
+      "backend": "Generic",
+      "host": "aitopatom-0372",
+      "measurement_id": "HDMM_laplace_identity",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HDMM_laplace_identity/Generic_public_zero.npz",
+      "sha256": "6305605fecd5ee694b9a62b653fc6a55022cb32db0cfa764a8c6270e9021e06f",
+      "size_bytes": 2460027
+    },
+    "results/physical_plan_v175/bundles/HashTime64_Sother/BF_public_zero.npz": {
+      "backend": "BF",
+      "host": "aitopatom-0372",
+      "measurement_id": "HashTime64_Sother",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HashTime64_Sother/BF_public_zero.npz",
+      "sha256": "e3b01fce8985c006e14804d40269709a248e3f18748f73dc39e33d1bed376467",
+      "size_bytes": 1136589
+    },
+    "results/physical_plan_v175/bundles/HashTime64_Sother/Generic_public_zero.npz": {
+      "backend": "Generic",
+      "host": "aitopatom-0372",
+      "measurement_id": "HashTime64_Sother",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HashTime64_Sother/Generic_public_zero.npz",
+      "sha256": "c10bfcf454c8c68f3045983f8ae9799da97714b5c5df144cdc43d95bca91728f",
+      "size_bytes": 1157235
+    },
+    "results/physical_plan_v175/bundles/HashTime64_identity/BF_public_zero.npz": {
+      "backend": "BF",
+      "host": "aitopatom-0372",
+      "measurement_id": "HashTime64_identity",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HashTime64_identity/BF_public_zero.npz",
+      "sha256": "5fd20c29c05d3baf43f57b4a5157cccd0395091cabfbe83fc36d8cf65132dcff",
+      "size_bytes": 1891077
+    },
+    "results/physical_plan_v175/bundles/HashTime64_identity/Generic_public_zero.npz": {
+      "backend": "Generic",
+      "host": "aitopatom-0372",
+      "measurement_id": "HashTime64_identity",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HashTime64_identity/Generic_public_zero.npz",
+      "sha256": "3331d00ea25231efacd1949840e326ce99a11ba4ef8244b190f4ade46e238e71",
+      "size_bytes": 2460027
+    },
+    "results/physical_plan_v175/bundles/HashTime8_Sother/BF_public_zero.npz": {
+      "backend": "BF",
+      "host": "aitopatom-0372",
+      "measurement_id": "HashTime8_Sother",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HashTime8_Sother/BF_public_zero.npz",
+      "sha256": "b27df5c2edb4e3e53f5d2f662b28c47b3a76accecbcf5c9fdd7d6444955a77df",
+      "size_bytes": 678757
+    },
+    "results/physical_plan_v175/bundles/HashTime8_Sother/Generic_public_zero.npz": {
+      "backend": "Generic",
+      "host": "aitopatom-0372",
+      "measurement_id": "HashTime8_Sother",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HashTime8_Sother/Generic_public_zero.npz",
+      "sha256": "f55badfacc78064055191622ada2091d955a8f9fd27c66271a5a1c0ac4a8a7e5",
+      "size_bytes": 699403
+    },
+    "results/physical_plan_v175/bundles/HashTime8_identity/BF_public_zero.npz": {
+      "backend": "BF",
+      "host": "aitopatom-0372",
+      "measurement_id": "HashTime8_identity",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HashTime8_identity/BF_public_zero.npz",
+      "sha256": "4fac116fd9df3d8868dac5b64e04c41ec84cee90d52327e5dcfe1771bdccb2fc",
+      "size_bytes": 1122789
+    },
+    "results/physical_plan_v175/bundles/HashTime8_identity/Generic_public_zero.npz": {
+      "backend": "Generic",
+      "host": "aitopatom-0372",
+      "measurement_id": "HashTime8_identity",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/HashTime8_identity/Generic_public_zero.npz",
+      "sha256": "85ee3decfdc8d09fd6ca72d211c71b846c6ab9bfe335d99f5e8b1c1a6ae0c9b1",
+      "size_bytes": 1691739
+    },
+    "results/physical_plan_v175/bundles/Identity_Sother/BF_public_zero.npz": {
+      "backend": "BF",
+      "host": "aitopatom-0372",
+      "measurement_id": "Identity_Sother",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/Identity_Sother/BF_public_zero.npz",
+      "sha256": "1dddd59ee5267614c3de50c3b1b5986b9f4de2afaf8463ee0ee2da574cf9abf6",
+      "size_bytes": 1136589
+    },
+    "results/physical_plan_v175/bundles/Identity_Sother/Generic_public_zero.npz": {
+      "backend": "Generic",
+      "host": "aitopatom-0372",
+      "measurement_id": "Identity_Sother",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/Identity_Sother/Generic_public_zero.npz",
+      "sha256": "d1b6d28a13ec31224f06c760cd3869be966f33e90ecd13b1b394355f85d0a014",
+      "size_bytes": 1157235
+    },
+    "results/physical_plan_v175/bundles/Identity_identity/BF_public_zero.npz": {
+      "backend": "BF",
+      "host": "aitopatom-0372",
+      "measurement_id": "Identity_identity",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/Identity_identity/BF_public_zero.npz",
+      "sha256": "68d67bedab30350002d6e2c875392ff5288a7839b044f508ed3fb527c5cb5e77",
+      "size_bytes": 1891077
+    },
+    "results/physical_plan_v175/bundles/Identity_identity/Generic_public_zero.npz": {
+      "backend": "Generic",
+      "host": "aitopatom-0372",
+      "measurement_id": "Identity_identity",
+      "native_path": "/home/fuyue_spark2/association_vldb_20261127/results/physical_plan_v175/bundles/Identity_identity/Generic_public_zero.npz",
+      "sha256": "70a2995334734d7ab9dc0f91122299efae48e082c3e29511b083d26283f048d5",
+      "size_bytes": 2460027
+    }
+  },
+  "original_paths_restored_only_in_fresh_runtime": true,
+  "schema_version": 1,
+  "source_measurements_sha256": "1a62b64f7086ec3c39909b0f7c1793e76b9bf0e65f67ef45e816f89c4ffbc1fc",
+  "storage": "lossless ZIP_DEFLATED; original member bytes unchanged",
+  "uncompressed_bytes": 37417328
+}

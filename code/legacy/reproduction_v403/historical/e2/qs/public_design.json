@@ -1,0 +1,67 @@
+{
+  "status": "PUBLIC_DESIGN_FROZEN",
+  "candidates": [
+    {
+      "id": "qs_Sother_e0.1",
+      "kind": "qs",
+      "partition": "Sother",
+      "epsilon": 0.1,
+      "delta": 1e-06,
+      "calibration": "analytic_Gaussian",
+      "public_state_sha256": "8c4c7ad0f1a2afaa6b46e38dcc44acff1f98f2418f7b579d167d553b24abb877",
+      "public_metadata_sha256": "9d031d082d83f8cd6f528e31b8f0c7e65fd8021d707ccc54d35bf313e55fdee5",
+      "global_scale": 0.019330719548415417,
+      "kappa_squared_upper": 2.030385410246932
+    },
+    {
+      "id": "qs_Sother_e0.25",
+      "kind": "qs",
+      "partition": "Sother",
+      "epsilon": 0.25,
+      "delta": 1e-06,
+      "calibration": "analytic_Gaussian",
+      "public_state_sha256": "762c51d5f9ed50f0b9397ec4f415bd4537b1eb387949326551dd2ffb7bbf4ebb",
+      "public_metadata_sha256": "5c47d75486c7a92ddee3f55db3e83e8f871a59d60c2373b97c48c89f17975810",
+      "global_scale": 0.04554213278865162,
+      "kappa_squared_upper": 2.030385410246932
+    },
+    {
+      "id": "qs_Sother_e0.5",
+      "kind": "qs",
+      "partition": "Sother",
+      "epsilon": 0.5,
+      "delta": 1e-06,
+      "calibration": "analytic_Gaussian",
+      "public_state_sha256": "f8f19ceb8f88a2e71989a5a38ba8b886af2147becc4739c05226029d78f6d48c",
+      "public_metadata_sha256": "2fb5f8a164464e69480c67623c7569b8f5667db4a8dff4d0a6a8e27940937e58",
+      "global_scale": 0.08709717276880777,
+      "kappa_squared_upper": 2.030385410246932
+    },
+    {
+      "id": "qs_Sother_e1.0",
+      "kind": "qs",
+      "partition": "Sother",
+      "epsilon": 1.0,
+      "delta": 1e-06,
+      "calibration": "analytic_Gaussian",
+      "public_state_sha256": "8a6f194e0e75c774ef712cb78232561a155185f33f88bdcb67167e6bab5a6e93",
+      "public_metadata_sha256": "d393bc40d81474d10ab41f0f1f5feae8d658098fccf9c0f90b7567a1369e7ec8",
+      "global_scale": 0.16611813756871607,
+      "kappa_squared_upper": 2.030385410246932
+    },
+    {
+      "id": "qs_Sother_e2.0",
+      "kind": "qs",
+      "partition": "Sother",
+      "epsilon": 2.0,
+      "delta": 1e-06,
+      "calibration": "analytic_Gaussian",
+      "public_state_sha256": "d9a26c03677443e49d7a117111bcd532e9dca27e83f62906c685d2bb540d5c5a",
+      "public_metadata_sha256": "185789ee1e9044006286a2d50d9b60eaa4c0e2c4e8c7b267785a47b485585a69",
+      "global_scale": 0.3146394328362672,
+      "kappa_squared_upper": 2.030385410246932
+    }
+  ],
+  "protocol_sha256": "9dfe63bfd4e8a5c461de9832d8256962092a8b84811805cea197b1e805fee09b",
+  "all_decoders_frozen_before_protected_read": true
+}

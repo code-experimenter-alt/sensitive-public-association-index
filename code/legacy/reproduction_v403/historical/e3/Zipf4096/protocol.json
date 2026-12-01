@@ -1,0 +1,56 @@
+{
+  "case": "Zipf4096",
+  "prior": "/home/theta/association_vldb_20261127/inputs/v400/public_prior.npz",
+  "prior_sha256": "040c7724076782816b3968f9846c49cde9157abe3e710798fd55dabd53d1ff7f",
+  "query_export": "/home/theta/association_vldb_20261127/inputs/v400/queries_1152.json",
+  "query_export_sha256": "2ddaf91c8fc630476dd833bbcf12eb234da31c56a2e5c03663ac7f242eb9bedb",
+  "all_q": [
+    128,
+    512,
+    2048
+  ],
+  "interfaces": [
+    "answers",
+    "contrasts",
+    "covariance"
+  ],
+  "backends": [
+    "BF",
+    "Generic"
+  ],
+  "source_sha256": {
+    "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+    "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+    "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+    "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+  },
+  "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+  "public_only": true,
+  "query_seed": 2026112803,
+  "projected_state_seed": 1934,
+  "contrast_seed": 2026112804,
+  "contrast_count": 8,
+  "contrast_l2_normalized": true,
+  "query_generation": "nested 2048 public triples: four-query groups alternate uniform/reference keys; each group cycles 1/7/30/90-day intervals",
+  "warmups": 1,
+  "repetitions": 5,
+  "service_includes_query_preparation": true,
+  "threads": 1,
+  "workers": 1,
+  "block_rows": {
+    "BF": 128,
+    "Generic": 128
+  },
+  "supervisor_cpu": 19,
+  "supervisor_blas_threads": 1,
+  "start_epoch": 1795807560.7247005,
+  "global_deadline_epoch": 1795847389.9161437,
+  "node_deadline_epoch": 1795814760.7247005,
+  "max_cell_seconds": 5400,
+  "ordinary_cell_seconds": 240,
+  "validation_reserve_seconds": 90,
+  "q128_canary": "all six cells, same-input and complete-output comparisons, and direct/full contrast checks must pass before q512/q2048",
+  "process_rss": "Linux ru_maxrss bytes; process and cumulative service highwater explicitly separated; no script-level hard RSS cap",
+  "grouped_selected_keys": "the eight keys in the original public128 workload",
+  "calibration": "unchanged HashTime8 epsilon0.5 sufficient-zCDP, public execution benchmark only"
+}

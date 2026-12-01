@@ -1,0 +1,1561 @@
+{
+  "status": "PUBLIC_DESIGN_FROZEN",
+  "records": [
+    {
+      "id": "graph_Identity",
+      "reference": "graph",
+      "kind": "Identity",
+      "epsilon": 0.5,
+      "delta": 1e-06,
+      "rho": 0.0044438441590970625,
+      "calibration": "sufficient_zCDP",
+      "map_seed": 101,
+      "levels": 1,
+      "rho_layers": [
+        0.0044438441590970625
+      ],
+      "Vbar_shape": [
+        733,
+        733
+      ],
+      "Vbar_sha256": "7a6b76ac2b72c3cbb81239ad5c4c841cd3af325815d4cc74571d7e973378f333",
+      "N": 1048576,
+      "T": 733,
+      "beta": 0.0,
+      "fine_p_sha256": "b3ccb607e635c378269e9bea6a61988f67b1a1df2d818ea22c5a9cb25a77507d",
+      "fine_w_sha256": "2babc1665f51a7ea3d83c3a8694a476b0977fbb335251d0a921dc9212fe70a75",
+      "J": {
+        "public128": 0.030636945175213877,
+        "uniform512": 0.3995308199563894,
+        "mixture512": 32.43106983369673
+      },
+      "numeric_negative": false,
+      "compact_encoding": {
+        "scheme": "exact_binary64_pair_dictionary",
+        "distinct_pairs": 476,
+        "index_dtype": "uint16",
+        "group_dtype": "uint8",
+        "replaced_array_payload_bytes": 41943040,
+        "replacement_array_payload_bytes": 3153352,
+        "public_prepare_seconds": 0.5372044802643359
+      },
+      "service": {
+        "status": "MEASURED_COMPACT_SERVICE",
+        "state": "public_zero",
+        "candidate_id": "graph_Identity",
+        "private_counts_read": false,
+        "dense_public_primitives_expanded": false,
+        "q": 128,
+        "contrasts": 8,
+        "all_outputs_retained_through_serialization": true,
+        "cold_load_seconds": 0.018285066820681095,
+        "instrumented_service_seconds": 0.597913749050349,
+        "inventory": {
+          "array_payload_bytes": 6905592,
+          "python_metadata_bytes": 7679,
+          "foreign_backing_types": []
+        },
+        "represented_live_bytes": 6913271,
+        "traced_current_bytes": 7234289,
+        "scoped_traced_peak_bytes": 7518049,
+        "native_reserve_bytes": 262144,
+        "native_reserve_basis": "Common 256KiB allowance for untracked native allocator/control scratch; a declared convention, not an allocator upper bound.",
+        "charged_peak_bytes": 7780193,
+        "budget_bytes": 16777216,
+        "budget_status": "PASS",
+        "rss_after_imports_bytes": 37449728,
+        "rss_end_bytes": 45989888,
+        "process_peak_rss_bytes": 200232960,
+        "budget_metric": "max(reachable_array_plus_metadata,scoped_trace_peak)+native_R",
+        "budget_is_process_rss": false,
+        "native_allocator_bound_proved": false,
+        "trace_scope": "bundle/query loading, validation, answers, full_cov, contrasts, serialization",
+        "contrast_fullcov_max_abs_error": 2.82118644197349e-37,
+        "bundle_sha256": "5ad1e33fde2721204e7d23d2dc6a79ea66055ced49bc0304a4fb86c5e3f3fd82",
+        "bf_sha256": "c600b52b8832d5d3d0b6b4406a416761f436fcbfdf5412d5036e93123135860e",
+        "driver_sha256": "7d79f5ff2f1f96a854a853fcff0d3f62b78df42081b385b1c2fb2ab7eddb0c03",
+        "outputs_sha256": "e4b5e7165b5cef8e175c6c6bd9d65d5cabd5e3e5fc5ace06e1cfe358f54da3ae"
+      },
+      "public_prepare_seconds": 7.728916650172323,
+      "U_orthogonality_max_abs": 2.220446049250313e-16,
+      "variance_block_full_max_abs": 0.0,
+      "public_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/graph_Identity_public.npz",
+      "public_bundle_sha256": "5ad1e33fde2721204e7d23d2dc6a79ea66055ced49bc0304a4fb86c5e3f3fd82",
+      "planning_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/graph_Identity_planning.npz",
+      "planning_bundle_sha256": "6b2cd1df108fb2069495308521bc18d0a5bebe4c1c23e6b87a1edb9a6dcc597a"
+    },
+    {
+      "id": "graph_ExactTime",
+      "reference": "graph",
+      "kind": "ExactTime",
+      "epsilon": 0.5,
+      "delta": 1e-06,
+      "rho": 0.0044438441590970625,
+      "calibration": "sufficient_zCDP",
+      "map_seed": 101,
+      "levels": 10,
+      "rho_layers": [
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623
+      ],
+      "representation": "three identical repetitions coalesced exactly",
+      "Vbar_shape": [
+        1468,
+        733
+      ],
+      "Vbar_sha256": "9ae577618f9952c5203177ba7288d96be57c4979aad28bf0d2adcf5b6b71c1de",
+      "N": 1048576,
+      "T": 733,
+      "beta": 0.0,
+      "fine_p_sha256": "b3ccb607e635c378269e9bea6a61988f67b1a1df2d818ea22c5a9cb25a77507d",
+      "fine_w_sha256": "2babc1665f51a7ea3d83c3a8694a476b0977fbb335251d0a921dc9212fe70a75",
+      "J": {
+        "public128": 0.03056810782889156,
+        "uniform512": 0.3995308199563829,
+        "mixture512": 32.43106983357256
+      },
+      "numeric_negative": false,
+      "compact_encoding": {
+        "scheme": "exact_binary64_pair_dictionary",
+        "distinct_pairs": 476,
+        "index_dtype": "uint16",
+        "group_dtype": "uint8",
+        "replaced_array_payload_bytes": 41943040,
+        "replacement_array_payload_bytes": 3153352,
+        "public_prepare_seconds": 0.541026147082448
+      },
+      "service": {
+        "status": "MEASURED_COMPACT_SERVICE",
+        "state": "public_zero",
+        "candidate_id": "graph_ExactTime",
+        "private_counts_read": false,
+        "dense_public_primitives_expanded": false,
+        "q": 128,
+        "contrasts": 8,
+        "all_outputs_retained_through_serialization": true,
+        "cold_load_seconds": 0.018798430915921926,
+        "instrumented_service_seconds": 0.5965229878202081,
+        "inventory": {
+          "array_payload_bytes": 6905592,
+          "python_metadata_bytes": 7679,
+          "foreign_backing_types": []
+        },
+        "represented_live_bytes": 6913271,
+        "traced_current_bytes": 7234339,
+        "scoped_traced_peak_bytes": 7518005,
+        "native_reserve_bytes": 262144,
+        "native_reserve_basis": "Common 256KiB allowance for untracked native allocator/control scratch; a declared convention, not an allocator upper bound.",
+        "charged_peak_bytes": 7780149,
+        "budget_bytes": 16777216,
+        "budget_status": "PASS",
+        "rss_after_imports_bytes": 37400576,
+        "rss_end_bytes": 45940736,
+        "process_peak_rss_bytes": 210776064,
+        "budget_metric": "max(reachable_array_plus_metadata,scoped_trace_peak)+native_R",
+        "budget_is_process_rss": false,
+        "native_allocator_bound_proved": false,
+        "trace_scope": "bundle/query loading, validation, answers, full_cov, contrasts, serialization",
+        "contrast_fullcov_max_abs_error": 1.128474576789396e-35,
+        "bundle_sha256": "1fdf31a2ad42c9dbdf6b1bf939854568e47eaebf0f6b7764c36f93118209ad68",
+        "bf_sha256": "c600b52b8832d5d3d0b6b4406a416761f436fcbfdf5412d5036e93123135860e",
+        "driver_sha256": "7d79f5ff2f1f96a854a853fcff0d3f62b78df42081b385b1c2fb2ab7eddb0c03",
+        "outputs_sha256": "d42e2302b5e30647ead1e6f6f6d883f5eb967e85744319d7468d13d1c624b0ba"
+      },
+      "public_prepare_seconds": 8.344947049859911,
+      "U_orthogonality_max_abs": 4.293593068973103e-15,
+      "variance_block_full_max_abs": 0.0,
+      "public_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/graph_ExactTime_public.npz",
+      "public_bundle_sha256": "1fdf31a2ad42c9dbdf6b1bf939854568e47eaebf0f6b7764c36f93118209ad68",
+      "planning_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/graph_ExactTime_planning.npz",
+      "planning_bundle_sha256": "5a2a80be66e54f8b7fd6da38fb8cec0e7809edcbe8174276b807b2f5f4772d99"
+    },
+    {
+      "id": "graph_HashTime8",
+      "reference": "graph",
+      "kind": "HashTime8",
+      "epsilon": 0.5,
+      "delta": 1e-06,
+      "rho": 0.0044438441590970625,
+      "calibration": "sufficient_zCDP",
+      "map_seed": 101,
+      "levels": 10,
+      "repeats": 3,
+      "width": 8,
+      "rho_layers": [
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623
+      ],
+      "seeds": [
+        [
+          [
+            8702551328111905721,
+            3315073908380114413,
+            7238552291136179559,
+            5453578679647195675
+          ],
+          [
+            2714701820991447698,
+            8510642293840736279,
+            8018168259944085586,
+            3358584178592312612
+          ],
+          [
+            8975971819000438548,
+            2070871433695943442,
+            7429388064050310107,
+            6280159259595539814
+          ]
+        ],
+        [
+          [
+            4344766439139356902,
+            284130315662336434,
+            8253056724941770745,
+            5290826179582703611
+          ],
+          [
+            3599958269391825044,
+            3271336713906511708,
+            6013389716474875587,
+            3200772267566321601
+          ],
+          [
+            4681598331292370621,
+            3421277987849359891,
+            509156459451276547,
+            2309617216092124559
+          ]
+        ],
+        [
+          [
+            7756514970634751963,
+            7546142549684671765,
+            6154990675826108984,
+            4340404428624917327
+          ],
+          [
+            8945236574211083868,
+            7750037541921960215,
+            2260348369269037260,
+            5234697953852250871
+          ],
+          [
+            8817094002639326411,
+            7246043076935197468,
+            3406655041883605136,
+            4334280799899661901
+          ]
+        ],
+        [
+          [
+            4776109478712303180,
+            8318498381421177419,
+            6588213561466486045,
+            3672174190545038677
+          ],
+          [
+            4261579264405519584,
+            851407684043316094,
+            4538221470957470786,
+            2112358466240399188
+          ],
+          [
+            858991342378421146,
+            841880070720408052,
+            1990638508244089314,
+            6448302804735039697
+          ]
+        ],
+        [
+          [
+            1652673546208464992,
+            5242446222010203976,
+            5558179774717141841,
+            8912225517640548475
+          ],
+          [
+            4226147666495118094,
+            7143753543775193939,
+            321843301395825326,
+            5945446661520125158
+          ],
+          [
+            9041702314931559860,
+            437029145803270962,
+            8371591981508451880,
+            1436801813864103112
+          ]
+        ],
+        [
+          [
+            6228070050419445471,
+            233147672001797995,
+            566920017883589751,
+            1242357372150169885
+          ],
+          [
+            8313236969445436722,
+            7220875945287812835,
+            6103920103646552977,
+            5990182076443602886
+          ],
+          [
+            2709466497684992399,
+            4870911537476415991,
+            4444452769583471875,
+            8772486068435276645
+          ]
+        ],
+        [
+          [
+            4189293372782875581,
+            6889153081258371128,
+            3307990921484583811,
+            8535538614598387860
+          ],
+          [
+            7861747029448710646,
+            9148531046196003829,
+            2094098632104236820,
+            8027885862994397090
+          ],
+          [
+            4399459532443106073,
+            4698220748193666569,
+            4997205417920016652,
+            847078330029625171
+          ]
+        ],
+        [
+          [
+            8126508012980339132,
+            5574560239800782976,
+            971281185746046178,
+            6816598506088989470
+          ],
+          [
+            1046253965276662888,
+            3516394495131393754,
+            6175293346998987485,
+            4291287683951504346
+          ],
+          [
+            599238442980433181,
+            5739353463055756245,
+            3382467244843925425,
+            3517230942516116343
+          ]
+        ],
+        [
+          [
+            1502963745901652481,
+            1696291524009896325,
+            9159629357644407842,
+            5575025171612841916
+          ],
+          [
+            5418037800458381004,
+            7203230893437275595,
+            3537521458087736855,
+            1421876853599684281
+          ],
+          [
+            5600117468677220461,
+            3733942256472587764,
+            3721223458010031737,
+            810097844377518480
+          ]
+        ],
+        [
+          [
+            3882164324434398482,
+            479026121126911902,
+            8319084250297020116,
+            3457380347108434063
+          ],
+          [
+            6597643849806364133,
+            5426385175811790188,
+            4059615391250090888,
+            3121662244988125297
+          ],
+          [
+            294603177020786427,
+            6037557737151457245,
+            917306581527835189,
+            2165667041820728570
+          ]
+        ]
+      ],
+      "Vbar_shape": [
+        240,
+        733
+      ],
+      "Vbar_sha256": "3432d9925b896edc0ffc49e940a42c6393bb51c287368e94ff03d0442e7b5718",
+      "N": 1048576,
+      "T": 733,
+      "beta": 0.0,
+      "fine_p_sha256": "b3ccb607e635c378269e9bea6a61988f67b1a1df2d818ea22c5a9cb25a77507d",
+      "fine_w_sha256": "2babc1665f51a7ea3d83c3a8694a476b0977fbb335251d0a921dc9212fe70a75",
+      "J": {
+        "public128": 0.03056996605289316,
+        "uniform512": 0.39953081995638223,
+        "mixture512": 32.43106983357248
+      },
+      "numeric_negative": false,
+      "compact_encoding": {
+        "scheme": "exact_binary64_pair_dictionary",
+        "distinct_pairs": 476,
+        "index_dtype": "uint16",
+        "group_dtype": "uint8",
+        "replaced_array_payload_bytes": 41943040,
+        "replacement_array_payload_bytes": 3153352,
+        "public_prepare_seconds": 0.6943234051577747
+      },
+      "service": {
+        "status": "MEASURED_COMPACT_SERVICE",
+        "state": "public_zero",
+        "candidate_id": "graph_HashTime8",
+        "private_counts_read": false,
+        "dense_public_primitives_expanded": false,
+        "q": 128,
+        "contrasts": 8,
+        "all_outputs_retained_through_serialization": true,
+        "cold_load_seconds": 0.014556161593645811,
+        "instrumented_service_seconds": 0.24080942198634148,
+        "inventory": {
+          "array_payload_bytes": 4752168,
+          "python_metadata_bytes": 7679,
+          "foreign_backing_types": []
+        },
+        "represented_live_bytes": 4759847,
+        "traced_current_bytes": 5080928,
+        "scoped_traced_peak_bytes": 5418879,
+        "native_reserve_bytes": 262144,
+        "native_reserve_basis": "Common 256KiB allowance for untracked native allocator/control scratch; a declared convention, not an allocator upper bound.",
+        "charged_peak_bytes": 5681023,
+        "budget_bytes": 16777216,
+        "budget_status": "PASS",
+        "rss_after_imports_bytes": 37511168,
+        "rss_end_bytes": 43982848,
+        "process_peak_rss_bytes": 210776064,
+        "budget_metric": "max(reachable_array_plus_metadata,scoped_trace_peak)+native_R",
+        "budget_is_process_rss": false,
+        "native_allocator_bound_proved": false,
+        "trace_scope": "bundle/query loading, validation, answers, full_cov, contrasts, serialization",
+        "contrast_fullcov_max_abs_error": 3.009265538105056e-36,
+        "bundle_sha256": "eb66a4ad4263d71b9dc9d227051c43580c9caca94ee6dd384578160219e9f45b",
+        "bf_sha256": "c600b52b8832d5d3d0b6b4406a416761f436fcbfdf5412d5036e93123135860e",
+        "driver_sha256": "7d79f5ff2f1f96a854a853fcff0d3f62b78df42081b385b1c2fb2ab7eddb0c03",
+        "outputs_sha256": "911987eb082eff4b1cbd76b2dfa579033cdcfe801679f6c50caa22e0f298f4f2"
+      },
+      "public_prepare_seconds": 4.862980806734413,
+      "U_orthogonality_max_abs": 1.887379141862766e-15,
+      "variance_block_full_max_abs": 0.0,
+      "public_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/graph_HashTime8_public.npz",
+      "public_bundle_sha256": "eb66a4ad4263d71b9dc9d227051c43580c9caca94ee6dd384578160219e9f45b",
+      "planning_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/graph_HashTime8_planning.npz",
+      "planning_bundle_sha256": "574ef38d6163cf6fbfca425d2c5da4182b37bef6407cbc072bb20260e85c26ef"
+    },
+    {
+      "id": "graph_HashTime64",
+      "reference": "graph",
+      "kind": "HashTime64",
+      "epsilon": 0.5,
+      "delta": 1e-06,
+      "rho": 0.0044438441590970625,
+      "calibration": "sufficient_zCDP",
+      "map_seed": 101,
+      "levels": 10,
+      "repeats": 3,
+      "width": 64,
+      "rho_layers": [
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623
+      ],
+      "seeds": [
+        [
+          [
+            8702551328111905721,
+            3315073908380114413,
+            7238552291136179559,
+            5453578679647195675
+          ],
+          [
+            2714701820991447698,
+            8510642293840736279,
+            8018168259944085586,
+            3358584178592312612
+          ],
+          [
+            8975971819000438548,
+            2070871433695943442,
+            7429388064050310107,
+            6280159259595539814
+          ]
+        ],
+        [
+          [
+            4344766439139356902,
+            284130315662336434,
+            8253056724941770745,
+            5290826179582703611
+          ],
+          [
+            3599958269391825044,
+            3271336713906511708,
+            6013389716474875587,
+            3200772267566321601
+          ],
+          [
+            4681598331292370621,
+            3421277987849359891,
+            509156459451276547,
+            2309617216092124559
+          ]
+        ],
+        [
+          [
+            7756514970634751963,
+            7546142549684671765,
+            6154990675826108984,
+            4340404428624917327
+          ],
+          [
+            8945236574211083868,
+            7750037541921960215,
+            2260348369269037260,
+            5234697953852250871
+          ],
+          [
+            8817094002639326411,
+            7246043076935197468,
+            3406655041883605136,
+            4334280799899661901
+          ]
+        ],
+        [
+          [
+            4776109478712303180,
+            8318498381421177419,
+            6588213561466486045,
+            3672174190545038677
+          ],
+          [
+            4261579264405519584,
+            851407684043316094,
+            4538221470957470786,
+            2112358466240399188
+          ],
+          [
+            858991342378421146,
+            841880070720408052,
+            1990638508244089314,
+            6448302804735039697
+          ]
+        ],
+        [
+          [
+            1652673546208464992,
+            5242446222010203976,
+            5558179774717141841,
+            8912225517640548475
+          ],
+          [
+            4226147666495118094,
+            7143753543775193939,
+            321843301395825326,
+            5945446661520125158
+          ],
+          [
+            9041702314931559860,
+            437029145803270962,
+            8371591981508451880,
+            1436801813864103112
+          ]
+        ],
+        [
+          [
+            6228070050419445471,
+            233147672001797995,
+            566920017883589751,
+            1242357372150169885
+          ],
+          [
+            8313236969445436722,
+            7220875945287812835,
+            6103920103646552977,
+            5990182076443602886
+          ],
+          [
+            2709466497684992399,
+            4870911537476415991,
+            4444452769583471875,
+            8772486068435276645
+          ]
+        ],
+        [
+          [
+            4189293372782875581,
+            6889153081258371128,
+            3307990921484583811,
+            8535538614598387860
+          ],
+          [
+            7861747029448710646,
+            9148531046196003829,
+            2094098632104236820,
+            8027885862994397090
+          ],
+          [
+            4399459532443106073,
+            4698220748193666569,
+            4997205417920016652,
+            847078330029625171
+          ]
+        ],
+        [
+          [
+            8126508012980339132,
+            5574560239800782976,
+            971281185746046178,
+            6816598506088989470
+          ],
+          [
+            1046253965276662888,
+            3516394495131393754,
+            6175293346998987485,
+            4291287683951504346
+          ],
+          [
+            599238442980433181,
+            5739353463055756245,
+            3382467244843925425,
+            3517230942516116343
+          ]
+        ],
+        [
+          [
+            1502963745901652481,
+            1696291524009896325,
+            9159629357644407842,
+            5575025171612841916
+          ],
+          [
+            5418037800458381004,
+            7203230893437275595,
+            3537521458087736855,
+            1421876853599684281
+          ],
+          [
+            5600117468677220461,
+            3733942256472587764,
+            3721223458010031737,
+            810097844377518480
+          ]
+        ],
+        [
+          [
+            3882164324434398482,
+            479026121126911902,
+            8319084250297020116,
+            3457380347108434063
+          ],
+          [
+            6597643849806364133,
+            5426385175811790188,
+            4059615391250090888,
+            3121662244988125297
+          ],
+          [
+            294603177020786427,
+            6037557737151457245,
+            917306581527835189,
+            2165667041820728570
+          ]
+        ]
+      ],
+      "Vbar_shape": [
+        1920,
+        733
+      ],
+      "Vbar_sha256": "1a58c36570d7546afef550536b8606b953d101892adb94a5c568d0b561b73651",
+      "N": 1048576,
+      "T": 733,
+      "beta": 0.0,
+      "fine_p_sha256": "b3ccb607e635c378269e9bea6a61988f67b1a1df2d818ea22c5a9cb25a77507d",
+      "fine_w_sha256": "2babc1665f51a7ea3d83c3a8694a476b0977fbb335251d0a921dc9212fe70a75",
+      "J": {
+        "public128": 0.03056818607590039,
+        "uniform512": 0.39953081995638307,
+        "mixture512": 32.43106983357293
+      },
+      "numeric_negative": false,
+      "compact_encoding": {
+        "scheme": "exact_binary64_pair_dictionary",
+        "distinct_pairs": 476,
+        "index_dtype": "uint16",
+        "group_dtype": "uint8",
+        "replaced_array_payload_bytes": 41943040,
+        "replacement_array_payload_bytes": 3153352,
+        "public_prepare_seconds": 0.5395241118967533
+      },
+      "service": {
+        "status": "MEASURED_COMPACT_SERVICE",
+        "state": "public_zero",
+        "candidate_id": "graph_HashTime64",
+        "private_counts_read": false,
+        "dense_public_primitives_expanded": false,
+        "q": 128,
+        "contrasts": 8,
+        "all_outputs_retained_through_serialization": true,
+        "cold_load_seconds": 0.01795559423044324,
+        "instrumented_service_seconds": 0.6051779920235276,
+        "inventory": {
+          "array_payload_bytes": 6905592,
+          "python_metadata_bytes": 7679,
+          "foreign_backing_types": []
+        },
+        "represented_live_bytes": 6913271,
+        "traced_current_bytes": 7234430,
+        "scoped_traced_peak_bytes": 7518059,
+        "native_reserve_bytes": 262144,
+        "native_reserve_basis": "Common 256KiB allowance for untracked native allocator/control scratch; a declared convention, not an allocator upper bound.",
+        "charged_peak_bytes": 7780203,
+        "budget_bytes": 16777216,
+        "budget_status": "PASS",
+        "rss_after_imports_bytes": 37437440,
+        "rss_end_bytes": 46006272,
+        "process_peak_rss_bytes": 214634496,
+        "budget_metric": "max(reachable_array_plus_metadata,scoped_trace_peak)+native_R",
+        "budget_is_process_rss": false,
+        "native_allocator_bound_proved": false,
+        "trace_scope": "bundle/query loading, validation, answers, full_cov, contrasts, serialization",
+        "contrast_fullcov_max_abs_error": 2.0312542382209128e-35,
+        "bundle_sha256": "9bde5762b2e71483344bb6cdfcb8e3fa4525eac30f1a23d6bffe4babad7299db",
+        "bf_sha256": "c600b52b8832d5d3d0b6b4406a416761f436fcbfdf5412d5036e93123135860e",
+        "driver_sha256": "7d79f5ff2f1f96a854a853fcff0d3f62b78df42081b385b1c2fb2ab7eddb0c03",
+        "outputs_sha256": "6465e2eae7317e77c2b517dfad1534fc1b8db8c679a3759647dd195922858811"
+      },
+      "public_prepare_seconds": 8.421961285173893,
+      "U_orthogonality_max_abs": 2.3574587106663797e-15,
+      "variance_block_full_max_abs": 0.0,
+      "public_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/graph_HashTime64_public.npz",
+      "public_bundle_sha256": "9bde5762b2e71483344bb6cdfcb8e3fa4525eac30f1a23d6bffe4babad7299db",
+      "planning_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/graph_HashTime64_planning.npz",
+      "planning_bundle_sha256": "9832c301a58b6c067aff6552e8d4feb347a4e2d300d7388fe1bc681d2678a7ef"
+    },
+    {
+      "id": "uniform_Identity",
+      "reference": "uniform",
+      "kind": "Identity",
+      "epsilon": 0.5,
+      "delta": 1e-06,
+      "rho": 0.0044438441590970625,
+      "calibration": "sufficient_zCDP",
+      "map_seed": 101,
+      "levels": 1,
+      "rho_layers": [
+        0.0044438441590970625
+      ],
+      "Vbar_shape": [
+        733,
+        733
+      ],
+      "Vbar_sha256": "7a6b76ac2b72c3cbb81239ad5c4c841cd3af325815d4cc74571d7e973378f333",
+      "N": 1048576,
+      "T": 733,
+      "beta": 0.0,
+      "fine_p_sha256": "6b14416d5e193e8dffc36c17f9d509c43f95dbb48425f187846e7fbaa8bc7f0d",
+      "fine_w_sha256": "988167d99f739e44a10ea3c0b2ea04d1982d47280c277672b30475d7c4815544",
+      "J": {
+        "public128": 0.26356095751288633,
+        "uniform512": 0.31029696041309046,
+        "mixture512": 0.29870871093309154
+      },
+      "numeric_negative": false,
+      "compact_encoding": {
+        "scheme": "exact_binary64_pair_dictionary",
+        "distinct_pairs": 1,
+        "index_dtype": "uint8",
+        "group_dtype": "uint8",
+        "replaced_array_payload_bytes": 41943040,
+        "replacement_array_payload_bytes": 2097176,
+        "public_prepare_seconds": 0.5462004761211574
+      },
+      "service": {
+        "status": "MEASURED_COMPACT_SERVICE",
+        "state": "public_zero",
+        "candidate_id": "uniform_Identity",
+        "private_counts_read": false,
+        "dense_public_primitives_expanded": false,
+        "q": 128,
+        "contrasts": 8,
+        "all_outputs_retained_through_serialization": true,
+        "cold_load_seconds": 0.01642212923616171,
+        "instrumented_service_seconds": 0.6067114919424057,
+        "inventory": {
+          "array_payload_bytes": 5849416,
+          "python_metadata_bytes": 7650,
+          "foreign_backing_types": []
+        },
+        "represented_live_bytes": 5857066,
+        "traced_current_bytes": 6177777,
+        "scoped_traced_peak_bytes": 6461598,
+        "native_reserve_bytes": 262144,
+        "native_reserve_basis": "Common 256KiB allowance for untracked native allocator/control scratch; a declared convention, not an allocator upper bound.",
+        "charged_peak_bytes": 6723742,
+        "budget_bytes": 16777216,
+        "budget_status": "PASS",
+        "rss_after_imports_bytes": 37412864,
+        "rss_end_bytes": 44814336,
+        "process_peak_rss_bytes": 214634496,
+        "budget_metric": "max(reachable_array_plus_metadata,scoped_trace_peak)+native_R",
+        "budget_is_process_rss": false,
+        "native_allocator_bound_proved": false,
+        "trace_scope": "bundle/query loading, validation, answers, full_cov, contrasts, serialization",
+        "contrast_fullcov_max_abs_error": 4.963083675318166e-24,
+        "bundle_sha256": "45abc6a61dcaa1e843f3563c73439ca5bb18cbf69a5cc11829f59a99bd551762",
+        "bf_sha256": "c600b52b8832d5d3d0b6b4406a416761f436fcbfdf5412d5036e93123135860e",
+        "driver_sha256": "7d79f5ff2f1f96a854a853fcff0d3f62b78df42081b385b1c2fb2ab7eddb0c03",
+        "outputs_sha256": "7567d790b9f0ce4f498c8e3e5988f68dda15f9297bd365bf407e1d4efc119e1b"
+      },
+      "public_prepare_seconds": 8.300295105203986,
+      "U_orthogonality_max_abs": 2.220446049250313e-16,
+      "variance_block_full_max_abs": 0.0,
+      "public_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/uniform_Identity_public.npz",
+      "public_bundle_sha256": "45abc6a61dcaa1e843f3563c73439ca5bb18cbf69a5cc11829f59a99bd551762",
+      "planning_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/uniform_Identity_planning.npz",
+      "planning_bundle_sha256": "3088202ebe5bfbe78f0ad00176fcace83463b2ad6c53e891ffeb5246783f2a65"
+    },
+    {
+      "id": "uniform_ExactTime",
+      "reference": "uniform",
+      "kind": "ExactTime",
+      "epsilon": 0.5,
+      "delta": 1e-06,
+      "rho": 0.0044438441590970625,
+      "calibration": "sufficient_zCDP",
+      "map_seed": 101,
+      "levels": 10,
+      "rho_layers": [
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623
+      ],
+      "representation": "three identical repetitions coalesced exactly",
+      "Vbar_shape": [
+        1468,
+        733
+      ],
+      "Vbar_sha256": "9ae577618f9952c5203177ba7288d96be57c4979aad28bf0d2adcf5b6b71c1de",
+      "N": 1048576,
+      "T": 733,
+      "beta": 0.0,
+      "fine_p_sha256": "6b14416d5e193e8dffc36c17f9d509c43f95dbb48425f187846e7fbaa8bc7f0d",
+      "fine_w_sha256": "988167d99f739e44a10ea3c0b2ea04d1982d47280c277672b30475d7c4815544",
+      "J": {
+        "public128": 0.2622561497031366,
+        "uniform512": 0.31029696041304117,
+        "mixture512": 0.29870871093304824
+      },
+      "numeric_negative": false,
+      "compact_encoding": {
+        "scheme": "exact_binary64_pair_dictionary",
+        "distinct_pairs": 1,
+        "index_dtype": "uint8",
+        "group_dtype": "uint8",
+        "replaced_array_payload_bytes": 41943040,
+        "replacement_array_payload_bytes": 2097176,
+        "public_prepare_seconds": 0.5394515041261911
+      },
+      "service": {
+        "status": "MEASURED_COMPACT_SERVICE",
+        "state": "public_zero",
+        "candidate_id": "uniform_ExactTime",
+        "private_counts_read": false,
+        "dense_public_primitives_expanded": false,
+        "q": 128,
+        "contrasts": 8,
+        "all_outputs_retained_through_serialization": true,
+        "cold_load_seconds": 0.016409825067967176,
+        "instrumented_service_seconds": 0.58749472303316,
+        "inventory": {
+          "array_payload_bytes": 5849416,
+          "python_metadata_bytes": 7650,
+          "foreign_backing_types": []
+        },
+        "represented_live_bytes": 5857066,
+        "traced_current_bytes": 6177640,
+        "scoped_traced_peak_bytes": 6461558,
+        "native_reserve_bytes": 262144,
+        "native_reserve_basis": "Common 256KiB allowance for untracked native allocator/control scratch; a declared convention, not an allocator upper bound.",
+        "charged_peak_bytes": 6723702,
+        "budget_bytes": 16777216,
+        "budget_status": "PASS",
+        "rss_after_imports_bytes": 37437440,
+        "rss_end_bytes": 44838912,
+        "process_peak_rss_bytes": 215236608,
+        "budget_metric": "max(reachable_array_plus_metadata,scoped_trace_peak)+native_R",
+        "budget_is_process_rss": false,
+        "native_allocator_bound_proved": false,
+        "trace_scope": "bundle/query loading, validation, answers, full_cov, contrasts, serialization",
+        "contrast_fullcov_max_abs_error": 2.6469779601696886e-22,
+        "bundle_sha256": "17c62bcbf4e46d7705d188bde741756ea5a00a65968c13fa28457ca161366d5a",
+        "bf_sha256": "c600b52b8832d5d3d0b6b4406a416761f436fcbfdf5412d5036e93123135860e",
+        "driver_sha256": "7d79f5ff2f1f96a854a853fcff0d3f62b78df42081b385b1c2fb2ab7eddb0c03",
+        "outputs_sha256": "3b85d4dd4e878326c5e95b9138224a9888f59efea94354c0f8a37d00b6f1aa0e"
+      },
+      "public_prepare_seconds": 8.520926609635353,
+      "U_orthogonality_max_abs": 4.293593068973103e-15,
+      "variance_block_full_max_abs": 0.0,
+      "public_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/uniform_ExactTime_public.npz",
+      "public_bundle_sha256": "17c62bcbf4e46d7705d188bde741756ea5a00a65968c13fa28457ca161366d5a",
+      "planning_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/uniform_ExactTime_planning.npz",
+      "planning_bundle_sha256": "085eb1848e83cdd84eed0b78c580354450310b6297914f81c97b7d9af64bd081"
+    },
+    {
+      "id": "uniform_HashTime8",
+      "reference": "uniform",
+      "kind": "HashTime8",
+      "epsilon": 0.5,
+      "delta": 1e-06,
+      "rho": 0.0044438441590970625,
+      "calibration": "sufficient_zCDP",
+      "map_seed": 101,
+      "levels": 10,
+      "repeats": 3,
+      "width": 8,
+      "rho_layers": [
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623
+      ],
+      "seeds": [
+        [
+          [
+            8702551328111905721,
+            3315073908380114413,
+            7238552291136179559,
+            5453578679647195675
+          ],
+          [
+            2714701820991447698,
+            8510642293840736279,
+            8018168259944085586,
+            3358584178592312612
+          ],
+          [
+            8975971819000438548,
+            2070871433695943442,
+            7429388064050310107,
+            6280159259595539814
+          ]
+        ],
+        [
+          [
+            4344766439139356902,
+            284130315662336434,
+            8253056724941770745,
+            5290826179582703611
+          ],
+          [
+            3599958269391825044,
+            3271336713906511708,
+            6013389716474875587,
+            3200772267566321601
+          ],
+          [
+            4681598331292370621,
+            3421277987849359891,
+            509156459451276547,
+            2309617216092124559
+          ]
+        ],
+        [
+          [
+            7756514970634751963,
+            7546142549684671765,
+            6154990675826108984,
+            4340404428624917327
+          ],
+          [
+            8945236574211083868,
+            7750037541921960215,
+            2260348369269037260,
+            5234697953852250871
+          ],
+          [
+            8817094002639326411,
+            7246043076935197468,
+            3406655041883605136,
+            4334280799899661901
+          ]
+        ],
+        [
+          [
+            4776109478712303180,
+            8318498381421177419,
+            6588213561466486045,
+            3672174190545038677
+          ],
+          [
+            4261579264405519584,
+            851407684043316094,
+            4538221470957470786,
+            2112358466240399188
+          ],
+          [
+            858991342378421146,
+            841880070720408052,
+            1990638508244089314,
+            6448302804735039697
+          ]
+        ],
+        [
+          [
+            1652673546208464992,
+            5242446222010203976,
+            5558179774717141841,
+            8912225517640548475
+          ],
+          [
+            4226147666495118094,
+            7143753543775193939,
+            321843301395825326,
+            5945446661520125158
+          ],
+          [
+            9041702314931559860,
+            437029145803270962,
+            8371591981508451880,
+            1436801813864103112
+          ]
+        ],
+        [
+          [
+            6228070050419445471,
+            233147672001797995,
+            566920017883589751,
+            1242357372150169885
+          ],
+          [
+            8313236969445436722,
+            7220875945287812835,
+            6103920103646552977,
+            5990182076443602886
+          ],
+          [
+            2709466497684992399,
+            4870911537476415991,
+            4444452769583471875,
+            8772486068435276645
+          ]
+        ],
+        [
+          [
+            4189293372782875581,
+            6889153081258371128,
+            3307990921484583811,
+            8535538614598387860
+          ],
+          [
+            7861747029448710646,
+            9148531046196003829,
+            2094098632104236820,
+            8027885862994397090
+          ],
+          [
+            4399459532443106073,
+            4698220748193666569,
+            4997205417920016652,
+            847078330029625171
+          ]
+        ],
+        [
+          [
+            8126508012980339132,
+            5574560239800782976,
+            971281185746046178,
+            6816598506088989470
+          ],
+          [
+            1046253965276662888,
+            3516394495131393754,
+            6175293346998987485,
+            4291287683951504346
+          ],
+          [
+            599238442980433181,
+            5739353463055756245,
+            3382467244843925425,
+            3517230942516116343
+          ]
+        ],
+        [
+          [
+            1502963745901652481,
+            1696291524009896325,
+            9159629357644407842,
+            5575025171612841916
+          ],
+          [
+            5418037800458381004,
+            7203230893437275595,
+            3537521458087736855,
+            1421876853599684281
+          ],
+          [
+            5600117468677220461,
+            3733942256472587764,
+            3721223458010031737,
+            810097844377518480
+          ]
+        ],
+        [
+          [
+            3882164324434398482,
+            479026121126911902,
+            8319084250297020116,
+            3457380347108434063
+          ],
+          [
+            6597643849806364133,
+            5426385175811790188,
+            4059615391250090888,
+            3121662244988125297
+          ],
+          [
+            294603177020786427,
+            6037557737151457245,
+            917306581527835189,
+            2165667041820728570
+          ]
+        ]
+      ],
+      "Vbar_shape": [
+        240,
+        733
+      ],
+      "Vbar_sha256": "3432d9925b896edc0ffc49e940a42c6393bb51c287368e94ff03d0442e7b5718",
+      "N": 1048576,
+      "T": 733,
+      "beta": 0.0,
+      "fine_p_sha256": "6b14416d5e193e8dffc36c17f9d509c43f95dbb48425f187846e7fbaa8bc7f0d",
+      "fine_w_sha256": "988167d99f739e44a10ea3c0b2ea04d1982d47280c277672b30475d7c4815544",
+      "J": {
+        "public128": 0.26225198607007766,
+        "uniform512": 0.31029696041304033,
+        "mixture512": 0.2987087109330475
+      },
+      "numeric_negative": false,
+      "compact_encoding": {
+        "scheme": "exact_binary64_pair_dictionary",
+        "distinct_pairs": 1,
+        "index_dtype": "uint8",
+        "group_dtype": "uint8",
+        "replaced_array_payload_bytes": 41943040,
+        "replacement_array_payload_bytes": 2097176,
+        "public_prepare_seconds": 0.531202747952193
+      },
+      "service": {
+        "status": "MEASURED_COMPACT_SERVICE",
+        "state": "public_zero",
+        "candidate_id": "uniform_HashTime8",
+        "private_counts_read": false,
+        "dense_public_primitives_expanded": false,
+        "q": 128,
+        "contrasts": 8,
+        "all_outputs_retained_through_serialization": true,
+        "cold_load_seconds": 0.013124126009643078,
+        "instrumented_service_seconds": 0.23540863674134016,
+        "inventory": {
+          "array_payload_bytes": 3695992,
+          "python_metadata_bytes": 7650,
+          "foreign_backing_types": []
+        },
+        "represented_live_bytes": 3703642,
+        "traced_current_bytes": 4024277,
+        "scoped_traced_peak_bytes": 4362383,
+        "native_reserve_bytes": 262144,
+        "native_reserve_basis": "Common 256KiB allowance for untracked native allocator/control scratch; a declared convention, not an allocator upper bound.",
+        "charged_peak_bytes": 4624527,
+        "budget_bytes": 16777216,
+        "budget_status": "PASS",
+        "rss_after_imports_bytes": 37498880,
+        "rss_end_bytes": 42807296,
+        "process_peak_rss_bytes": 215236608,
+        "budget_metric": "max(reachable_array_plus_metadata,scoped_trace_peak)+native_R",
+        "budget_is_process_rss": false,
+        "native_allocator_bound_proved": false,
+        "trace_scope": "bundle/query loading, validation, answers, full_cov, contrasts, serialization",
+        "contrast_fullcov_max_abs_error": 7.940933880509066e-23,
+        "bundle_sha256": "4910d1be0b6e4566cf975bcbfbce5e8d5b9d348bdc76e2aabee878561369f4e4",
+        "bf_sha256": "c600b52b8832d5d3d0b6b4406a416761f436fcbfdf5412d5036e93123135860e",
+        "driver_sha256": "7d79f5ff2f1f96a854a853fcff0d3f62b78df42081b385b1c2fb2ab7eddb0c03",
+        "outputs_sha256": "71dcd7150cd985b08d820e31b8365c6390cbc37b1c093f2a563d190d4aec235a"
+      },
+      "public_prepare_seconds": 4.428003580309451,
+      "U_orthogonality_max_abs": 1.887379141862766e-15,
+      "variance_block_full_max_abs": 0.0,
+      "public_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/uniform_HashTime8_public.npz",
+      "public_bundle_sha256": "4910d1be0b6e4566cf975bcbfbce5e8d5b9d348bdc76e2aabee878561369f4e4",
+      "planning_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/uniform_HashTime8_planning.npz",
+      "planning_bundle_sha256": "e280341b68daf0008322bc0ff35d34dab8755cbd1ac763b67da40b6f00bf0f3c"
+    },
+    {
+      "id": "uniform_HashTime64",
+      "reference": "uniform",
+      "kind": "HashTime64",
+      "epsilon": 0.5,
+      "delta": 1e-06,
+      "rho": 0.0044438441590970625,
+      "calibration": "sufficient_zCDP",
+      "map_seed": 101,
+      "levels": 10,
+      "repeats": 3,
+      "width": 64,
+      "rho_layers": [
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623,
+        0.00044438441590970623
+      ],
+      "seeds": [
+        [
+          [
+            8702551328111905721,
+            3315073908380114413,
+            7238552291136179559,
+            5453578679647195675
+          ],
+          [
+            2714701820991447698,
+            8510642293840736279,
+            8018168259944085586,
+            3358584178592312612
+          ],
+          [
+            8975971819000438548,
+            2070871433695943442,
+            7429388064050310107,
+            6280159259595539814
+          ]
+        ],
+        [
+          [
+            4344766439139356902,
+            284130315662336434,
+            8253056724941770745,
+            5290826179582703611
+          ],
+          [
+            3599958269391825044,
+            3271336713906511708,
+            6013389716474875587,
+            3200772267566321601
+          ],
+          [
+            4681598331292370621,
+            3421277987849359891,
+            509156459451276547,
+            2309617216092124559
+          ]
+        ],
+        [
+          [
+            7756514970634751963,
+            7546142549684671765,
+            6154990675826108984,
+            4340404428624917327
+          ],
+          [
+            8945236574211083868,
+            7750037541921960215,
+            2260348369269037260,
+            5234697953852250871
+          ],
+          [
+            8817094002639326411,
+            7246043076935197468,
+            3406655041883605136,
+            4334280799899661901
+          ]
+        ],
+        [
+          [
+            4776109478712303180,
+            8318498381421177419,
+            6588213561466486045,
+            3672174190545038677
+          ],
+          [
+            4261579264405519584,
+            851407684043316094,
+            4538221470957470786,
+            2112358466240399188
+          ],
+          [
+            858991342378421146,
+            841880070720408052,
+            1990638508244089314,
+            6448302804735039697
+          ]
+        ],
+        [
+          [
+            1652673546208464992,
+            5242446222010203976,
+            5558179774717141841,
+            8912225517640548475
+          ],
+          [
+            4226147666495118094,
+            7143753543775193939,
+            321843301395825326,
+            5945446661520125158
+          ],
+          [
+            9041702314931559860,
+            437029145803270962,
+            8371591981508451880,
+            1436801813864103112
+          ]
+        ],
+        [
+          [
+            6228070050419445471,
+            233147672001797995,
+            566920017883589751,
+            1242357372150169885
+          ],
+          [
+            8313236969445436722,
+            7220875945287812835,
+            6103920103646552977,
+            5990182076443602886
+          ],
+          [
+            2709466497684992399,
+            4870911537476415991,
+            4444452769583471875,
+            8772486068435276645
+          ]
+        ],
+        [
+          [
+            4189293372782875581,
+            6889153081258371128,
+            3307990921484583811,
+            8535538614598387860
+          ],
+          [
+            7861747029448710646,
+            9148531046196003829,
+            2094098632104236820,
+            8027885862994397090
+          ],
+          [
+            4399459532443106073,
+            4698220748193666569,
+            4997205417920016652,
+            847078330029625171
+          ]
+        ],
+        [
+          [
+            8126508012980339132,
+            5574560239800782976,
+            971281185746046178,
+            6816598506088989470
+          ],
+          [
+            1046253965276662888,
+            3516394495131393754,
+            6175293346998987485,
+            4291287683951504346
+          ],
+          [
+            599238442980433181,
+            5739353463055756245,
+            3382467244843925425,
+            3517230942516116343
+          ]
+        ],
+        [
+          [
+            1502963745901652481,
+            1696291524009896325,
+            9159629357644407842,
+            5575025171612841916
+          ],
+          [
+            5418037800458381004,
+            7203230893437275595,
+            3537521458087736855,
+            1421876853599684281
+          ],
+          [
+            5600117468677220461,
+            3733942256472587764,
+            3721223458010031737,
+            810097844377518480
+          ]
+        ],
+        [
+          [
+            3882164324434398482,
+            479026121126911902,
+            8319084250297020116,
+            3457380347108434063
+          ],
+          [
+            6597643849806364133,
+            5426385175811790188,
+            4059615391250090888,
+            3121662244988125297
+          ],
+          [
+            294603177020786427,
+            6037557737151457245,
+            917306581527835189,
+            2165667041820728570
+          ]
+        ]
+      ],
+      "Vbar_shape": [
+        1920,
+        733
+      ],
+      "Vbar_sha256": "1a58c36570d7546afef550536b8606b953d101892adb94a5c568d0b561b73651",
+      "N": 1048576,
+      "T": 733,
+      "beta": 0.0,
+      "fine_p_sha256": "6b14416d5e193e8dffc36c17f9d509c43f95dbb48425f187846e7fbaa8bc7f0d",
+      "fine_w_sha256": "988167d99f739e44a10ea3c0b2ea04d1982d47280c277672b30475d7c4815544",
+      "J": {
+        "public128": 0.2622680616762781,
+        "uniform512": 0.3102969604130418,
+        "mixture512": 0.29870871093304896
+      },
+      "numeric_negative": false,
+      "compact_encoding": {
+        "scheme": "exact_binary64_pair_dictionary",
+        "distinct_pairs": 1,
+        "index_dtype": "uint8",
+        "group_dtype": "uint8",
+        "replaced_array_payload_bytes": 41943040,
+        "replacement_array_payload_bytes": 2097176,
+        "public_prepare_seconds": 0.5306143499910831
+      },
+      "service": {
+        "status": "MEASURED_COMPACT_SERVICE",
+        "state": "public_zero",
+        "candidate_id": "uniform_HashTime64",
+        "private_counts_read": false,
+        "dense_public_primitives_expanded": false,
+        "q": 128,
+        "contrasts": 8,
+        "all_outputs_retained_through_serialization": true,
+        "cold_load_seconds": 0.01639637490734458,
+        "instrumented_service_seconds": 0.5762115227989852,
+        "inventory": {
+          "array_payload_bytes": 5849416,
+          "python_metadata_bytes": 7650,
+          "foreign_backing_types": []
+        },
+        "represented_live_bytes": 5857066,
+        "traced_current_bytes": 6177684,
+        "scoped_traced_peak_bytes": 6461604,
+        "native_reserve_bytes": 262144,
+        "native_reserve_basis": "Common 256KiB allowance for untracked native allocator/control scratch; a declared convention, not an allocator upper bound.",
+        "charged_peak_bytes": 6723748,
+        "budget_bytes": 16777216,
+        "budget_status": "PASS",
+        "rss_after_imports_bytes": 37498880,
+        "rss_end_bytes": 44900352,
+        "process_peak_rss_bytes": 216223744,
+        "budget_metric": "max(reachable_array_plus_metadata,scoped_trace_peak)+native_R",
+        "budget_is_process_rss": false,
+        "native_allocator_bound_proved": false,
+        "trace_scope": "bundle/query loading, validation, answers, full_cov, contrasts, serialization",
+        "contrast_fullcov_max_abs_error": 1.4558378780933287e-22,
+        "bundle_sha256": "919dae22236fb48978bc541583b47f7bcc213185d95e1e9bb7c125c6971bb42d",
+        "bf_sha256": "c600b52b8832d5d3d0b6b4406a416761f436fcbfdf5412d5036e93123135860e",
+        "driver_sha256": "7d79f5ff2f1f96a854a853fcff0d3f62b78df42081b385b1c2fb2ab7eddb0c03",
+        "outputs_sha256": "b62c3a58d6ba30efca4f0fef4622cc9512ef76a349e1c8c8686d99d586519f45"
+      },
+      "public_prepare_seconds": 8.122622808907181,
+      "U_orthogonality_max_abs": 2.3574587106663797e-15,
+      "variance_block_full_max_abs": 0.0,
+      "public_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/uniform_HashTime64_public.npz",
+      "public_bundle_sha256": "919dae22236fb48978bc541583b47f7bcc213185d95e1e9bb7c125c6971bb42d",
+      "planning_bundle": "/mnt/fy-data/association_vldb_20261127/results/gowalla_full_v71/uniform_HashTime64_planning.npz",
+      "planning_bundle_sha256": "388bf362494c28b2d6e565e1ce5b2a6f3240f6079ee027d397bdc3e2ce0117a5"
+    }
+  ],
+  "selected_by_reference": {
+    "graph": "graph_ExactTime",
+    "uniform": "uniform_HashTime8"
+  },
+  "main_budget_mib": 16,
+  "budget_sweep": {
+    "4": {
+      "graph": null,
+      "uniform": null
+    },
+    "8": {
+      "graph": "graph_ExactTime",
+      "uniform": "uniform_HashTime8"
+    },
+    "16": {
+      "graph": "graph_ExactTime",
+      "uniform": "uniform_HashTime8"
+    }
+  },
+  "selection_status": "NUMERICAL_PUBLIC_J_SELECTION; no finite-candidate certificate asserted"
+}

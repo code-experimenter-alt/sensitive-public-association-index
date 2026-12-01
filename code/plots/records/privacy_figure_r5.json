@@ -1,0 +1,10 @@
+{
+  "status": "FIGURE_CREATED",
+  "path": "/home/fuyuespark/association_vldb_20261127/work/revision_web_r2_20261128/paper/taxi_privacy_single_r5.pdf",
+  "bytes": 21880,
+  "sha256": "ecfab1f3272869c48fd30bcec9fe296207a352bfb902ff724ec4c2955f2a11a7",
+  "input_sha256": "4daedd7132c9f5125711144bd559f9553870d40220346acb263c1bf6806cefda",
+  "observations": 25,
+  "scope": "Original values unchanged; fresh vector plot removes hidden text from prior crop",
+  "bundle_sha256": "cf288fdb437e79554c1e0e441a2c2ee24adea332f2c579ddfafa99dc3114eab2"
+}

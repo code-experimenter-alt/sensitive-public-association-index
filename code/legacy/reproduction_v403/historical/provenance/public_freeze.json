@@ -1,0 +1,60 @@
+{
+  "script_sha256": "7bc9c2468f6becf6d2796a0dc7fced41908e604b15e3c03c05fec2810654bb01",
+  "numpy": "2.3.5",
+  "taxi": {
+    "train_days": [
+      0,
+      20
+    ],
+    "validation_days": [
+      20,
+      31
+    ],
+    "A0": 129405197.28385898,
+    "B0": 1499845.9820290834,
+    "D0": 117257379907.43922,
+    "beta0": 0.0010908085393243137,
+    "lambda_candidates": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "beta_candidates": [
+      0.0,
+      0.0002727021348310784,
+      0.0005454042696621568,
+      0.0010908085393243137,
+      0.0021816170786486274,
+      0.004363234157297255
+    ],
+    "selected_lambda": null,
+    "validation_selection": "PENDING"
+  },
+  "graph": {
+    "rows": 1900654,
+    "selfloops": 0,
+    "beta": 0,
+    "degree_rule": "both endpoints per row; retain duplicates; self-loops twice",
+    "smoothing": "total pseudocount=1; normalize((deg+1/N)/(sumdeg+1))"
+  },
+  "files": {
+    "data/processed/taxi_2022_counts.parquet": "19dd80fc8cb1aaf86d33fb7d6b1ada074b483cb040a1643e74860c3485be8a15",
+    "data/processed/taxi_2022_time_totals.npy": "7ff1646cf1e3072413827c87264916860b6410aa4ae4b086512b14fcbf52e786",
+    "metadata/taxi_2022_counts.json": "ba17040c6f35a6c87cbd12fcf9ae12822b9ae9999f7f09da9c0cb99016bf9264",
+    "data/processed/taxi_prior.npy": "bb0987091b6d0f1f7ba61f0322ef7eca0ba867374a5dc2a35fcd85bb5e542f63",
+    "data/processed/taxi_2022_validation_counts.parquet": "c537decfa1e114a251a52d83ed28566c184068aa5ddf43eafd5d00cd879c037e",
+    "data/processed/taxi_2022_validation_time_totals.npy": "03d9c743fdd27b548ef13a2655e2c99aa647e65837223ce8fd3966bc1bb0dc42",
+    "metadata/taxi_2022_validation_counts.json": "2bcafaf35716b7cda8cb44627e3027e3fdc6299d47aea67138735fcdf6e13b88",
+    "metadata/taxi_public128.json": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+    "metadata/taxi_uniform512.json": "03df50990655e467ac14e58e395899e3f936c8e97e53d76ae352069ceeb99c5d",
+    "metadata/taxi_mixture512.json": "862e4ecaed7586df2d456e65c178a4030dd0725a2a642b466377dc616ab35d27",
+    "data/processed/gowalla_graph_prior.npy": "39cd620f972d808d296aa306040d5f608762407dddcf327f1c285f96441965fb",
+    "data/processed/gowalla_uniform_prior.npy": "f71d9a3867d946fc04c5e9187e97badf84d29c5489bd664362bd77b61bc504f7",
+    "metadata/gowalla_public128.json": "1a77ae2215dbfc78e48f82fbb18e1323cbdb43bcede8669799cd3159fc33bd9b",
+    "metadata/gowalla_uniform512.json": "f8c193cfec7e3bc24ee6c747c132b9a28e3876058159647617c2b3edcff191da",
+    "metadata/gowalla_mixture512.json": "4cc1207d72a9ea20ffe24881724018d1e8cfd5bb3ab7f32eebe9e83e3f732489"
+  }
+}

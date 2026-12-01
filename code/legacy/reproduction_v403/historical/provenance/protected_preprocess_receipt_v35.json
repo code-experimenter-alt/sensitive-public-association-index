@@ -1,0 +1,51 @@
+{
+  "exit": 0,
+  "seconds": 9.28882098197937,
+  "clock": {
+    "start_epoch": 1795758152.024766,
+    "deadline_epoch": 1795801352.024766,
+    "start_utc": "2026-11-27T05:42:32.024766+00:00",
+    "deadline_utc": "2026-11-27T17:42:32.024766+00:00",
+    "hours": 12,
+    "first_job": "public_preprocessing_v32"
+  },
+  "public_freeze_sha256": "7c403350336e3610808850a6f5d622e38d84f543bdb5f07d509b3f53548b20f7",
+  "log": "/mnt/fy-data/association_vldb_20261127/results/protected_preprocess_v35.log",
+  "counts": {
+    "taxi_2023": {
+      "N": 266,
+      "T": 368,
+      "records": 38310226,
+      "nonzero_rows": 80838,
+      "logical_sha256": "5c1a3971e346e9b75c547d016035d56d8e4a8ca942901c90e94bebae85f4c5ed",
+      "logical_encoding": "<i8 C-order x,y,count rows; sorted(x,y); no header",
+      "parquet_sha256": "e64eda6234fe204a8558f72f099a5ac2be9fbf95fefc1cdc804c021fb412e43a",
+      "source": {
+        "year": 2023,
+        "input_records": 38310226,
+        "anomalies": {
+          "invalid_zone": 0,
+          "null_time": 0,
+          "before_year": 98,
+          "after_year": 6
+        },
+        "policy": "all rows; local dates; x0 invalid; y365/366/367 null/before/after"
+      }
+    },
+    "gowalla": {
+      "N": 1048576,
+      "T": 733,
+      "records": 6442892,
+      "nonzero_rows": 2710119,
+      "logical_sha256": "efa9e0fcbd22b0bbd6d000e8c8250f2d01c61651ec59c71c9401494dee53d13c",
+      "logical_encoding": "<i8 C-order x,y,count rows; sorted(x,y); no header",
+      "parquet_sha256": "a3401ea6523b6d8138c233c39fa7c80fec90878b4576c45fc9a83841afd2a3b5",
+      "source": {
+        "input_records": 6442892,
+        "blank_lines": 0,
+        "anomalies": {},
+        "policy": "all rows; first10 date bytes; y730/731/732 invalid/before/after"
+      }
+    }
+  }
+}

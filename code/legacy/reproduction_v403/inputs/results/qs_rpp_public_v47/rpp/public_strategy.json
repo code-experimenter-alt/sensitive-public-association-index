@@ -1,0 +1,721 @@
+{
+  "status": "PUBLIC_FIT_EXPORTED",
+  "private_data_read": false,
+  "original_domain": [
+    266,
+    368
+  ],
+  "physical_group_domain": [
+    9,
+    368
+  ],
+  "other_group": 8,
+  "selected_fine_keys": [
+    42,
+    97,
+    115,
+    121,
+    150,
+    171,
+    218,
+    248
+  ],
+  "queries_file": "/home/fuyue_spark2/association_vldb_20261127/work/repro/metadata/taxi_public128.json",
+  "queries_sha256": "28c762a42d4de5135e5274dcddf0ad0a5acc06e28f23958e2b41bb9df6f4de4c",
+  "queries_compact_noLF_sha256": "7b9bccbdff21812081547d121bb66f2173b354dafa237b58393e4d19ba90e92c",
+  "public_freeze_sha256": "91e10b34832408e9d56ccc7daad099522ef4fc20419c876091cc6845b256cd61",
+  "freeze_verification": "authorized wrapper verifies the full freeze file and passes its member SHA; this driver checks that query-file SHA and the original semantic SHA",
+  "interval_convention": "lo inclusive, hi exclusive",
+  "source_pins": {
+    "hdmm": {
+      "commit": "5aa9df93a46eb0bfd6fdbd6c0cf3df83a84c16bd",
+      "path": "/home/fuyue_spark2/association_vldb_20261127/inputs/vendors/hdmm"
+    },
+    "qs": {
+      "commit": "221015545135c162b79dc850e842d65824b54dd7",
+      "path": "/home/fuyue_spark2/association_vldb_20261127/inputs/vendors/qs"
+    },
+    "rpplus": {
+      "commit": "ff021b7711a19ec08d9cd623f0785466e820d44f",
+      "path": "/home/fuyue_spark2/association_vldb_20261127/inputs/vendors/rpplus"
+    }
+  },
+  "source_file_sha256": {
+    "qs/solver.py": "dbecd37ad331e119cc488e83f87b93687f1990167fdcca75065637ae261e4d4c",
+    "qs/smasher.py": "3808ba3f84755490ae739f409bcf6005c0e37196dee5024d8ceb1f3a786f4f54",
+    "qs/query.py": "a290db82c0940f09c1d1dfc7c9f4153a95a0af5bcce62f947e69b54cbb5f8e46",
+    "rpplus/resplan/ResPlan.py": "60f4ee37d25a2ee9c9205fcdc1f2384bfc6e3e38aa33088102e7c9c317c7f846",
+    "rpplus/resplan/utils.py": "2b786b22bcd1172884de0fb539775b1e88fcdf095e4ab7fa4bc239b887f2e461"
+  },
+  "requested_threads": 1,
+  "time_limit_seconds": 900,
+  "elapsed_seconds": 2.158679597079754,
+  "numpy": "2.3.5",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "pandas": "2.3.3",
+    "torch": "2.9.1+cpu",
+    "cvxpy": "1.7.5"
+  },
+  "export_sha256": "76ebb0b944dd9b9f176df1ac62badb2a0042f3fd3a1c88a682c2f62f83907fe0",
+  "array_inventory": {
+    "rows_fine": {
+      "role": "public_workload",
+      "shape": [
+        128,
+        3
+      ],
+      "dtype": "int64",
+      "nbytes": 3072
+    },
+    "rows_group": {
+      "role": "public_workload",
+      "shape": [
+        128,
+        3
+      ],
+      "dtype": "int64",
+      "nbytes": 3072
+    },
+    "selected_fine_keys": {
+      "role": "public_group_mapping",
+      "shape": [
+        8
+      ],
+      "dtype": "int64",
+      "nbytes": 64
+    },
+    "fine_to_group": {
+      "role": "public_group_mapping",
+      "shape": [
+        266
+      ],
+      "dtype": "int64",
+      "nbytes": 2128
+    },
+    "b00_B0": {
+      "role": "raw_strategy",
+      "shape": [
+        1,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 72
+    },
+    "b00_NoiseFactor0": {
+      "role": "raw_noise_factor",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 8
+    },
+    "b00_Q0": {
+      "role": "noise_covariance_numeric_cache",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 8
+    },
+    "b00_Recon0": {
+      "role": "native_reconstruction",
+      "shape": [
+        9,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 72
+    },
+    "b00_W0": {
+      "role": "white_factor_numeric_cache",
+      "shape": [
+        1,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 72
+    },
+    "b00_G0": {
+      "role": "precision_numeric_cache",
+      "shape": [
+        9,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 648
+    },
+    "b00_B1": {
+      "role": "raw_strategy",
+      "shape": [
+        1,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 2944
+    },
+    "b00_NoiseFactor1": {
+      "role": "raw_noise_factor",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 8
+    },
+    "b00_Q1": {
+      "role": "noise_covariance_numeric_cache",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 8
+    },
+    "b00_Recon1": {
+      "role": "native_reconstruction",
+      "shape": [
+        368,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 2944
+    },
+    "b00_W1": {
+      "role": "white_factor_numeric_cache",
+      "shape": [
+        1,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 2944
+    },
+    "b00_G1": {
+      "role": "precision_numeric_cache",
+      "shape": [
+        368,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 1083392
+    },
+    "b01_B0": {
+      "role": "raw_strategy",
+      "shape": [
+        8,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 576
+    },
+    "b01_NoiseFactor0": {
+      "role": "raw_noise_factor",
+      "shape": [
+        8,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 576
+    },
+    "b01_Q0": {
+      "role": "noise_covariance_numeric_cache",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "float64",
+      "nbytes": 512
+    },
+    "b01_Recon0": {
+      "role": "native_reconstruction",
+      "shape": [
+        9,
+        8
+      ],
+      "dtype": "float64",
+      "nbytes": 576
+    },
+    "b01_W0": {
+      "role": "white_factor_numeric_cache",
+      "shape": [
+        8,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 576
+    },
+    "b01_G0": {
+      "role": "precision_numeric_cache",
+      "shape": [
+        9,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 648
+    },
+    "b01_B1": {
+      "role": "raw_strategy",
+      "shape": [
+        1,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 2944
+    },
+    "b01_NoiseFactor1": {
+      "role": "raw_noise_factor",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 8
+    },
+    "b01_Q1": {
+      "role": "noise_covariance_numeric_cache",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 8
+    },
+    "b01_Recon1": {
+      "role": "native_reconstruction",
+      "shape": [
+        368,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 2944
+    },
+    "b01_W1": {
+      "role": "white_factor_numeric_cache",
+      "shape": [
+        1,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 2944
+    },
+    "b01_G1": {
+      "role": "precision_numeric_cache",
+      "shape": [
+        368,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 1083392
+    },
+    "b02_B0": {
+      "role": "raw_strategy",
+      "shape": [
+        1,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 72
+    },
+    "b02_NoiseFactor0": {
+      "role": "raw_noise_factor",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 8
+    },
+    "b02_Q0": {
+      "role": "noise_covariance_numeric_cache",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 8
+    },
+    "b02_Recon0": {
+      "role": "native_reconstruction",
+      "shape": [
+        9,
+        1
+      ],
+      "dtype": "float64",
+      "nbytes": 72
+    },
+    "b02_W0": {
+      "role": "white_factor_numeric_cache",
+      "shape": [
+        1,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 72
+    },
+    "b02_G0": {
+      "role": "precision_numeric_cache",
+      "shape": [
+        9,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 648
+    },
+    "b02_B1": {
+      "role": "raw_strategy",
+      "shape": [
+        367,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 1080448
+    },
+    "b02_NoiseFactor1": {
+      "role": "raw_noise_factor",
+      "shape": [
+        367,
+        367
+      ],
+      "dtype": "float64",
+      "nbytes": 1077512
+    },
+    "b02_Q1": {
+      "role": "noise_covariance_numeric_cache",
+      "shape": [
+        367,
+        367
+      ],
+      "dtype": "float64",
+      "nbytes": 1077512
+    },
+    "b02_Recon1": {
+      "role": "native_reconstruction",
+      "shape": [
+        368,
+        367
+      ],
+      "dtype": "float64",
+      "nbytes": 1080448
+    },
+    "b02_W1": {
+      "role": "white_factor_numeric_cache",
+      "shape": [
+        367,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 1080448
+    },
+    "b02_G1": {
+      "role": "precision_numeric_cache",
+      "shape": [
+        368,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 1083392
+    },
+    "b03_B0": {
+      "role": "raw_strategy",
+      "shape": [
+        8,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 576
+    },
+    "b03_NoiseFactor0": {
+      "role": "raw_noise_factor",
+      "shape": [
+        8,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 576
+    },
+    "b03_Q0": {
+      "role": "noise_covariance_numeric_cache",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "float64",
+      "nbytes": 512
+    },
+    "b03_Recon0": {
+      "role": "native_reconstruction",
+      "shape": [
+        9,
+        8
+      ],
+      "dtype": "float64",
+      "nbytes": 576
+    },
+    "b03_W0": {
+      "role": "white_factor_numeric_cache",
+      "shape": [
+        8,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 576
+    },
+    "b03_G0": {
+      "role": "precision_numeric_cache",
+      "shape": [
+        9,
+        9
+      ],
+      "dtype": "float64",
+      "nbytes": 648
+    },
+    "b03_B1": {
+      "role": "raw_strategy",
+      "shape": [
+        367,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 1080448
+    },
+    "b03_NoiseFactor1": {
+      "role": "raw_noise_factor",
+      "shape": [
+        367,
+        367
+      ],
+      "dtype": "float64",
+      "nbytes": 1077512
+    },
+    "b03_Q1": {
+      "role": "noise_covariance_numeric_cache",
+      "shape": [
+        367,
+        367
+      ],
+      "dtype": "float64",
+      "nbytes": 1077512
+    },
+    "b03_Recon1": {
+      "role": "native_reconstruction",
+      "shape": [
+        368,
+        367
+      ],
+      "dtype": "float64",
+      "nbytes": 1080448
+    },
+    "b03_W1": {
+      "role": "white_factor_numeric_cache",
+      "shape": [
+        367,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 1080448
+    },
+    "b03_G1": {
+      "role": "precision_numeric_cache",
+      "shape": [
+        368,
+        368
+      ],
+      "dtype": "float64",
+      "nbytes": 1083392
+    }
+  },
+  "array_role_note": "cache arrays are optional; count only actually retained representations in serving memory, including all required public model arrays",
+  "precision_note": "raw strategy/noise-factor/variance primitives are authoritative; exported whitening/Gram/FFT caches are numerical evaluations, not outward certificates",
+  "calibration_note": "base native allocations only; apply fixed-time replacement sensitivity and AG calibration before any private release",
+  "method": "RP+-general-I-P-public-S+other",
+  "fit_seconds": 1.5410729669965804,
+  "origins": {
+    "resplan": "/home/fuyue_spark2/association_vldb_20261127/inputs/vendors/rpplus/resplan/__init__.py",
+    "resplan.utils": "/home/fuyue_spark2/association_vldb_20261127/inputs/vendors/rpplus/resplan/utils.py"
+  },
+  "blocks": [
+    {
+      "id": "b00",
+      "kind": "kron_correlated_gaussian",
+      "attributes": [],
+      "private_under_fixed_time_totals": false,
+      "noise_variance_scale": 176.1152181933508,
+      "var_coefficient": 0.0264008494947371,
+      "native_privacy_coefficient": 1.0,
+      "raw_factors": [
+        "b00_B0",
+        "b00_B1"
+      ],
+      "noise_factors": [
+        "b00_NoiseFactor0",
+        "b00_NoiseFactor1"
+      ],
+      "noise_covariance_caches": [
+        "b00_Q0",
+        "b00_Q1"
+      ],
+      "reconstruction_factors": [
+        "b00_Recon0",
+        "b00_Recon1"
+      ],
+      "white_factors": [
+        "b00_W0",
+        "b00_W1"
+      ],
+      "precision_factors": [
+        "b00_G0",
+        "b00_G1"
+      ]
+    },
+    {
+      "id": "b01",
+      "kind": "kron_correlated_gaussian",
+      "attributes": [
+        0
+      ],
+      "private_under_fixed_time_totals": true,
+      "noise_variance_scale": 19.568357577038974,
+      "var_coefficient": 1.9008611636210728,
+      "native_privacy_coefficient": 0.8888888888888891,
+      "raw_factors": [
+        "b01_B0",
+        "b01_B1"
+      ],
+      "noise_factors": [
+        "b01_NoiseFactor0",
+        "b01_NoiseFactor1"
+      ],
+      "noise_covariance_caches": [
+        "b01_Q0",
+        "b01_Q1"
+      ],
+      "reconstruction_factors": [
+        "b01_Recon0",
+        "b01_Recon1"
+      ],
+      "white_factors": [
+        "b01_W0",
+        "b01_W1"
+      ],
+      "precision_factors": [
+        "b01_G0",
+        "b01_G1"
+      ]
+    },
+    {
+      "id": "b02",
+      "kind": "kron_correlated_gaussian",
+      "attributes": [
+        1
+      ],
+      "private_under_fixed_time_totals": false,
+      "noise_variance_scale": 9.455900565057343,
+      "var_coefficient": 9.130307001163533,
+      "native_privacy_coefficient": 0.9969640596995191,
+      "raw_factors": [
+        "b02_B0",
+        "b02_B1"
+      ],
+      "noise_factors": [
+        "b02_NoiseFactor0",
+        "b02_NoiseFactor1"
+      ],
+      "noise_covariance_caches": [
+        "b02_Q0",
+        "b02_Q1"
+      ],
+      "reconstruction_factors": [
+        "b02_Recon0",
+        "b02_Recon1"
+      ],
+      "white_factors": [
+        "b02_W0",
+        "b02_W1"
+      ],
+      "precision_factors": [
+        "b02_G0",
+        "b02_G1"
+      ]
+    },
+    {
+      "id": "b03",
+      "kind": "kron_correlated_gaussian",
+      "attributes": [
+        0,
+        1
+      ],
+      "private_under_fixed_time_totals": true,
+      "noise_variance_scale": 1.0506556183397047,
+      "var_coefficient": 657.3821040837747,
+      "native_privacy_coefficient": 0.8861902752884616,
+      "raw_factors": [
+        "b03_B0",
+        "b03_B1"
+      ],
+      "noise_factors": [
+        "b03_NoiseFactor0",
+        "b03_NoiseFactor1"
+      ],
+      "noise_covariance_caches": [
+        "b03_Q0",
+        "b03_Q1"
+      ],
+      "reconstruction_factors": [
+        "b03_Recon0",
+        "b03_Recon1"
+      ],
+      "white_factors": [
+        "b03_W0",
+        "b03_W1"
+      ],
+      "precision_factors": [
+        "b03_G0",
+        "b03_G1"
+      ]
+    }
+  ],
+  "bases": [
+    "I",
+    "P"
+  ],
+  "basis_checks": [
+    {
+      "axis": 0,
+      "basis": "I",
+      "noise_factor_is_identity": false,
+      "noise_factor_shape": [
+        8,
+        9
+      ],
+      "residual_shape": [
+        8,
+        9
+      ],
+      "privacy_coefficient": 0.8888888888888891,
+      "privacy_coefficient_source": "official preprocessing"
+    },
+    {
+      "axis": 1,
+      "basis": "P",
+      "noise_factor_is_identity": true,
+      "noise_factor_shape": [
+        367,
+        367
+      ],
+      "residual_shape": [
+        367,
+        368
+      ],
+      "privacy_coefficient": 0.9969640596995191,
+      "privacy_coefficient_source": "QS helper identity-noise correction"
+    }
+  ],
+  "native_public_objective": 818.8637985063425,
+  "allocation": "official get_noise_level/find_var_sum_cauchy; noise_level is variance",
+  "workload_coefficients": "per-row Kronecker norm of W Recon Gamma using actual noise factors; matches QS general helper when its non-I identity-noise premise holds",
+  "noise_model": "gamma_matrix is a noise FACTOR; covariance is noise_level times the Kronecker product of Gamma_i Gamma_i.T; native data/noise sampler not invoked"
+}

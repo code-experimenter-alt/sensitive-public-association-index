@@ -1,0 +1,146 @@
+{
+  "TaxiIdentity__BF__q512__answers.json": {
+    "bytes": 3541,
+    "sha256": "9734a23989b240234b5e5e0aa13fd702cfdfa513547b1317f3b00777bcb3bcac"
+  },
+  "TaxiIdentity__Generic__q2048__contrasts.npz": {
+    "bytes": 149372,
+    "sha256": "7b55edce797e4d148ff52b9b6ce189eaf99e282ef46ab4688fbfef66070d7a23"
+  },
+  "TaxiIdentity__BF__q2048__answers.npz": {
+    "bytes": 147974,
+    "sha256": "444da5bcf19f6104df392db952be22fe7e8b66715808bb35e15ffb140e7dc8b0"
+  },
+  "TaxiIdentity__Generic__q2048__answers.npz": {
+    "bytes": 147974,
+    "sha256": "33dc4d8b4fb2bca245f090abbfe2fd99e5a00827f0616c4fe9a78c14cb2e0785"
+  },
+  "TaxiIdentity__Generic__q512__answers.json": {
+    "bytes": 3552,
+    "sha256": "37ac5027669e5885f6b7f35efd378dc0e0d31d5027e5864451c32acea3eb7b7e"
+  },
+  "TaxiIdentity__Generic__q2048__answers.json": {
+    "bytes": 3550,
+    "sha256": "25d89ede55fdd5781714d7c05d383c41b788300cc9a3362e669666a812e8bcf4"
+  },
+  "TaxiIdentity__Generic__q128__covariance.json": {
+    "bytes": 3594,
+    "sha256": "1ca30ea7bbda425c73a95722a0dfa11102cf88e51613a947f6bad1db5c1599be"
+  },
+  "TaxiIdentity__BF__q128__answers.json": {
+    "bytes": 3540,
+    "sha256": "72ca48d6b5c8f3247de228264ab5576ee19f4d2189c6d28f9ef0cf15cd5c7eda"
+  },
+  "TaxiIdentity__BF__q512__answers.npz": {
+    "bytes": 37382,
+    "sha256": "15dbade2775539e90baf3de8d72332c5854c5812f8cb65f3e13b0ee4bb4c5bab"
+  },
+  "TaxiIdentity__Generic__q128__answers.json": {
+    "bytes": 3557,
+    "sha256": "c442752cdfc761eee2402811f0732fc744326f16e8c086c193617bc776e22a2d"
+  },
+  "TaxiIdentity__BF__q128__covariance.json": {
+    "bytes": 3593,
+    "sha256": "21f61a18fd78f190a2d4e498ae97b07db28b027178d6eed05f441966e42d865d"
+  },
+  "TaxiIdentity__BF__q128__contrasts.json": {
+    "bytes": 3653,
+    "sha256": "53206c7f90fb063f84792ff099f5a53a575cb9c988876e626dd98e69b8cc92c8"
+  },
+  "TaxiIdentity__Generic__q2048__covariance.npz": {
+    "bytes": 33702658,
+    "sha256": "a4b82ec9c2f5d0338e6bc50227bb09b41523edad71d58544bc88521e39a85cff"
+  },
+  "TaxiIdentity__BF__q2048__contrasts.npz": {
+    "bytes": 149372,
+    "sha256": "dc14f0aea7fde70d68e9084d02942ce5eb5c4150a53273cc57dffa0512de6729"
+  },
+  "TaxiIdentity__BF__q2048__covariance.json": {
+    "bytes": 3582,
+    "sha256": "15bbe559d1f3ab6254e316f1158c32336578ef1ba8eaadf827afdf70322d4e60"
+  },
+  "TaxiIdentity__Generic__q512__covariance.json": {
+    "bytes": 3586,
+    "sha256": "46f1bac446db63f6e88b7c089e77a267c2436491c739e1d84f6225822790820a"
+  },
+  "TaxiIdentity__BF__q512__covariance.npz": {
+    "bytes": 2134786,
+    "sha256": "2be8b5d16c286cb1b46554251442ee73e845041db624dba03338740e18c5d92b"
+  },
+  "TaxiIdentity__BF__q128__contrasts.npz": {
+    "bytes": 11132,
+    "sha256": "f07ff1a81f9f29246edf9923f72b876b9ff8ab55576a388c59b100c15226e436"
+  },
+  "TaxiIdentity__BF__q512__contrasts.npz": {
+    "bytes": 38780,
+    "sha256": "211b0c1dba0908a60e011d648008fa0e9394774043577108c21234cfca176fa8"
+  },
+  "TaxiIdentity__BF__q2048__covariance.npz": {
+    "bytes": 33702658,
+    "sha256": "586b0b0b168d699a8871f9a0e4b6cd93b91eedb55b8ab6938b95e2d0bd1c1fd4"
+  },
+  "TaxiIdentity__Generic__q128__covariance.npz": {
+    "bytes": 141058,
+    "sha256": "0bdab0b5b4b71da22af4fa55a0e846529186891b429e761db18c79e7a398c4b0"
+  },
+  "TaxiIdentity__BF__q128__answers.npz": {
+    "bytes": 9734,
+    "sha256": "2f302e65eff1b8bc9ba951dc9c8d99e64db44551911518919487f392a2ba6725"
+  },
+  "TaxiIdentity__Generic__q512__covariance.npz": {
+    "bytes": 2134786,
+    "sha256": "312cb9221acfb05f32e69f2c80f4bd61f5d735a3bc02664f901c8eb6b640472e"
+  },
+  "TaxiIdentity__Generic__q128__contrasts.json": {
+    "bytes": 3666,
+    "sha256": "d91cdf4a8d06a1c879cc286cd71820ecc1c981b313c5df7f42510134d12a7fd2"
+  },
+  "TaxiIdentity__Generic__q2048__contrasts.json": {
+    "bytes": 3658,
+    "sha256": "38e1bc80aa90f4ee5b5005daff83bdb277d33b7e7a24c44d1203da598618613a"
+  },
+  "TaxiIdentity__BF__q2048__contrasts.json": {
+    "bytes": 3649,
+    "sha256": "e8ed46cc27dc1eeac72320a9445e8aedd24c0455b80c5a20c5bbcd5904446e74"
+  },
+  "TaxiIdentity__Generic__q512__answers.npz": {
+    "bytes": 37382,
+    "sha256": "6a3a8495b3576701c53fd291fde60d6e5e9ae8ed066d22520237fa7832dd6e7d"
+  },
+  "TaxiIdentity__BF__q512__covariance.json": {
+    "bytes": 3586,
+    "sha256": "071149c4b1f6faaff962f4bc0b928be85dcfd94ec600627b5bd65a2649c62551"
+  },
+  "TaxiIdentity__BF__q2048__answers.json": {
+    "bytes": 3539,
+    "sha256": "61f00354b9c02cdb07b9ebca077af3a192330cd866f379ba0e4ca833147ee618"
+  },
+  "TaxiIdentity__Generic__q128__contrasts.npz": {
+    "bytes": 11132,
+    "sha256": "65aec17984dadff4ce5192a776f5d96c4efabf31ebfc9409e200bf49570a9731"
+  },
+  "TaxiIdentity__BF__q512__contrasts.json": {
+    "bytes": 3652,
+    "sha256": "51441a25cf9eea7987939f495b6ba7b1e0b233c9f906cf783b1ef9804cd57167"
+  },
+  "TaxiIdentity__Generic__q512__contrasts.npz": {
+    "bytes": 38780,
+    "sha256": "ce8534519bf984de1e4545c4b6cc3d8a7927b2c29dde0d98157f2eee2af2a5ed"
+  },
+  "TaxiIdentity__Generic__q128__answers.npz": {
+    "bytes": 9734,
+    "sha256": "f99eed1c38c995a9089412f08788a175a02210913987d31aad67833ccdbb8100"
+  },
+  "TaxiIdentity__BF__q128__covariance.npz": {
+    "bytes": 141058,
+    "sha256": "2ba4003a95a3f861c7135e0b5441e13ef5193611eb63e1d61e4cadac13e7e398"
+  },
+  "TaxiIdentity__Generic__q512__contrasts.json": {
+    "bytes": 3661,
+    "sha256": "ac39a530151e77efe3e97f575d447280bf8a013f3bfe5e89a35e035294a04a78"
+  },
+  "TaxiIdentity__Generic__q2048__covariance.json": {
+    "bytes": 3588,
+    "sha256": "1b5ef0afa0cd954938235a5327774af33f4dd325cca1d59dc041d401f92f43b0"
+  }
+}

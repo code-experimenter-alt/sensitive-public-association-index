@@ -1,0 +1,66 @@
+{
+  "status": "LAUNCHED",
+  "host": "aitopatom-0372",
+  "kind": "E2",
+  "processes": [
+    {
+      "mode": "core",
+      "pid": 4090782,
+      "command": [
+        "/home/fuyue_spark2/association_vldb_20261127/runtime/venv/bin/python",
+        "-B",
+        "/home/fuyue_spark2/association_vldb_20261127/work/revision_v400_20261128/src/e2_agm_v401.py",
+        "--root",
+        "/home/fuyue_spark2/association_vldb_20261127",
+        "--out",
+        "/home/fuyue_spark2/association_vldb_20261127/work/revision_v400_20261128/results/E2r2/core",
+        "--mode",
+        "core",
+        "--cpu",
+        "17"
+      ]
+    },
+    {
+      "mode": "qs",
+      "pid": 4090783,
+      "command": [
+        "/home/fuyue_spark2/association_vldb_20261127/runtime/venv/bin/python",
+        "-B",
+        "/home/fuyue_spark2/association_vldb_20261127/work/revision_v400_20261128/src/e2_agm_v401.py",
+        "--root",
+        "/home/fuyue_spark2/association_vldb_20261127",
+        "--out",
+        "/home/fuyue_spark2/association_vldb_20261127/work/revision_v400_20261128/results/E2r2/qs",
+        "--mode",
+        "qs",
+        "--cpu",
+        "18"
+      ]
+    },
+    {
+      "mode": "rpp",
+      "pid": 4090784,
+      "command": [
+        "/home/fuyue_spark2/association_vldb_20261127/runtime/venv/bin/python",
+        "-B",
+        "/home/fuyue_spark2/association_vldb_20261127/work/revision_v400_20261128/src/e2_agm_v401.py",
+        "--root",
+        "/home/fuyue_spark2/association_vldb_20261127",
+        "--out",
+        "/home/fuyue_spark2/association_vldb_20261127/work/revision_v400_20261128/results/E2r2/rpp",
+        "--mode",
+        "rpp",
+        "--cpu",
+        "19"
+      ]
+    }
+  ],
+  "epoch": 1795807560.498392,
+  "global_deadline_epoch": 1795847389.9161437,
+  "source_pin_correction": {
+    "old": "3331c790bba3ebe3ad84babf928d3b42019ec558f06807f4ca69b227443571ec",
+    "new": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+    "reason": "exact source previously read and reviewed in r17; prior draft copied wrong core hash"
+  },
+  "driver_sha256": "fe75b352028be9de527fd1d7c87367b30b159110faf565112d43907d58d8bd01"
+}

@@ -1,0 +1,6 @@
+{
+  "numpy": "2.3.5",
+  "dynamic_checks": "passed",
+  "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+  "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+}

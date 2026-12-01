@@ -1,0 +1,128 @@
+{
+  "status": "COMPLETE",
+  "id": "Zipf4096__ImplicitPCG__q128__contrasts",
+  "case": "Zipf4096",
+  "N": 4096,
+  "Q": 128,
+  "interface": "contrasts",
+  "backend": "ImplicitPCG",
+  "block_rows": 128,
+  "cache": null,
+  "host": "theta",
+  "cpu": 18,
+  "threads": 1,
+  "repetitions": 5,
+  "warmups": 1,
+  "samples_seconds": [
+    0.2296560537070036,
+    0.23039805702865124,
+    0.22926098201423883,
+    0.22893639001995325,
+    0.22853878792375326
+  ],
+  "median_seconds": 0.22926098201423883,
+  "min_seconds": 0.22853878792375326,
+  "max_seconds": 0.23039805702865124,
+  "constructor_seconds": 3.7472229450941086e-05,
+  "projected_load_seconds": 0.022935297805815935,
+  "preparation_seconds": 0.07934067584574223,
+  "cold_service_seconds": 0.2305091111920774,
+  "cold_service_highwater_bytes": 93204480,
+  "solver_statistics": {
+    "rtol": 2e-13,
+    "max_iterations": 32,
+    "preconditioner": "I + mu * diagonal-part of grouped C",
+    "true_residual_required": true,
+    "preparation": {
+      "solve_calls": 216,
+      "rhs_columns": 216,
+      "zero_rhs_columns": 0,
+      "total_iterations": 334,
+      "max_iterations": 2,
+      "matvec_calls": 550,
+      "reliable_restarts": 0,
+      "max_final_true_relative_residual": 1.9116118839695027e-13
+    },
+    "service": {
+      "solve_calls": 1296,
+      "rhs_columns": 10368,
+      "zero_rhs_columns": 192,
+      "total_iterations": 2280,
+      "max_iterations": 3,
+      "matvec_calls": 3840,
+      "reliable_restarts": 288,
+      "max_final_true_relative_residual": 1.9945712081483387e-13
+    },
+    "fine_answer_state_shape": [
+      4096,
+      216
+    ],
+    "covariance_algorithm": "per-mode solved measurement coefficient Gram, unique fine-key reuse; no rank-four expansion"
+  },
+  "unique_fine_keys": 111,
+  "baseline_rss_bytes": 68464640,
+  "baseline_hwm_bytes": 68489216,
+  "prepared_rss_bytes": 84881408,
+  "prepared_hwm_bytes": 93204480,
+  "service_highwater_bytes": 93204480,
+  "service_rss_bytes": 88227840,
+  "full_cov_output_floor_bytes": 0,
+  "state_payload": {
+    "array_payload_bytes": 7920904,
+    "python_metadata_bytes": 4113,
+    "foreign_backing": [],
+    "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+  },
+  "query_sha256": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+  "coefficient_sha256": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+  "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+  "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+  "input_fingerprints": {
+    "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+    "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+    "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+    "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+    "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+    "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+    "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+    "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+    "queries": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+    "coefficients": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+    "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+  },
+  "projected_state_shape": [
+    4096,
+    216
+  ],
+  "source_sha256": {
+    "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+    "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+    "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+    "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+  },
+  "control_source_sha256": "15ce1f7f819cb291f6c43feff6ac7874f32a7399c2ba81e52bd13d6b5a725cac",
+  "parent_e3_source_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+  "driver_sha256": "7a0563e0d780fa99dab5fae54a8e52baff020d187ecccb674b7d3fe3ef4a4cdd",
+  "protocol_sha256": "1c731bc11798be98be4c6b4fbd924d90423d7b4fcfb26093f16830d29cfe33ee",
+  "output_shapes": {
+    "mean": [
+      128
+    ],
+    "variance": [
+      8
+    ],
+    "covariance": [
+      8,
+      8
+    ],
+    "contrast_mean": [
+      8
+    ]
+  },
+  "cell_cap_seconds": 240,
+  "timing_scope": "query preparation and retained requested outputs; no serialization",
+  "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+  "serialization_seconds": 0.00029556872323155403,
+  "process_lifetime_peak_rss_bytes": 93204480,
+  "wall_seconds": 1.5113155841827393
+}

@@ -1,15 +1,8 @@
 # LaTeX build artifacts
 *.aux
-*.bbl
-*.blg
 *.log
 *.out
 *.fls
 *.fdb_latexmk
 *.synctex.gz
 *.toc
-*.lof
-*.lot
-
-# Build outputs other than the published PDFs
-01_paper/source-final/main.pdf

@@ -1,0 +1,2093 @@
+{
+  "rows": [
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__Generic_b128",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "q": 128,
+      "r": 8,
+      "public_J": 1892.2288710021687,
+      "public_J_components": {
+        "public128": 1862.5885280142152,
+        "uniform512": 4826.622826809575
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 146407240,
+        "python_metadata_bytes": 4056,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 146411296,
+      "allocator_traced_current_bytes": 146736750,
+      "allocator_traced_peak_bytes": 157958843,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 158220987,
+      "budget_pass": {
+        "16": false,
+        "32": false,
+        "64": false,
+        "128": false,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35794944,
+      "process_rss_end_bytes": 199733248,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "324d844e927c64a20dca411c77a16160ca38a9bc9f3cce7421ea0e18cbf567ec",
+      "outputs_sha256": "30707487ef27d1860e0020a7b6160ab9aa9c1d9e842a5f7f76554c991ecc46fa",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813131.442679,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "72f1e562002af3c496446ebf87bceba07835ad3426d72fccd9ddbc29fcbf170b",
+      "nonzero_state_sha256": "5cf6aeb9b249d795d798678becc7e58e2d686d9f0742f83ddd4e800fa4dfd2be",
+      "nonzero_state_shape": [
+        4096,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "b8643f8d1affadb8de15a448e00811cba38b51a2a91baa61871d9b0e0e33050e"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__BF_cache1_b8",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 8,
+      "q": 128,
+      "r": 8,
+      "public_J": 1892.2288710021687,
+      "public_J_components": {
+        "public128": 1862.5885280142152,
+        "uniform512": 4826.622826809575
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 8112872,
+        "python_metadata_bytes": 5679,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 8118551,
+      "allocator_traced_current_bytes": 8439852,
+      "allocator_traced_peak_bytes": 9298636,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 9560780,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35807232,
+      "process_rss_end_bytes": 44216320,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "7e825d3eb18b91ccaaaee1ebcb15855829784433cbaa20dfe6649c4cad0593a8",
+      "outputs_sha256": "4f1ab8ceac433fea0d67d4f0c4675a2a19b8d51b861a38a2f63a051160607682",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813132.647857,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "667dd6881a247f31e6707adc1cdb70e4bd08f1071afd838faeaf5de43f07b426",
+      "nonzero_state_sha256": "5cf6aeb9b249d795d798678becc7e58e2d686d9f0742f83ddd4e800fa4dfd2be",
+      "nonzero_state_shape": [
+        4096,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "6e6ded76cb5bd0d85d297a616fa4b63691b195cd78762c8f614ad8d3b459d948"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__Generic_b1",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 1,
+      "q": 128,
+      "r": 8,
+      "public_J": 1892.2288710021687,
+      "public_J_components": {
+        "public128": 1862.5885280142152,
+        "uniform512": 4826.622826809575
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 146407240,
+        "python_metadata_bytes": 4084,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 146411324,
+      "allocator_traced_current_bytes": 146736705,
+      "allocator_traced_peak_bytes": 157958798,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 158220942,
+      "budget_pass": {
+        "16": false,
+        "32": false,
+        "64": false,
+        "128": false,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35815424,
+      "process_rss_end_bytes": 195604480,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "324d844e927c64a20dca411c77a16160ca38a9bc9f3cce7421ea0e18cbf567ec",
+      "outputs_sha256": "77499830510ec9d9f6811d1c558d68960ec886419726a6148fca67d0ba258aa4",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813136.1714559,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "28150f2907b9aeb93cce02865bbfbca5dc545e5dd9dd1899f27168c4358ae82e",
+      "nonzero_state_sha256": "5cf6aeb9b249d795d798678becc7e58e2d686d9f0742f83ddd4e800fa4dfd2be",
+      "nonzero_state_shape": [
+        4096,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "eab06bf936f0dd57f96ddb6225ad1fdc13c3d9cea49929b97d4d89f8566706eb"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__Generic_b8",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 8,
+      "q": 128,
+      "r": 8,
+      "public_J": 1892.2288710021687,
+      "public_J_components": {
+        "public128": 1862.5885280142152,
+        "uniform512": 4826.622826809575
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 146407240,
+        "python_metadata_bytes": 4084,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 146411324,
+      "allocator_traced_current_bytes": 146736615,
+      "allocator_traced_peak_bytes": 157958753,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 158220897,
+      "budget_pass": {
+        "16": false,
+        "32": false,
+        "64": false,
+        "128": false,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35807232,
+      "process_rss_end_bytes": 195551232,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "324d844e927c64a20dca411c77a16160ca38a9bc9f3cce7421ea0e18cbf567ec",
+      "outputs_sha256": "30707487ef27d1860e0020a7b6160ab9aa9c1d9e842a5f7f76554c991ecc46fa",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813137.7999394,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "72f1e562002af3c496446ebf87bceba07835ad3426d72fccd9ddbc29fcbf170b",
+      "nonzero_state_sha256": "5cf6aeb9b249d795d798678becc7e58e2d686d9f0742f83ddd4e800fa4dfd2be",
+      "nonzero_state_shape": [
+        4096,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "1a53fe2dcf209ae6df036dd7e08bc7e88bcc55af18663ed3972c25b3a0adc1a2"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__Generic_b32",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "q": 128,
+      "r": 8,
+      "public_J": 1892.2288710021687,
+      "public_J_components": {
+        "public128": 1862.5885280142152,
+        "uniform512": 4826.622826809575
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 146407240,
+        "python_metadata_bytes": 4084,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 146411324,
+      "allocator_traced_current_bytes": 146736750,
+      "allocator_traced_peak_bytes": 157958843,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 158220987,
+      "budget_pass": {
+        "16": false,
+        "32": false,
+        "64": false,
+        "128": false,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35811328,
+      "process_rss_end_bytes": 195559424,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "324d844e927c64a20dca411c77a16160ca38a9bc9f3cce7421ea0e18cbf567ec",
+      "outputs_sha256": "30707487ef27d1860e0020a7b6160ab9aa9c1d9e842a5f7f76554c991ecc46fa",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813139.0090594,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "72f1e562002af3c496446ebf87bceba07835ad3426d72fccd9ddbc29fcbf170b",
+      "nonzero_state_sha256": "5cf6aeb9b249d795d798678becc7e58e2d686d9f0742f83ddd4e800fa4dfd2be",
+      "nonzero_state_shape": [
+        4096,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "2a9a034a11f6d0036cfba4d7253fb27ea2036a76b882e7dd7b1b605248ec4cd0"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__BF_cache0_b1",
+      "backend": "BF",
+      "cache": false,
+      "block_rows": 1,
+      "q": 128,
+      "r": 8,
+      "public_J": 1892.2288710021687,
+      "public_J_components": {
+        "public128": 1862.5885280142152,
+        "uniform512": 4826.622826809575
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 8099048,
+        "python_metadata_bytes": 5407,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 8104455,
+      "allocator_traced_current_bytes": 8425578,
+      "allocator_traced_peak_bytes": 9283370,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 9545514,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35815424,
+      "process_rss_end_bytes": 44224512,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "7e825d3eb18b91ccaaaee1ebcb15855829784433cbaa20dfe6649c4cad0593a8",
+      "outputs_sha256": "d39d748156b60b834b7269cd56cde1f208dde6007a0380a1b4591fe63db542d4",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813142.4512835,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "91e8e4fe08754dca772893e5d789641cd62fc1914dbdac6b8812514a2c2f40b4",
+      "nonzero_state_sha256": "5cf6aeb9b249d795d798678becc7e58e2d686d9f0742f83ddd4e800fa4dfd2be",
+      "nonzero_state_shape": [
+        4096,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "e1f8e6b39b0cac173ab2d9d4928013cb41d96c598fd3a697154ac3837c965bf9"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__BF_cache0_b8",
+      "backend": "BF",
+      "cache": false,
+      "block_rows": 8,
+      "q": 128,
+      "r": 8,
+      "public_J": 1892.2288710021687,
+      "public_J_components": {
+        "public128": 1862.5885280142152,
+        "uniform512": 4826.622826809575
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 8099048,
+        "python_metadata_bytes": 5407,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 8104455,
+      "allocator_traced_current_bytes": 8425480,
+      "allocator_traced_peak_bytes": 9283370,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 9545514,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35811328,
+      "process_rss_end_bytes": 44220416,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "7e825d3eb18b91ccaaaee1ebcb15855829784433cbaa20dfe6649c4cad0593a8",
+      "outputs_sha256": "4f1ab8ceac433fea0d67d4f0c4675a2a19b8d51b861a38a2f63a051160607682",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813145.2587929,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "667dd6881a247f31e6707adc1cdb70e4bd08f1071afd838faeaf5de43f07b426",
+      "nonzero_state_sha256": "5cf6aeb9b249d795d798678becc7e58e2d686d9f0742f83ddd4e800fa4dfd2be",
+      "nonzero_state_shape": [
+        4096,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "6f130eff928aacb302242153c4266418a857f92f42c016fb11e4db7c07b8111e"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__BF_cache0_b32",
+      "backend": "BF",
+      "cache": false,
+      "block_rows": 32,
+      "q": 128,
+      "r": 8,
+      "public_J": 1892.2288710021687,
+      "public_J_components": {
+        "public128": 1862.5885280142152,
+        "uniform512": 4826.622826809575
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 8099048,
+        "python_metadata_bytes": 5407,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 8104455,
+      "allocator_traced_current_bytes": 8425384,
+      "allocator_traced_peak_bytes": 9283280,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 9545424,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35778560,
+      "process_rss_end_bytes": 44285952,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "7e825d3eb18b91ccaaaee1ebcb15855829784433cbaa20dfe6649c4cad0593a8",
+      "outputs_sha256": "4f1ab8ceac433fea0d67d4f0c4675a2a19b8d51b861a38a2f63a051160607682",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813148.018041,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "667dd6881a247f31e6707adc1cdb70e4bd08f1071afd838faeaf5de43f07b426",
+      "nonzero_state_sha256": "5cf6aeb9b249d795d798678becc7e58e2d686d9f0742f83ddd4e800fa4dfd2be",
+      "nonzero_state_shape": [
+        4096,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "c753bfed20f05190c85c67da9e00681359d1623218cd25d0c467f2c2d55691da"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__BF_cache0_b128",
+      "backend": "BF",
+      "cache": false,
+      "block_rows": 128,
+      "q": 128,
+      "r": 8,
+      "public_J": 1892.2288710021687,
+      "public_J_components": {
+        "public128": 1862.5885280142152,
+        "uniform512": 4826.622826809575
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 8099048,
+        "python_metadata_bytes": 5407,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 8104455,
+      "allocator_traced_current_bytes": 8425533,
+      "allocator_traced_peak_bytes": 9283325,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 9545469,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35794944,
+      "process_rss_end_bytes": 44433408,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "7e825d3eb18b91ccaaaee1ebcb15855829784433cbaa20dfe6649c4cad0593a8",
+      "outputs_sha256": "4f1ab8ceac433fea0d67d4f0c4675a2a19b8d51b861a38a2f63a051160607682",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813150.674528,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "667dd6881a247f31e6707adc1cdb70e4bd08f1071afd838faeaf5de43f07b426",
+      "nonzero_state_sha256": "5cf6aeb9b249d795d798678becc7e58e2d686d9f0742f83ddd4e800fa4dfd2be",
+      "nonzero_state_shape": [
+        4096,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "b3df8b5b385e32dc3bdf05ee43d1e5fd25ed681a99682420816605047bfd4651"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__BF_cache1_b1",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 1,
+      "q": 128,
+      "r": 8,
+      "public_J": 1892.2288710021687,
+      "public_J_components": {
+        "public128": 1862.5885280142152,
+        "uniform512": 4826.622826809575
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 8112872,
+        "python_metadata_bytes": 5679,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 8118551,
+      "allocator_traced_current_bytes": 8439852,
+      "allocator_traced_peak_bytes": 9298636,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 9560780,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35799040,
+      "process_rss_end_bytes": 44208128,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "7e825d3eb18b91ccaaaee1ebcb15855829784433cbaa20dfe6649c4cad0593a8",
+      "outputs_sha256": "d39d748156b60b834b7269cd56cde1f208dde6007a0380a1b4591fe63db542d4",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813152.4596255,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "91e8e4fe08754dca772893e5d789641cd62fc1914dbdac6b8812514a2c2f40b4",
+      "nonzero_state_sha256": "5cf6aeb9b249d795d798678becc7e58e2d686d9f0742f83ddd4e800fa4dfd2be",
+      "nonzero_state_shape": [
+        4096,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "7dc39f7b3b11e8866be388a6e3473a9b5e3ec4f45620554509d1f3c7e5f1121c"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__BF_cache1_b32",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 32,
+      "q": 128,
+      "r": 8,
+      "public_J": 1892.2288710021687,
+      "public_J_components": {
+        "public128": 1862.5885280142152,
+        "uniform512": 4826.622826809575
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 8112872,
+        "python_metadata_bytes": 5679,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 8118551,
+      "allocator_traced_current_bytes": 8439807,
+      "allocator_traced_peak_bytes": 9298591,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 9560735,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35794944,
+      "process_rss_end_bytes": 44302336,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "7e825d3eb18b91ccaaaee1ebcb15855829784433cbaa20dfe6649c4cad0593a8",
+      "outputs_sha256": "4f1ab8ceac433fea0d67d4f0c4675a2a19b8d51b861a38a2f63a051160607682",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813153.482477,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "667dd6881a247f31e6707adc1cdb70e4bd08f1071afd838faeaf5de43f07b426",
+      "nonzero_state_sha256": "5cf6aeb9b249d795d798678becc7e58e2d686d9f0742f83ddd4e800fa4dfd2be",
+      "nonzero_state_shape": [
+        4096,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "717c41e9c60230ee3292f28c3869a3761cddbaf7e4f13ad1195183eaeb327f35"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_identity",
+      "physical_plan_id": "HashTime8_identity__BF_cache1_b128",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "q": 128,
+      "r": 8,
+      "public_J": 1892.2288710021687,
+      "public_J_components": {
+        "public128": 1862.5885280142152,
+        "uniform512": 4826.622826809575
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 8112872,
+        "python_metadata_bytes": 5679,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 8118551,
+      "allocator_traced_current_bytes": 8439807,
+      "allocator_traced_peak_bytes": 9298591,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 9560735,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35790848,
+      "process_rss_end_bytes": 44429312,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "7e825d3eb18b91ccaaaee1ebcb15855829784433cbaa20dfe6649c4cad0593a8",
+      "outputs_sha256": "4f1ab8ceac433fea0d67d4f0c4675a2a19b8d51b861a38a2f63a051160607682",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813154.5073497,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "667dd6881a247f31e6707adc1cdb70e4bd08f1071afd838faeaf5de43f07b426",
+      "nonzero_state_sha256": "5cf6aeb9b249d795d798678becc7e58e2d686d9f0742f83ddd4e800fa4dfd2be",
+      "nonzero_state_shape": [
+        4096,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "20137db9c9718e6a3fc50500fdd7443a42b18e7d901ea32c5de817940cc8bfab"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__Generic_b1",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 1,
+      "q": 128,
+      "r": 8,
+      "public_J": 2668.6680163539468,
+      "public_J_components": {
+        "public128": 1748.0758782501766,
+        "uniform512": 93807.28968862718
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 1204952,
+        "python_metadata_bytes": 4196,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 1209148,
+      "allocator_traced_current_bytes": 1536377,
+      "allocator_traced_peak_bytes": 1932407,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 2194551,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35790848,
+      "process_rss_end_bytes": 37183488,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "a6df649b5c90a50e8e20b664c79556efec811d81021b5a20e52934c8ee0580f5",
+      "outputs_sha256": "14d806e63717bd82fa1c822c44365ba324c281563f38f0d1c7ffce0978e3d5b9",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813155.1410506,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "953767dcf945faee266232320c1760697eb3e63c273914753e13fb5e00c4f684",
+      "nonzero_state_sha256": "0d3a6b49fbbb776146d4537efec0b03295622d29d41f14d1a23c3768e3d45825",
+      "nonzero_state_shape": [
+        9,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "7e6ed577fc6b96bd4f8ebe83de4f623122afb05372a727256ddc9debfa330190"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__Generic_b8",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 8,
+      "q": 128,
+      "r": 8,
+      "public_J": 2668.6680163539468,
+      "public_J_components": {
+        "public128": 1748.0758782501766,
+        "uniform512": 93807.28968862718
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 1204952,
+        "python_metadata_bytes": 4196,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 1209148,
+      "allocator_traced_current_bytes": 1536422,
+      "allocator_traced_peak_bytes": 1932452,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 2194596,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35790848,
+      "process_rss_end_bytes": 37117952,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "a6df649b5c90a50e8e20b664c79556efec811d81021b5a20e52934c8ee0580f5",
+      "outputs_sha256": "e3141c549ca0465b62d0c5ce7516b981f7c6e8b99929ed65d818f853c8e00d0b",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813155.3215172,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "d8cb04534d1296eaa614b332febce6af73684586ff0e54d46ad28bdc4d93fa5b",
+      "nonzero_state_sha256": "0d3a6b49fbbb776146d4537efec0b03295622d29d41f14d1a23c3768e3d45825",
+      "nonzero_state_shape": [
+        9,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "4d41e9a79c18ec8102d46b39f08f82782f14c1d1726b1561bff362b1cdc5b9b7"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__Generic_b32",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 32,
+      "q": 128,
+      "r": 8,
+      "public_J": 2668.6680163539468,
+      "public_J_components": {
+        "public128": 1748.0758782501766,
+        "uniform512": 93807.28968862718
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 1204952,
+        "python_metadata_bytes": 4196,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 1209148,
+      "allocator_traced_current_bytes": 1536377,
+      "allocator_traced_peak_bytes": 1932407,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 2194551,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35807232,
+      "process_rss_end_bytes": 37138432,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "a6df649b5c90a50e8e20b664c79556efec811d81021b5a20e52934c8ee0580f5",
+      "outputs_sha256": "e3141c549ca0465b62d0c5ce7516b981f7c6e8b99929ed65d818f853c8e00d0b",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813155.4344044,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "d8cb04534d1296eaa614b332febce6af73684586ff0e54d46ad28bdc4d93fa5b",
+      "nonzero_state_sha256": "0d3a6b49fbbb776146d4537efec0b03295622d29d41f14d1a23c3768e3d45825",
+      "nonzero_state_shape": [
+        9,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "06278ec84b64c9bcb9a6fc3752dbb6094683c5ad0b7e1fd63a412e48b400b343"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__Generic_b128",
+      "backend": "Generic",
+      "cache": null,
+      "block_rows": 128,
+      "q": 128,
+      "r": 8,
+      "public_J": 2668.6680163539468,
+      "public_J_components": {
+        "public128": 1748.0758782501766,
+        "uniform512": 93807.28968862718
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 1204952,
+        "python_metadata_bytes": 4168,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 1209120,
+      "allocator_traced_current_bytes": 1536332,
+      "allocator_traced_peak_bytes": 2288691,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 2550835,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35815424,
+      "process_rss_end_bytes": 37154816,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "a6df649b5c90a50e8e20b664c79556efec811d81021b5a20e52934c8ee0580f5",
+      "outputs_sha256": "e3141c549ca0465b62d0c5ce7516b981f7c6e8b99929ed65d818f853c8e00d0b",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813155.5380342,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "d8cb04534d1296eaa614b332febce6af73684586ff0e54d46ad28bdc4d93fa5b",
+      "nonzero_state_sha256": "0d3a6b49fbbb776146d4537efec0b03295622d29d41f14d1a23c3768e3d45825",
+      "nonzero_state_shape": [
+        9,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "6a8d09f82f77dd304ab9af5bfcf4d3358b046857801fbcd6d0d7ef445bd51f35"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__BF_cache0_b1",
+      "backend": "BF",
+      "cache": false,
+      "block_rows": 1,
+      "q": 128,
+      "r": 8,
+      "public_J": 2668.6680163539468,
+      "public_J_components": {
+        "public128": 1748.0758782501766,
+        "uniform512": 93807.28968862718
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 971320,
+        "python_metadata_bytes": 5407,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 976727,
+      "allocator_traced_current_bytes": 2690574,
+      "allocator_traced_peak_bytes": 2829142,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 3091286,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35807232,
+      "process_rss_end_bytes": 39460864,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "246f53d7ed0be9337e6a171617ed484a95dfd47101a33914b92a56a9ddb8e8a0",
+      "outputs_sha256": "fbfc1e919cee341a0b5f8ced68f29845ba95803539ad177022d9c84e067fd18b",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813156.4834406,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "ac26f14f9e5a5a617ac27ee2798267eac2c53a6dca366b1ef906b7a65323069f",
+      "nonzero_state_sha256": "0d3a6b49fbbb776146d4537efec0b03295622d29d41f14d1a23c3768e3d45825",
+      "nonzero_state_shape": [
+        9,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "c5de01f2cf863ce4ace4244dfa2eb22ab9a98d1ded96c3530f64c95abfbea0c3"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__BF_cache0_b8",
+      "backend": "BF",
+      "cache": false,
+      "block_rows": 8,
+      "q": 128,
+      "r": 8,
+      "public_J": 2668.6680163539468,
+      "public_J_components": {
+        "public128": 1748.0758782501766,
+        "uniform512": 93807.28968862718
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 971320,
+        "python_metadata_bytes": 5407,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 976727,
+      "allocator_traced_current_bytes": 2690364,
+      "allocator_traced_peak_bytes": 2828936,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 3091080,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35811328,
+      "process_rss_end_bytes": 39464960,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "246f53d7ed0be9337e6a171617ed484a95dfd47101a33914b92a56a9ddb8e8a0",
+      "outputs_sha256": "26c66f7f5650a6b4c5f4f43ca87c403c681acfd76477cdc56f028c163faced9d",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813156.8189113,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "78ced32af06ff6e3948a67c2ab2340ad420aaccac3d103f549b671b4a3238ecf",
+      "nonzero_state_sha256": "0d3a6b49fbbb776146d4537efec0b03295622d29d41f14d1a23c3768e3d45825",
+      "nonzero_state_shape": [
+        9,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "430165ced4759f7fa9ae02512843384b85688214a14dae5d847185cc28da4970"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__BF_cache0_b32",
+      "backend": "BF",
+      "cache": false,
+      "block_rows": 32,
+      "q": 128,
+      "r": 8,
+      "public_J": 2668.6680163539468,
+      "public_J_components": {
+        "public128": 1748.0758782501766,
+        "uniform512": 93807.28968862718
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 971320,
+        "python_metadata_bytes": 5407,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 976727,
+      "allocator_traced_current_bytes": 2690480,
+      "allocator_traced_peak_bytes": 2829053,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 3091197,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35803136,
+      "process_rss_end_bytes": 39456768,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "246f53d7ed0be9337e6a171617ed484a95dfd47101a33914b92a56a9ddb8e8a0",
+      "outputs_sha256": "26c66f7f5650a6b4c5f4f43ca87c403c681acfd76477cdc56f028c163faced9d",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813157.0571213,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "78ced32af06ff6e3948a67c2ab2340ad420aaccac3d103f549b671b4a3238ecf",
+      "nonzero_state_sha256": "0d3a6b49fbbb776146d4537efec0b03295622d29d41f14d1a23c3768e3d45825",
+      "nonzero_state_shape": [
+        9,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "1b83a2aff89bb516255450714f5993bfa3fc04cab1cd04ee2f85eddd9c5b2776"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__BF_cache0_b128",
+      "backend": "BF",
+      "cache": false,
+      "block_rows": 128,
+      "q": 128,
+      "r": 8,
+      "public_J": 2668.6680163539468,
+      "public_J_components": {
+        "public128": 1748.0758782501766,
+        "uniform512": 93807.28968862718
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 971320,
+        "python_metadata_bytes": 5407,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 976727,
+      "allocator_traced_current_bytes": 2690474,
+      "allocator_traced_peak_bytes": 3047257,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 3309401,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35807232,
+      "process_rss_end_bytes": 39657472,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "246f53d7ed0be9337e6a171617ed484a95dfd47101a33914b92a56a9ddb8e8a0",
+      "outputs_sha256": "26c66f7f5650a6b4c5f4f43ca87c403c681acfd76477cdc56f028c163faced9d",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813157.3029454,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "78ced32af06ff6e3948a67c2ab2340ad420aaccac3d103f549b671b4a3238ecf",
+      "nonzero_state_sha256": "0d3a6b49fbbb776146d4537efec0b03295622d29d41f14d1a23c3768e3d45825",
+      "nonzero_state_shape": [
+        9,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "fe846e893ed9f47f1a0a056416084b9f48e893d3ec3cd6c416e5341ff202343a"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__BF_cache1_b1",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 1,
+      "q": 128,
+      "r": 8,
+      "public_J": 2668.6680163539468,
+      "public_J_components": {
+        "public128": 1748.0758782501766,
+        "uniform512": 93807.28968862718
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 985144,
+        "python_metadata_bytes": 5679,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 990823,
+      "allocator_traced_current_bytes": 2704502,
+      "allocator_traced_peak_bytes": 2843070,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 3105214,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35811328,
+      "process_rss_end_bytes": 39477248,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "246f53d7ed0be9337e6a171617ed484a95dfd47101a33914b92a56a9ddb8e8a0",
+      "outputs_sha256": "fbfc1e919cee341a0b5f8ced68f29845ba95803539ad177022d9c84e067fd18b",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813158.218922,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "ac26f14f9e5a5a617ac27ee2798267eac2c53a6dca366b1ef906b7a65323069f",
+      "nonzero_state_sha256": "0d3a6b49fbbb776146d4537efec0b03295622d29d41f14d1a23c3768e3d45825",
+      "nonzero_state_shape": [
+        9,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "9f628133574b1641b4291e9a4bba62f15651fa75b1e9a26a04d97c35714d0484"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__BF_cache1_b8",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 8,
+      "q": 128,
+      "r": 8,
+      "public_J": 2668.6680163539468,
+      "public_J_components": {
+        "public128": 1748.0758782501766,
+        "uniform512": 93807.28968862718
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 985144,
+        "python_metadata_bytes": 5679,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 990823,
+      "allocator_traced_current_bytes": 2704814,
+      "allocator_traced_peak_bytes": 2843386,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 3105530,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35803136,
+      "process_rss_end_bytes": 39469056,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "246f53d7ed0be9337e6a171617ed484a95dfd47101a33914b92a56a9ddb8e8a0",
+      "outputs_sha256": "26c66f7f5650a6b4c5f4f43ca87c403c681acfd76477cdc56f028c163faced9d",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813158.504294,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "78ced32af06ff6e3948a67c2ab2340ad420aaccac3d103f549b671b4a3238ecf",
+      "nonzero_state_sha256": "0d3a6b49fbbb776146d4537efec0b03295622d29d41f14d1a23c3768e3d45825",
+      "nonzero_state_shape": [
+        9,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "0aa1f3779bbb1318a78d754997eb4d74b3ba787d55be1995b13941c3c247bc30"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__BF_cache1_b32",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 32,
+      "q": 128,
+      "r": 8,
+      "public_J": 2668.6680163539468,
+      "public_J_components": {
+        "public128": 1748.0758782501766,
+        "uniform512": 93807.28968862718
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 985144,
+        "python_metadata_bytes": 5679,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 990823,
+      "allocator_traced_current_bytes": 2704679,
+      "allocator_traced_peak_bytes": 2843252,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 3105396,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35815424,
+      "process_rss_end_bytes": 39477248,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "246f53d7ed0be9337e6a171617ed484a95dfd47101a33914b92a56a9ddb8e8a0",
+      "outputs_sha256": "26c66f7f5650a6b4c5f4f43ca87c403c681acfd76477cdc56f028c163faced9d",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813158.7427292,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "78ced32af06ff6e3948a67c2ab2340ad420aaccac3d103f549b671b4a3238ecf",
+      "nonzero_state_sha256": "0d3a6b49fbbb776146d4537efec0b03295622d29d41f14d1a23c3768e3d45825",
+      "nonzero_state_shape": [
+        9,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "eda46f0f3fb9f51f7a3d6a5107880caffcc71fd05cc33a34cc8de80d22b9d5f6"
+    },
+    {
+      "status": "MEASURED_PUBLIC_SERVICE",
+      "measurement_id": "HashTime8_Sother",
+      "physical_plan_id": "HashTime8_Sother__BF_cache1_b128",
+      "backend": "BF",
+      "cache": true,
+      "block_rows": 128,
+      "q": 128,
+      "r": 8,
+      "public_J": 2668.6680163539468,
+      "public_J_components": {
+        "public128": 1748.0758782501766,
+        "uniform512": 93807.28968862718
+      },
+      "state": "public_zero",
+      "outputs": {
+        "answers": [
+          128
+        ],
+        "full_cov": [
+          128,
+          128
+        ],
+        "contrast_variance": [
+          8
+        ],
+        "contrast_covariance": [
+          8,
+          8
+        ]
+      },
+      "all_requested_outputs_resident_through_serialization": true,
+      "cold_loading_through_serialization_in_trace": true,
+      "generic_key_svd_preparation_is_separate": true,
+      "bf_mode_cache_construction_in_cold_trace": true,
+      "inventory": {
+        "array_payload_bytes": 985144,
+        "python_metadata_bytes": 5679,
+        "foreign_backing_types": []
+      },
+      "represented_live_bytes": 990823,
+      "allocator_traced_current_bytes": 2704821,
+      "allocator_traced_peak_bytes": 3061460,
+      "native_reserve_bytes": 262144,
+      "native_reserve_basis": "Common 256KiB benchmark allowance for native allocator/control scratch not tracked by Python; not an allocator upper bound; all methods use the same allowance.",
+      "charged_peak_bytes": 3323604,
+      "budget_pass": {
+        "16": true,
+        "32": true,
+        "64": true,
+        "128": true,
+        "256": true
+      },
+      "budget_metric": "max(reachable_array_plus_metadata,scoped_tracemalloc_peak)+native_reserve",
+      "strict_less": true,
+      "budget_is_process_rss": false,
+      "native_allocator_bound_proved": false,
+      "process_rss_after_imports_bytes": 35799040,
+      "process_rss_end_bytes": 39661568,
+      "process_lifetime_rss_peak_bytes": 1228345344,
+      "input_bundle_sha256": "246f53d7ed0be9337e6a171617ed484a95dfd47101a33914b92a56a9ddb8e8a0",
+      "outputs_sha256": "26c66f7f5650a6b4c5f4f43ca87c403c681acfd76477cdc56f028c163faced9d",
+      "source_sha256": "ee9c846445d9b884210fd143e86f2d5858b349511db867be180fde54e952724e",
+      "bf_sha256": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+      "e2_sha256": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+      "runtime_guard": {
+        "numpy": "2.3.5",
+        "dynamic_checks": "passed",
+        "contract": "round-to-nearest binary64; gradual underflow; classical matmul",
+        "limitation": "probes do not prove every backend algorithm; pin FP64 backend"
+      },
+      "instrumented_timings_are_not_latency_results": true,
+      "protected_relation_read": false,
+      "elapsed_end_epoch": 1795813158.9382756,
+      "original_science_deadline": 1795847389.9161437,
+      "nonzero_outputs_sha256": "78ced32af06ff6e3948a67c2ab2340ad420aaccac3d103f549b671b4a3238ecf",
+      "nonzero_state_sha256": "0d3a6b49fbbb776146d4537efec0b03295622d29d41f14d1a23c3768e3d45825",
+      "nonzero_state_shape": [
+        9,
+        216
+      ],
+      "nonzero_public_seed": 1934,
+      "nonzero_check_after_trace": true,
+      "zero_trace_contract_unchanged": true,
+      "protocol_sha256": "82497dfa86128b96943961674465ff3c9eca8133f1d1bea524da94ec2e9d0e39",
+      "report_sha256": "f79722269bad8a4d4643adc43dae0b4334d74b64e40474a788b6d45e2dd29cb9"
+    }
+  ],
+  "expected": 24
+}

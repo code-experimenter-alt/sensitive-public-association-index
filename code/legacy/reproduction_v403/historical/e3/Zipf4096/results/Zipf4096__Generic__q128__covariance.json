@@ -1,0 +1,85 @@
+{
+  "status": "COMPLETE",
+  "id": "Zipf4096__Generic__q128__covariance",
+  "case": "Zipf4096",
+  "N": 4096,
+  "Q": 128,
+  "interface": "covariance",
+  "backend": "Generic",
+  "block_rows": 128,
+  "cache": null,
+  "host": "theta",
+  "cpu": 19,
+  "threads": 1,
+  "repetitions": 5,
+  "warmups": 1,
+  "samples_seconds": [
+    0.3392563140951097,
+    0.3393654362298548,
+    0.3393407929688692,
+    0.3406521719880402,
+    0.3473974051885307
+  ],
+  "median_seconds": 0.3393654362298548,
+  "min_seconds": 0.3392563140951097,
+  "max_seconds": 0.3473974051885307,
+  "constructor_seconds": 22.606472908053547,
+  "preparation_seconds": 22.773719624150544,
+  "baseline_rss_bytes": 68407296,
+  "baseline_hwm_bytes": 68550656,
+  "prepared_rss_bytes": 230617088,
+  "prepared_hwm_bytes": 1226186752,
+  "service_highwater_bytes": 1226186752,
+  "service_rss_bytes": 236187648,
+  "full_cov_output_floor_bytes": 131072,
+  "state_payload": {
+    "array_payload_bytes": 142069000,
+    "python_metadata_bytes": 2154,
+    "foreign_backing": [],
+    "scope": "reachable endpoint state, not a transient allocator peak or a process-RSS bound"
+  },
+  "query_sha256": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+  "coefficient_sha256": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+  "projected_state_sha256": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6",
+  "p_sha256": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+  "input_fingerprints": {
+    "p": "919d2743a53fd78e6bbab15257d489e4342210a907d3e0d988eb5ba45dc0b89b",
+    "w": "40c87efb390ddf27fb58e44ccd057d1ad91f22b9e79a8414f9e1f57462532a06",
+    "g": "e32aba9e167f6560e62a796d8f5dab5d449a31646fad6cd80be32e427ad08630",
+    "time_totals": "fb8294d22d9433f58b24bceb007f3f7b9bbdea9b70f13beac64032c948cdb8c1",
+    "time_operator": "31594fc16fe0aff94dec21329449833ab86955ea9ba33f9a9b6fb5e0263b2c9b",
+    "time_prefix": "127c434a5d4d741cda2985a3488bc27b948b664fc199cfa764968a1763c65f4e",
+    "time_projection": "cb6d7929368ffc46bbb0a99986b6e98cae558b239ffbe4a882e1f497ac95131d",
+    "selected_keys": "04db3a4e4bbccf8dea955e848bc600fa34a943ba6e161703c34d05384ce7eed2",
+    "queries": "27b25ff2df3e311fae06b0e02195bf858cbebb4785782e30f2a1f42134c056fd",
+    "coefficients": "95479855bcf9525069095f7461a08239693672aae7ba2812cd3a9e030ab14a62",
+    "projected_state": "74c61c32b563656d636968c9cb03b0d3c6821eeb64db656825cd4f9ce2398ee6"
+  },
+  "projected_state_shape": [
+    4096,
+    216
+  ],
+  "source_sha256": {
+    "e2e5_taxi_v85.py": "a20f0f96bd43459e2e71b0255a32bb3fdc7d18598705ad15ebe881fa48e12baf",
+    "basis_free_ieee_v78.py": "61b7a5ec5a4134b0da44470325e0b1121e75fc0e5604cc13496e920f72447020",
+    "core_experiment_v78.py": "12c149eefb49e0b5acc6dd34e601b6daab660c0fa9a2b1036280170c63d46dc1",
+    "legacy_private_index.py": "183894443938b4ae15cbb909167bf0bbfd0c15623808b20f64cd1bd96a899d0f"
+  },
+  "driver_sha256": "6addd9bea9cced6be5b1a3d7c2fd4672f1218fa9f48720163c17a33b7b47b39b",
+  "protocol_sha256": "2df3ba5e9af188c7d20afe54f66bb736521dd4d573c54390c81e977d654e0f77",
+  "output_shapes": {
+    "mean": [
+      128
+    ],
+    "covariance": [
+      128,
+      128
+    ]
+  },
+  "cell_cap_seconds": 240,
+  "timing_scope": "query preparation and retained requested outputs; no serialization",
+  "rss_scope": "Linux process high-water mark, including imports and construction; service_highwater is cumulative before serialization",
+  "serialization_seconds": 0.0003628367558121681,
+  "process_lifetime_peak_rss_bytes": 1226186752,
+  "wall_seconds": 24.870436906814575
+}
