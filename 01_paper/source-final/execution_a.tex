@@ -1,0 +1,69 @@
+\section{Exact Execution under a Memory Budget}
+We serve later batches from an all-domain index; precomputed outputs do not replace index state.
+\emph{Generic} denotes the complete key-factor SVD backend (Supplementary Methods, Section~S5).
+\subsection{Block solves preserve the estimator}
+For query blocks of at most $b$ entries, solve
+$K_LX_A=S_L\Gamma Q_A^\top$.
+Uniqueness preserves the solution across batch orders. Thus
+\begin{equation}
+\widehat q_A=Q_Ah_0+X_A^\top z,\qquad
+C_{AB}=X_A^\top\Sigma_LX_B
+\label{eq:blocks}
+\end{equation}
+are blocks of the full decoder's answers and noise covariance. General $\Omega$ requires the off-diagonal blocks. Full conditional error also contains $\mathbf b_H\mathbf b_H^\top$ from (\ref{eq:true}).
+
+\noindent\textbf{Algorithm 2: complete block output.}
+For each outer block $A$, retain solution $X_A$ and its answers. For $B\ge A$, reuse or regenerate $X_B$ and write $C_{AB}$ and its transpose. Reuse inner buffers; every block uses the same noise.
+
+With $n_{\rm blk}=\lceil n_W/b\rceil$, the schedule performs $n_{\rm blk}(n_{\rm blk}+1)/2$ solves. Coefficient caching reduces solves but adds $\Theta(d_{\rm meas}n_W)$ values and, if external, input/output (I/O). Our in-memory schedule has no external coefficient cache; full covariance retains $n_W^2$ values.
+
+\subsection{Factorized public system}
+Using the row-major convention, let all time columns share
+$C\succeq0$ with scales $g_y\ge0$, so
+$\Gamma=C\otimes\operatorname{Diag}(g)$.
+Index level--repetition blocks by $j=1,\ldots,J$ and put
+$V_j=B_jT_j$, $S_j=A_j\otimes V_j$.
+
+\begin{proposition}[Separable system]
+\label{prop:factorized}
+Define $R_{jk}=A_jCA_k^\top$ and
+$P_{jk}=V_j\operatorname{Diag}(g)V_k^\top$.
+With independent block noise, the $(j,k)$ system block is
+\begin{equation}
+K_{jk}=R_{jk}\otimes P_{jk}
++\mathbf1\{j=k\}\sigma_j^2I.
+\label{eq:factorized}
+\end{equation}
+For an input block $\operatorname{rvec}(U_k)$,
+$U_k\in\mathbb R^{m_k\times w_k}$, its signal contribution
+to output block $j$ is
+$\operatorname{rvec}(R_{jk}U_kP_{jk}^{\top})$.
+\end{proposition}
+\begin{proof}
+Row-major vectorization gives
+$\operatorname{rvec}(A_jHV_j^\top)
+=(A_j\otimes V_j)\operatorname{rvec}(H)$.
+The mixed-product identity yields $S_j\Gamma S_k^\top=R_{jk}\otimes P_{jk}$.
+The same vectorization identity proves the contraction;
+independent noise adds the diagonal term.
+\end{proof}
+The single-product form assumes a common $C$. General key covariance varying over time requires a sum of factors.
+
+For $C=\operatorname{Diag}(p)-pp^\top$, each row factor combines a signed weighted intersection with $-(A_jp)(A_kp)^\top$; time factors use an analogous public scan. Both scans admit caching. For one-sparse maps with equal block dimensions $m,w$, construction costs $O(J^2(N+T+m^2+w^2))$ operations. Deduplicated factors occupy $O(J^2(m^2+w^2)+Jm)$ scalars. Applying the operator to $b$ right-hand sides costs $O(J^2b(m^2w+mw^2)+Jbmw)$, compared with $O(J^2bm^2w^2)$ for dense $K$, which stores $O(J^2m^2w^2)$ scalars. Model, maps, solver, and outputs are charged separately.
+
+A factor-defined numerical covariance can retain this structure.
+Let $\widehat p$ be the stored binary64 public reference and $w$ its stored componentwise square roots; put $a=\widehat p_{1:N-1}$.
+With $R=[I_{N-1};-\mathbf1^\top]$, define
+\[G=[I_{N-1}\ 0]\operatorname{Diag}(w)-aw^\top.\]
+Define $\widetilde C=RGG^\top R^\top$, PSD with nullspace containing $\mathbf1$ in real arithmetic.
+Put $d=(w_1^2,\ldots,w_{N-1}^2,0)^\top$,
+$s_0=\sum_i d_i$, $u=Ra$, and $v=e_N+u$. Expansion gives
+\begin{equation}
+\widetilde C=\operatorname{Diag}(d)-dv^\top-vd^\top
++s_0vv^\top+w_N^2uu^\top .
+\label{eq:numericfactor}
+\end{equation}
+Thus weighted intersections and constant-rank corrections construct $A_j\widetilde C A_k^\top$. This factor definition fixes a model without a ridge; floating evaluation is checked numerically. The same $\widetilde\Gamma=\widetilde C\otimes\operatorname{Diag}(g)$ is used in (\ref{eq:lmmse}) and (\ref{eq:J}). On the frozen Taxi primitives, its relative Frobenius difference from $C(p)=\operatorname{Diag}(p)-pp^\top$ is $9.03\times10^{-17}$ (Supplementary Methods, Section~S7). Directly formed $C(p)$ is a separate model variant with the same mean. General PSD $C$ retains (\ref{eq:factorized}), but may not permit linear-scan construction.
+
+Caching avoids regenerating public factors; packed metadata remains charged. Retained maps cost $O(J(N+T))$; seeds permit regeneration.
+

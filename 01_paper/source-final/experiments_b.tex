@@ -1,0 +1,140 @@
+\subsection{Comparison with optimized strategies}
+\label{sec:strategy-comparison}
+We fit HDMM~\cite{hdmm,hdmm2023}, QuerySmasher (QS)~\cite{querysmasher}, and ResidualPlanner+ (RP+)~\cite{residualplannerplus} with their authors' released code on the same $S_{\rm other}$ workload, applying replacement calibration and common prior-aware fine-domain decoding (\ref{eq:lmmse}).
+HDMM fits Gaussian/Laplace time strategies; RP+ uses identity/prefix bases with Cauchy allocation.
+QS uses sequential convex optimization, Fourier warm starts, and candidate comparison.
+Its selected key and key--time blocks use Fourier and Kronecker--Fourier bases; \emph{QS--Fourier} denotes this strategy without assuming optimal-subsolver dominance.
+Section~S4 specifies fitting and stopping rules.
+
+For an unsigned disjoint key map and HDMM time strategy $B$, fixed-time replacement gives
+\[
+ \Delta_2^2=2\max_y\|B_{:y}\|_2^2,
+ \qquad \Delta_1=2\max_y\|B_{:y}\|_1.
+\]
+Gaussian sufficient-zCDP calibration sets $\sigma^2=\Delta_2^2/(2\rho)$; Laplace uses $b=\Delta_1/\epsilon$. QS/RP+ blocks are whitened and rescaled by the maximum replacement norm over reachable groups/times. Analytical recalibration holds fitted strategies and references fixed, updating noise, decoders, and covariances for 70 configurations (60 core/HDMM, five QS, five RP+), three cohorts, and five privacy levels. Laplace remains unchanged and pure $\epsilon$-DP; the original twelve-layout certificate does not cover this recalibration. Downward-rounded bisection with a $1-10^{-10}$ safety factor gives $\Delta_2/\sigma\approx0.1241061490$ at $\epsilon=0.5$; independent 100/140-digit calculations verify all five privacy margins (Section~S4).
+
+\begin{figure}[tbp]
+\centering
+\PaperFigure[0.94]{taxi_privacy_singlecol.pdf}{TAXI-PRIVACY}
+\caption{Taxi strategy accuracy and the effect of Gaussian recalibration.}
+\Description{Privacy-accuracy curves compare ExactTime, Gaussian and Laplace HDMM, QuerySmasher's selected Fourier strategy, and ResidualPlanner-plus on the same workload with their stated privacy guarantees.}
+\label{fig:taxi-privacy}
+\end{figure}
+
+Figure~\ref{fig:taxi-privacy} compares the strategies; its QS label denotes QS--Fourier.
+At $\epsilon=0.5$, analytical calibration lowers Gaussian MSE by 31.1--36.8\%: ExactTime, Gaussian HDMM, QS--Fourier, and RP+ attain 532.89, 389.09, 402.71, and 413.60.
+Unchanged pure-DP Laplace HDMM attains 312.16, the lowest among these strategies on this workload at this privacy level.
+ 
+
+QS/RP+ charge 4.119\,MiB including workload-specific coefficient views, fitting 8/16\,MiB.
+New contrasts reuse views; new key--interval coordinates require public recompilation.
+
+
+\subsection{Execution and correlated outputs}
+\label{sec:execution-results}
+Implicit PCG~\cite{iterativetemplates} applies $I+\mu_j\Pi\widetilde C\Pi^\top$ through a stabilized evaluation of the factor and its transpose (Section~S6).
+It uses diagonal-part preconditioning, true relative residual tolerance $2\times10^{-13}$, a 32-iteration cap, and unique-key reuse.
+It uses neither a dense key basis nor the BF inverse.
+These timing cells require at most three PCG iterations per solve.
+We use public Zipf(1.1) identity-key domains, Taxi time factors, HashTime8 ($k=216$), and sufficient-zCDP calibration.
+In the execution figures, $q=n_W$ is the number of queries in a batch. In Figures~\ref{fig:execution}--\ref{fig:generic-batches}, warm timings use one pinned CPU core, one BLAS thread, one warmup, and five timed calls; they include query preparation and requested outputs but exclude constructor preparation, loading, and I/O. The four $(N,q)$ configurations in Figure~\ref{fig:execution} use paired fresh workers with common public inputs and synthetic projected releases, alternating BF and PCG calls (Section~S6).
+
+\begin{figure}[tbp]
+\centering
+\PaperFigure{execution_scaling_singlecol.pdf}{EXECUTION-SCALING}
+\caption{Execution times for complete outputs across four domain and batch sizes.}
+\Description{Three panels compare full covariance, eight direct contrasts, and answers on four explicitly labelled N and q groups.}
+\label{fig:execution}
+\end{figure}
+
+For 2048 queries at $N=4096$ and $16384$, BF full covariance takes
+2.212 and 1.682\,s, respectively; PCG takes 125.330 and 393.993\,s.
+With 128 queries at $N=65536$, BF takes 12.049\,ms and PCG 126.832\,s.
+Coefficient-Gram takes 65.222\,s, $29.5\times$ BF's time, isolating
+rank-four covariance contraction; PCG additionally incurs operator
+and coefficient-construction costs.
+
+Figure~\ref{fig:generic-batches} covers Taxi identity, Taxi grouped, and Zipf4096 at $n_W\in\{128,512,2048\}$ with three interfaces and two backends (54 cells). Both backends use block size 128 and identical synthetic projected inputs; results show the median and range of the five calls. For grouped Taxi at 2048 queries, Generic takes 0.638 versus BF's 1.577\,s for full covariance; for Zipf4096, BF takes 2259.117 versus Generic's 128080.741\,ms. Across all 54 cells, maximum absolute and relative differences are $1.63\times10^{-9}$ and $2.47\times10^{-13}$. 
+
+\begin{figure}[tbp]
+\centering
+\PaperFigure{execution_generic_singlecol.pdf}{GENERIC-BATCHES}
+\caption{BF and Generic batch execution across three workloads and output interfaces.}
+\Description{Nine panels compare warm execution times for three cases, three query batch sizes, and three interfaces.}
+\label{fig:generic-batches}
+\end{figure}
+
+The output interface changes the preferred plan.
+At $(16384,2048)$, PCG answers from prepared fine-domain state in 1.668\,ms versus BF's 8.812\,ms, whereas eight direct contrasts take BF 46.357\,ms versus PCG 1331.886\,ms.
+Projected state grows with $Nk$; the $2048^2$ covariance output occupies 32\,MiB.
+Table~\ref{tab:execution-memory} reports a separate fresh-worker memory study with matching inputs, including preparation, one warmup, and five full-covariance calls, frozen before diagnostics and serialization; Section~S6 gives boundary RSS and proportional set size (PSS).
+
+\begin{table}[t]
+\centering
+\caption{Linux-reported approximate resident high-water marks (MiB) for full-covariance execution.}
+\label{tab:execution-memory}
+\begin{tabular}{lrr}
+\toprule
+$(N,q)$ & BF & PCG\\
+\midrule
+$(16384,2048)$ & 139.63 & 595.75\\
+$(65536,128)$ & 201.36 & 771.05\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Across four Taxi cases, diagonal-only propagation overstates the 32 contrast variances by $2.46$--$369.46\times$.
+Exact shared-noise covariance captures this cancellation.
+Section~S6 reports complete timing ranges, Generic comparisons, and the representation-sensitive numerical analysis.
+
+
+\subsection{Fresh queries and workload coverage}
+\label{sec:coverage}
+We test the Figure~\ref{fig:taxi-design} policies on 1152 distinct fresh queries: design keys, unseen uniform keys, and unseen public-mixture keys, each with three fixed 128-query batches balanced across interval lengths. Each index reuses its release to supply answers, full noise covariance, and eight contrasts within budget. Sections~S3 and S6 give query generation, the exploratory coverage-weight sweep, and complete serving results.
+
+\begin{table}[t]
+\centering
+\caption{Fresh-query conditional MSE across time strategies and key policies.}
+\label{tab:coverage}
+\begin{tabular}{lrrr}
+\toprule
+Time / keys & Design & Uniform & Mixture\\
+\midrule
+ExactTime / grouped & 757.51 & $8.63\!\times\!10^7$ & $3.03\!\times\!10^8$\\
+ExactTime / identity & 892.83 & 1159.72 & 1811.82\\
+HDMM-L / grouped & 827.68 & $8.63\!\times\!10^7$ & $3.03\!\times\!10^8$\\
+HDMM-L / identity & 1016.77 & 2274.22 & 4865.43\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At $\epsilon=0.5$ (Table~\ref{tab:coverage}), grouped/identity policies use coverage weights 0/0.01; Gaussian calibration is sufficient-zCDP and HDMM-L is pure DP. Grouping leaves directions in $\ker\Pi\cap\mathbf1^\perp$ unmeasured; identity preserves them, reducing unseen-key error at moderate cost on fresh intervals for design keys. ExactTime and HDMM-L change order with the interval workload, requiring coverage of both key directions and interval geometry.
+
+
+\subsection{Gowalla: measurement granularity and workload coverage}
+\label{sec:gowalla-results}
+Figure~\ref{fig:gowalla} shows the partition tradeoffs.
+Gowalla's public graph degrees define
+$\widehat p_i=(d_i+1/N)/(\sum_jd_j+1)$, with $\beta=0$.
+We compare $S_8$, $S_{64}$, $S_{256}$, $S_{1024}$, and identity using HashTime8 ($k=240$) and analytical Gaussian calibration at $(\epsilon,\delta)=(0.5,10^{-6})$.
+$S_s$ retains $s$ singletons and a remainder group, expanding the eight graph-sampled design keys by decreasing public probability, with key-order ties.
+The objective $0.99J_{\rm Design128}+0.01J_{\rm Uniform512}$ selects $S_8$ at all four budgets.
+Mixture512 and stratified queries are reserved for evaluation.
+
+\begin{figure}[tbp]
+\centering
+\PaperFigure[0.90]{gowalla_singlecol.pdf}{GOWALLA-GRANULARITY}
+\caption{Gowalla accuracy and service memory across key partitions.}
+\Description{Five partitions' mixture accuracy, design and uniform accuracy, stratified coverage, and complete-service memory.}
+\label{fig:gowalla}
+\end{figure}
+
+The selected $S_8$ reduces Design128 MSE from 37.0670 to 14.6488 (60.48\%). For Mixture512, $S_{1024}$ achieves MSE 189.41 (squared bias 186.18, variance 3.23), 34.9\% below the uniform prior, and public risk 10.80 versus $S_8$'s 32.43. Charge increases from 42.675 to 44.551\,MiB. $S_8$ remains selected because the 1\% uniform weight does not control the popularity-weighted Mixture workload. Identity has the lowest Uniform512 MSE (14.9271).
+
+Refinement need not improve every direction: merging independently noised finer groups adds variances.
+Six balanced public strata locate coverage gains; they are not population-weighted.
+Stratum A reuses Design128's eight keys with fresh intervals, explaining their different MSEs (Section~S3).
+
+Identity retains 1920\,MiB in its $N\times240$ projected state and charges 2218.2\,MiB.
+State construction and loading take 7.347 and 7.533\,s.
+All partitions serve 128 queries, full covariance, and eight contrasts in 27.4--28.1\,ms warm medians (one warmup, three calls).

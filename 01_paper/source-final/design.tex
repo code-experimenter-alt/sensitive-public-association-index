@@ -1,0 +1,51 @@
+\section{Public Physical Design}
+\subsection{An executable family}
+Public rules freeze $\Gamma$, $(Q,\Omega)$, dimensions, repetitions, map seeds, and noise allocations in a deterministic finite family. A plan adds block size $b$ and public preparation/cache choice $c$. Plans sharing $S_L,\Sigma_L,\Gamma$ have identical risk and affect utility through feasibility. With accounted memory $m_{\rm live}$ in (\ref{eq:memory}), define $\mathcal F_M=\{(L,b,c):m_{\rm live}(L,b,c)<M\}$. We minimize $J_\Omega$ over its layout projection; including time in the objective instead certifies the combined cost.
+
+Compatible strategies retain their noise law, sensitivity calibration, and public construction under the common residual model and decoder. Candidates and resource rules are frozen before certification; protected-relation error is evaluated only after public selection.
+
+\subsection{Objective intervals}
+For $\Omega=FF^\top$, put $\overline Q=F^\top Q$.
+For row $\bar q_j$, let $c_j=S_L\Gamma\bar q_j^\top$ and $v_j=\bar q_j\Gamma\bar q_j^\top$.
+An approximate solution $x_j$ has residual $e_j=c_j-K_Lx_j$.
+With $K_L\succeq\lambda_L I$ and $\lambda_L>0$, define
+\[
+U_L=\sum_j(v_j-2c_j^\top x_j+x_j^\top K_Lx_j),
+\qquad E_L=\sum_j\|e_j\|^2/\lambda_L.
+\]
+Exact arithmetic gives
+\begin{equation}
+0\le U_L-J_\Omega(L)=\sum_je_j^\top K_L^{-1}e_j\le E_L.
+\label{eq:interval}
+\end{equation}
+The noise floor $\lambda_{\min}(\Sigma_L)$ supplies $\lambda_L$, yielding interval $[\max(0,U_L-E_L),U_L]$.
+Certification also encloses operator and rounding errors.
+
+\paragraph{Numerical enclosures}
+The implementation whitens to $\Sigma=I$, treating stored binary64 public primitives as exact real inputs. Outward-rounded ball arithmetic encloses the objective and residual of the original system in (\ref{eq:interval}); the unit noise floor bounds the inverse. Approximate decoders therefore need no optimizer or singular value decomposition (SVD) forward-error guarantee. Certification requires round-to-nearest binary64, the fixed classical 64-bit floating-point (FP64) backend, finite primitives, nonnegative model scales, and valid reduction bounds. Failed guards leave candidates unresolved. Supplementary Methods, Section~S7 gives propagation rules, underflow allowances, and weighted-query endpoints. All twelve experimental layouts, including Laplace second moments, use these enclosures; exact plans for one layout share its interval.
+
+
+\subsection{Selection and stopping}
+Retain every feasible layout initially, assigning unevaluated layouts $[0,+\infty]$.
+Given valid intervals $[\underline J_L,\overline J_L]$, remove $x$ only with a retained witness $y$ satisfying $\overline J_y<\underline J_x$; preserve witness chains.
+For a public tolerance $\tau\ge0$, the minimum-upper-endpoint incumbent stops when
+\begin{equation}
+\overline J_{\rm inc}-\min_{L\ {\rm retained}}\underline J_L\le\tau.
+\label{eq:stop}
+\end{equation}
+\begin{theorem}[Finite-family guarantee]
+Valid intervals and strict witnesses preserve a finite-family minimizer. At (\ref{eq:stop}),
+\[
+ J_\Omega(L_{\rm inc})\le\min_{(L,b,c)\in\mathcal F_M}J_\Omega(L)+\tau.
+\]
+\end{theorem}
+\begin{proof}
+A witness satisfies $J_\Omega(y)\le\overline J_y<\underline J_x\le J_\Omega(x)$, so $x$ cannot minimize.
+Finite descending witness chains end at retained candidates.
+Applying (\ref{eq:stop}) to a surviving minimizer gives the bound.
+\end{proof}
+Equality cannot justify pruning.
+Only valid enclosures provide this frozen-family working-model certificate; release privacy requires no optimality proof.
+
+\noindent\textbf{Algorithm 1: public design and release.}
+Freeze public configuration and candidates; qualify layout--plan pairs; prune using valid objective intervals; freeze the selected configuration and optimization status; then ingest the protected relation and release once.

@@ -1,30 +1,35 @@
 # Workload-Aware Private Indexing for Sensitive-Public Associations
 
-## Publication status — 2026-12-02
+Artifact repository for a VLDB submission on workload-aware private indexing
+for sensitive-public associations.
 
-The revised manuscript text files have been published in this repository. **The complete artifact and compiled PDFs have not yet been uploaded.** This checkout is a partial delivery and is not currently a buildable or reproducible artifact.
+## Contents
 
-The complete prepared snapshot contains 637 files. Its archive is 81,470,070 bytes, with SHA-256:
+- `01_paper/main.pdf`: main manuscript (13 pages).
+- `01_paper/supplementary_methods.pdf`: supplementary methods (35 pages).
+- `01_paper/source-final/`: LaTeX sources for the main manuscript.
+- `01_paper/supplementary_methods.tex`: LaTeX source for the supplement.
+- `01_paper/experiment_footnote.tex`: repository footnote inserted in the
+  experiment section.
 
-```text
-1560bc09c2e7184cbdbcfad4f55fd6600bfd034039df29c2aed9a296d94f5ccd
+## Build
+
+Both documents build with `pdflatex`:
+
+```bash
+cd 01_paper/source-final && pdflatex main && bibtex main && pdflatex main && pdflatex main
+cd 01_paper && pdflatex supplementary_methods && pdflatex supplementary_methods
 ```
 
-## Available files
+The supplement references the main manuscript, so build `main` first.
 
-- `01_paper/source-final/abstract.tex`: revised abstract.
-- `01_paper/source-final/intro.tex`: revised introduction and illustrative running-example table.
-- `01_paper/source-final/main.tex`: main document with the acknowledgement removed.
-- `01_paper/experiment_footnote.tex`: repository footnote already inserted in the prepared manuscript's experiment section.
-- `PREPARATION_STATUS.json`: verified source hashes and prepared PDF/archive metadata.
-- `ARTIFACT_CONTENTS.md`: contents and reproduction limitations of the full prepared snapshot, pending upload.
+## Scope
 
-The published source files match the corresponding files in the native compiled snapshot. The footnote file is an insertion snippet, not a replacement for the full experiment section.
+The manuscripts and their sources are published here. The experiment code,
+prepared inputs, and stored outputs described in `ARTIFACT_CONTENTS.md` are
+not yet included; that document describes the full snapshot they come from.
 
-## Preparation checks
+## Licensing
 
-The main manuscript compiled to 15 pages and the supplement to 37 pages. Final build logs reported no undefined references, undefined citations, errors, or overfull boxes. These are compilation checks; final visual inspection remains pending.
-
-The complete snapshot's 636 checksummed files were verified against its current `SHA256SUMS`; the checksum file itself is the 637th file. Experiments were not rerun. Retained replay mappings contain a legacy-directory relocation issue documented in `ARTIFACT_CONTENTS.md`.
-
-No project-wide software or dataset license has been established. Existing component notices remain applicable.
+No project-wide software or dataset license has been established. Existing
+component notices remain applicable.

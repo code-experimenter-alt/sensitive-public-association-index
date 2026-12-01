@@ -1,0 +1,117 @@
+\section{Experiments}
+\label{sec:experiments}
+
+Artifact repository.\footnote{\url{https://github.com/code-experimenter-alt/sensitive-public-association-index}}
+
+\subsection{Relations, workloads, and privacy}
+\label{sec:data-workload}
+We use complete New York City yellow-taxi records~\cite{tlcdata} (2023, \texttt{PULocationID}, local pickup date) and Gowalla check-ins~\cite{gowalladata,gowallapaper} (original user key, Coordinated Universal Time date, 2009--2010); Table~\ref{tab:datasets} summarizes both; one MiB is $2^{20}$ bytes.
+Public domains include unobserved keys and three extra buckets for malformed, earlier, and later dates.
+Fixed-time replacement protects a key association with daily totals public.
+The Gowalla snapshot has 6,442,892 parsed records, two more than the source-page summary; Section~S8.2 gives its checksum and parsing counts.
+
+\begin{table}[htbp]
+\centering
+\caption{Complete relations and default serving workloads.}
+\label{tab:datasets}
+\begin{tabular}{lrr}
+\toprule
+ & Taxi & Gowalla\\
+\midrule
+Records & 38,310,226 & 6,442,892\\
+Nonzero key--time rows & 80,838 & 2,710,119\\
+Observed distinct keys & 263 & 107,092\\
+Public keys $N$ & 266 & 1,048,576\\
+Normal days / all buckets & 365 / 368 & 730 / 733\\
+Service budgets (MiB) & 2, 3, 4, 8 & \shortstack[r]{64, 128\\256, 4096}\\
+Default queries / contrasts & 128 / 8 & 128 / 8\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Scaling, memory, and budget experiments use four DGX Sparks. Each has 20 Arm cores and 119.7--121.6\,GiB of Linux-reported memory; Gowalla uses an Intel Xeon w5-3425 (12 cores, 94.0\,GiB). Each uses one pinned core and one Basic Linear Algebra Subprograms (BLAS) thread, NumPy 2.3.5, and SciPy 1.16.3; Spark uses Python 3.12.3. Paired timings share a host and core.
+
+\emph{Public128} uses eight uniformly sampled keys (seed 931), each with sixteen intervals balanced across lengths $(1,7,30,90)$.
+\emph{Uniform512}/\emph{Mixture512} use 128 queries per length, valid normal-day starts, and uniform/$\tfrac12\widehat p+\tfrac1{2N}$ key sampling.
+
+Public working-model risk $J$ selects designs before evaluating protected-data conditional MSE, the squared conditional bias plus release-noise variance (\ref{eq:true}). Baseline Gaussian strategies use their replacement sensitivities and sufficient-zCDP calibration at $\delta=10^{-6}$ and $\epsilon\in\{0.1,0.25,0.5,1,2\}$ (default $0.5$). The High-Dimensional Matrix Mechanism (HDMM) uses Gaussian noise in HDMM-G and pure-$\epsilon$-DP Laplace noise in HDMM-L. Section~\ref{sec:strategy-comparison} also tests analytical Gaussian calibration under the same guarantee. All strategies retain fine-domain reconstruction and their original noise second moments.
+
+\subsection{Public model and candidate designs}
+\label{sec:public-calibration}
+Taxi estimates $\widehat p$ from January 1--20, 2022 with total pseudocount one. Held-out MSE on January 21--31 selects a leave-one-day-out dispersion multiplier over six candidates and two hierarchy widths: multiplier one gives $\beta\approx0.001091$ (candidates, queries, and moments in Section~S2).
+
+The twelve layouts pair identity keys or $S_{\rm other}$ (eight design-key singletons plus one remainder group) with Identity, ExactTime, HashTime8/64, and Gaussian/Laplace HDMM time strategies.
+Hierarchies have nine uniformly allocated levels and three repetitions.
+ExactTime coalesces repeated rows into a $736\times368$ operator; HashTime8/64 use signed time maps (seed 101).
+Section~S3 gives the full measurement operators.
+
+\emph{Generic} retains the complete public key-factor SVD and fine-to-group cross covariance; \emph{BF} evaluates the same fine-domain decoder structurally (Section~S5). Block sizes 1, 8, 32, and 128, BF mode caching, and preparation before or during cold loading give 240 plans under Section~\ref{sec:memory-cost}'s service contract. Cold charge is the larger of reachable state plus metadata and scoped allocation peak, plus 256\,KiB. Tracing covers loading, query preparation, workspace, outputs, and serialization; original BF also builds public state within this span. Preparation and process RSS are separate (Section~S6). Public $J$ selects feasible layouts; ties use seven-call warm medians after one warmup, with a synthetic release and identical kernels/caches/blocks.
+
+\subsection{Joint design under a service budget}
+\label{sec:taxi-design}
+Figure~\ref{fig:taxi-design} compares fully tuned BF-only, Generic-only, and combined policies over identical measurement families, minimizing $J_\alpha=(1-\alpha)J_{\rm Public128}+\alpha J_{\rm Uniform512}$ for $\alpha\in\{0,0.01\}$.
+Enumerating feasible plans per layout before minimizing risk gives the same optimum.
+
+\begin{figure}[tbp]
+\centering
+\PaperFigure[0.98]{joint_design_singlecol.pdf}{JOINT-DESIGN}
+\caption{Public risk under jointly selected measurement and execution plans.}
+\Description{Three budget-risk panels compare all tuned BF, Generic, and combined policies. The preferred backend changes with query coverage and key-domain size.}
+\label{fig:taxi-design}
+\end{figure}
+\input{joint_selection_table}
+
+At 3\,MiB and $\alpha=0$, both backends select grouped HDMM-L; Generic computes complete outputs $2.37\times$ faster at equal risk (Table~\ref{tab:joint-selection}). Both select grouped HashTime8 at 2\,MiB. Table~\ref{tab:joint-selection} merges identical choices and uses prepared BF state; its cold charges include loading, with offline preparation reported separately.
+
+With 1\% coverage weight at 3\,MiB, combined selects BF/identity ($J_\alpha=408.44$), achieving 97.1\% lower public risk than Generic's grouped plan ($14279.77$).
+Generic's cheapest identity-key HDMM-L plan needs 4.543\,MiB.
+At 4\,MiB, Generic uses identity keys with HashTime8 ($J_\alpha=4997.82$); at 8\,MiB it reaches BF's optimum.
+Section~\ref{sec:coverage} checks these fixed policies on fresh queries.
+
+At $N=4096$, a Zipf(1.1) reference with Taxi's public time factors gives the same coverage effect across 16--128\,MiB.
+BF/combined admits identity-key HashTime8 at 9.103\,MiB, achieving $J_{0.01}=1892.23$ versus Generic's grouped $2668.67$ (29.1\% lower).
+Generic needs 150.891\,MiB for identity keys and reaches the same optimum at 256\,MiB.
+All 24 plans share the complete-service contract; equal-risk ties minimize cold charge.
+These scores are public model risks, not protected-relation MSE.
+
+We compare BF with an implicit preconditioned conjugate gradient (PCG) solver using the same runtime and full output contract.
+Across the two Zipf layouts and Taxi identity HDMM-L, 24 public-zero trials select six PCG plans, varying eager or streamed state and four block sizes.
+These and three BF plans preselected from the original eight-plan family consume matched nonzero projected releases (Section~S6).
+
+Streamed PCG and BF both attain $J_{0.01}=1892.23$ within 16\,MiB on Zipf identity, charging 11.541 and 9.325\,MiB: BF uses 19.2\% less, while eager PCG needs 16.112\,MiB. Thus streamed PCG also realizes the coverage gain. Both charge about 3.079\,MiB on Taxi identity HDMM-L, exceeding 3\,MiB. The prepared-BF frontiers (Figure~\ref{fig:taxi-design}, Table~\ref{tab:joint-selection}) build public factors/caches before cold loading, charging 2.866/9.103\,MiB for Taxi/Zipf identity. The matched comparison builds BF's public state within that span using its original eight-plan family, charging 3.079/9.325\,MiB. Both charge loaded state, query workspace, and complete outputs through serialization; preparation and process RSS are separate (Section~S6).
+
+At $\epsilon=0.5$, all twelve layouts fit 3\,MiB under the stored binary64 public model and sufficient-zCDP calibration. Their Public128 risk intervals are finite; none is unresolved or pruned. The grouped HDMM-L incumbent has an outward-rounded selection gap at most $2.09270\times10^{-9}$, reported as $2.10\times10^{-9}$; Section~S7 gives the interval endpoints.
+Uniform and square-root privacy allocations and their sequential least-squares programming (SLSQP) refinements yield twelve alternatives fitting 3\,MiB; selection lowers ExactTime MSE 913.29 to 849.19 and HashTime8/64 975.89/1023.76 to 865.95/991.27 (Section~S4).
+
+\subsection{Collision geometry and real two-sided layouts}
+\label{sec:two-sided-results}
+In Figure~\ref{fig:canonical}, full map-and-noise covariance with three repetitions predicts variances 99.745/40.589 for an overlapping sum/contrast, versus 70.167 for both under a diagonal approximation. For $N=T=16$ and $\rho=1$, row, time, mixed, and diffuse residuals have Frobenius norm 20, zero column sums, and target $R_{00}=0$ (construction in Section~S3). Each of eight aspect ratios with $mw=128$ and $r=1$ uses 600 independent map/noise draws. The mixed case at $m=8,w=16$ uses 6000 draws and 12 queries for each $r\in\{1,3,9\}$, yielding 78 upper-triangular covariance entries including variances. Monte Carlo (MC) estimates show pointwise $\pm1.96$ standard errors (SE); Figure~\ref{fig:canonical}(f) compares full-covariance (solid) and diagonal (dashed) predictions.
+
+\begin{figure}[tbp]
+\centering
+\PaperFigure{canonical_two_sided_singlecol.pdf}{CANONICAL-MAIN}
+\caption{Canonical collision geometry and map-and-noise covariance across residuals and repetitions.}
+\Description{Six panels compare collision contributions, full and diagonal map-and-noise covariance, and empirical agreement across aspect ratios and repetitions.}
+\label{fig:canonical}
+\end{figure}
+
+Figure~\ref{fig:signed-real} shows the signed-layout tradeoffs.
+The 72 real Taxi configurations cross widths $m\in\{16,32,64,128\}$, HashTime8/64 or ExactTime, seeds 101/202/303, and two signed key designs.
+Uniform hashing maps all keys; hybrid hashing reserves eight positive design-key singletons and hashes the remainder into $m-8$ signed rows.
+Both use replacement bound $4r_\ell$ and sufficient-zCDP Gaussian calibration.
+The key map is shared across levels/repetitions; time maps use seed 101.
+These fixed-map results differ from the independently redrawn maps required for $1/r$ collision reduction.
+
+\begin{figure}[tbp]
+\centering
+\PaperFigure[0.97]{signed_real_singlecol.pdf}{SIGNED-REAL}
+\caption{Accuracy tradeoffs for signed Taxi layouts with sufficient-zCDP Gaussian calibration.}
+\Description{Three panels show the effect of signed key width and hybrid singleton allocation on design-query accuracy, bias and variance, and broader query cohorts.}
+\label{fig:signed-real}
+\end{figure}
+
+With ExactTime and $m=16$, hybrid hashing reduces Public128 MSE 37768.40 to 1448.94.
+At equal capacity, changing hybrid key/time widths $16/64$ to $128/8$ lowers Uniform512 MSE $3.081\times10^7$ to $6.439\times10^6$ and Mixture512 $2.399\times10^8$ to $3.356\times10^7$; three-seed ranges are disjoint.
+Public128 improves 1530.96 to 1455.16 as lower variance offsets higher bias.
+Aspect ratio therefore allocates information across query directions.
+All seeds select hybrid $m=64$/HashTime8 at 2\,MiB and $m=128$/ExactTime at 3/4\,MiB within this family.

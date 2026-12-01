@@ -1,0 +1,140 @@
+\section{Two-Sided Representation and Joint Decoding}
+\subsection{Hierarchical measurements}
+Figure~\ref{fig:overview} shows public design fixing measurements, privacy allocation, and execution before ingestion. One private release produces persistent DP state, which later batches reuse for key--interval answers, noise covariance, and contrasts. Dashed arrows carry public information; solid arrows carry data.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.90\textwidth]{method_overview.pdf}
+\caption{Public design precedes one private release and repeated query service, with release-noise covariance evaluated for queries and decoders independent of release noise.}
+\Description{A public design stage selects measurements and an execution plan. The private relation is ingested once into a noisy release, whose retained state supports repeated answers, covariance, and contrasts.}
+\label{fig:overview}
+\end{figure*}
+
+Let $T_\ell$ aggregate original time buckets into disjoint public blocks. Signed one-sparse matrices $A_\ell$ and $B_\ell$, each with one $\pm1$ per column, map keys and level-$\ell$ blocks into $m_\ell$ and $w_\ell$ buckets. Each repetition adds independent Gaussian noise $\Xi_\ell$ and releases
+\begin{equation}
+ Z_\ell=A_\ell(H-H_0)T_\ell^\top B_\ell^\top+\Xi_\ell.
+\label{eq:sketch}
+\end{equation}
+Stacking levels and repetitions gives $S_L$ with $NT$ inputs and $d_{\rm meas}$ outputs. Canonical ranges use a disjoint binary cover; joint decoding uses all coordinates.
+
+A replacement changes a repetition by two signed row columns times a signed unit time column, with squared norm at most four even for opposite-sign collisions. For $r_\ell$ repetitions, the squared replacement $\ell_2$ sensitivity satisfies
+$\Delta_\ell^2\le4r_\ell$.
+Independent per-measurement variance
+\begin{equation}\sigma_\ell^2=2r_\ell/\rho_\ell\label{eq:levelnoise}\end{equation}
+suffices for budget $\rho_\ell$ under every realized map.
+
+\subsection{Two-sided collision structure}
+Set $R_\ell=(H-H_0)T_\ell^\top$ and express queries $W_{k,\ell}$ in level-$\ell$ block coordinates. Suppress $\ell$ and fix $R,W_1,\ldots,W_{n_W}$. Let
+$A_{ai}=s_i{\bf1}\{h(i)=a\}$ and
+$B_{bv}=u_v{\bf1}\{g(v)=b\}$.
+The sides are independent. Each uses four-wise independent Rademacher signs independent of its hashes, with pairwise collision probabilities $1/m$ and $1/w$. Dimensions, queries, and noise variance precede the map draws.
+
+The canonical residual estimate is
+$\widehat q_k^{\rm res}=\langle AW_kB^\top,ARB^\top+\Xi\rangle_F$,
+with independent $\mathcal N(0,\sigma^2)$ noise entries; add the public background for the original query. Define query-indexed vectors:
+\begin{align*}
+ a_{ij,k}&=\sum_v(W_{k,iv}R_{jv}+W_{k,jv}R_{iv}),\\
+ b_{vu,k}&=\sum_i(W_{k,iv}R_{iu}+W_{k,iu}R_{iv}),\\
+ c_{ij,vu,k}&=W_{k,iv}R_{ju}+W_{k,iu}R_{jv}\\
+ &\quad+W_{k,jv}R_{iu}+W_{k,ju}R_{iv},
+\end{align*}
+for $i<j,v<u$, and $G_{kl}=\langle W_k,W_l\rangle_F$.
+
+\begin{proposition}[Canonical two-sided covariance]
+For $e_k=\widehat q_k^{\rm res}-\langle W_k,R\rangle_F$, $\mathbb E[e]=0$ and
+\begin{align}
+\operatorname{Cov}(e)={}&m^{-1}\sum_{i<j}a_{ij}a_{ij}^\top+
+w^{-1}\sum_{v<u}b_{vu}b_{vu}^\top\notag\\
+&+(mw)^{-1}\sum_{i<j,v<u}c_{ij,vu}c_{ij,vu}^\top+\sigma^2G.
+\label{eq:hashcov}
+\end{align}
+If pairwise collision probabilities are only bounded above, the right side is a PSD upper bound.
+\end{proposition}
+\begin{proof}
+Write $P=A^\top A-I$ and $U=B^\top B-I$, whose diagonals vanish. Expanding signal error as
+$\langle W_k,PR+RU+PRU\rangle_F$
+and grouping unordered pairs gives
+$\sum P_{ij}a_{ij}+\sum U_{vu}b_{vu}+\sum P_{ij}U_{vu}c_{ij,vu}$.
+Four-wise sign independence cancels product moments for different unordered pairs. Independent sides cancel mixed terms between the three sums. Surviving second moments are $1/m$, $1/w$, and $1/(mw)$. Conditional noise covariance is $\sigma^2G_h$, with
+$(G_h)_{kl}=\langle AW_kB^\top,AW_lB^\top\rangle_F$.
+Independence and $\mathbb E[A^\top A]=I$, $\mathbb E[B^\top B]=I$ imply $\mathbb E[G_h]=G$. The conditional noise mean is zero, so signal and noise are uncorrelated.
+\end{proof}
+
+For a point $(x,v)$, the row term is $m^{-1}\sum_{j\ne x}R_{jv}^2$ and the time term is $w^{-1}\sum_{u\ne v}R_{xu}^2$.
+Joint collisions contribute $(mw)^{-1}\sum_{j\ne x,u\ne v}R_{ju}^2$.
+Applying $\operatorname{tr}(\Omega\,\cdot)$ gives nonnegative energies $E_{\rm row},E_{\rm col},E_{\rm cross}$ and $N_\Omega=\operatorname{tr}(\Omega G)$. Averaging $r_s$ independent repetitions at budget $\rho$ yields
+\begin{equation}
+\mathbb E[e^\top\Omega e]=
+\frac{E_{\rm row}}{mr_s}+\frac{E_{\rm col}}{wr_s}
++\frac{E_{\rm cross}}{mwr_s}+\frac{2N_\Omega}{\rho}.
+\label{eq:aspect}
+\end{equation}
+Independent levels add weighted contributions at their budgets.
+For fixed $mw=P$ and positive row/column coefficients, the continuous optimum is
+$m_\star=\sqrt{PE_{\rm row}/E_{\rm col}}$,
+$w_\star=\sqrt{PE_{\rm col}/E_{\rm row}}$.
+Geometry and memory require discrete design; protected-data selection using these residual-dependent energies requires privacy accounting.
+
+Equation~(\ref{eq:hashcov}) averages ideal maps for the canonical estimator. Fixed maps have collision bias and noise covariance $\sigma^2G_h$. The conditional analysis below covers map-dependent decoding and deterministic singleton-plus-other partitions. Fixed-map privacy also holds for implemented pseudorandom maps without ideal hash-average assumptions.
+
+\subsection{Public residual model}
+The mean is $(H_0)_{\cdot y}=t_yp$ for public $p\ge0$ with $\mathbf1^\top p=1$. A public overdispersion model uses
+\begin{equation}
+\Gamma_y(\beta)=t_y[1+\beta(t_y-1)]
+(\operatorname{Diag}(p)-pp^\top).
+\label{eq:gamma}
+\end{equation}
+Columns are independent and $0\le\beta\le1$; dispersion preserves mean and replacement sensitivity. The decoder also accepts any public PSD second moment $\Gamma=\mathbb E[rr^\top]$, including the residual mean outer product when nonzero.
+
+Section~\ref{sec:public-calibration} fixes reference, dispersion, and allocation through external-data fitting and held-out selection, independently of protected outcomes. Covariance comparisons preserve the mean.
+
+\subsection{Fixed-map conditional risk}
+For any public linear decoder $D$, let
+$\widehat q=Qh_0+Dz$, $\mathbf b_H=(DS_L-Q)r$, and $C^{\rm noise}=D\Sigma_LD^\top$.
+\begin{theorem}[Conditional workload error]
+For fixed $H$, public $Q$, PSD $\Omega$, and public maps and decoder independent of release noise,
+\begin{equation}
+\begin{aligned}
+ \mathcal R_H(D,L)
+ &=\mathbb E_\xi\!\left[
+   (\widehat q-Qh)^\top\Omega(\widehat q-Qh)
+ \right]\\
+ &=\mathbf b_H^\top\Omega\mathbf b_H+\operatorname{tr}(\Omega C^{\rm noise}).
+\end{aligned}
+\label{eq:true}
+\end{equation}
+Expectation is over release noise, with $H$ and public configuration fixed.
+\end{theorem}
+\begin{proof}
+Expand $\mathbf b_H+D\xi$: its mixed term has zero expectation and the noise quadratic form has expectation $\operatorname{tr}(\Omega D\Sigma_LD^\top)$.
+\end{proof}
+
+Define
+\begin{equation}
+K_L=S_L\Gamma S_L^\top+\Sigma_L,\qquad
+D_L^\star=Q\Gamma S_L^\top K_L^{-1}.
+\label{eq:lmmse}
+\end{equation}
+Positive $\Sigma_L$ makes $K_L$ invertible. The public error matrix obeys
+\begin{align}
+E(D)&=(DS_L-Q)\Gamma(DS_L-Q)^\top+D\Sigma_LD^\top,\notag\\
+E(D)&=E(D_L^\star)+(D-D_L^\star)K_L(D-D_L^\star)^\top.
+\label{eq:square}
+\end{align}
+Thus $D_L^\star$ minimizes every PSD-weighted public-model loss; singular $\Omega$ may admit other minimizers. The layout objective is
+\begin{equation}
+J_\Omega(L)=\operatorname{tr}\!\left[
+\Omega\bigl(Q\Gamma Q^\top-
+Q\Gamma S_L^\top K_L^{-1}S_L\Gamma Q^\top\bigr)\right].
+\label{eq:J}
+\end{equation}
+It equals the model expectation of (\ref{eq:true}), not a bound on every protected relation.
+
+Partition $D=[D_\ell]_\ell$ by released level coordinates.
+For fixed $D$ and independent level noise, variance is $\sum_\ell c_\ell/\rho_\ell$, where
+\[
+ c_\ell=(\Delta_\ell^2/2)\operatorname{tr}(\Omega D_\ell D_\ell^\top).
+\]
+For positive costs, Cauchy--Schwarz gives $\rho_\ell=\rho\sqrt{c_\ell}/\sum_j\sqrt{c_j}$.
+When allocation changes $D_L^\star$, the coupled problem requires recomputing (\ref{eq:lmmse}).
+
+

@@ -1,0 +1,68 @@
+\subsubsection{Signed modes and original-factor precision}
+\label{sec:signed-numerics-r5}
+We evaluate the unchanged signed one-sparse kernel on a single time mode to isolate its coefficient operator.
+This is a component experiment, with unit query multipliers and zero reference totals; it does not measure a protected relation or end-to-end service latency.
+The seven-key primitives are
+\[
+ p=(.31,.23,.17,.13,.10,.06,0),\qquad
+ w=\sqrt p\odot(.7,1.3,.9,1.1,.8,1.5,1).
+\]
+The nonproportional weights exercise the general rank-two correction.
+A separate all-zero $w$ gives an analytically zero factor.
+The four maps have group/sign vectors
+\[
+\begin{array}{c|c|c}
+ & \mathrm{group} & \mathrm{sign}\\ \hline
+\text{signed identity}&(0,1,2,3,4,5,6)&(+,-,+,-,+,-,+)\\
+\text{hybrid three}&(0,2,1,2,2,2,2)&(+,-,+,+,-,+,-)\\
+\text{mixed one group}&(0,0,0,0,0,0,0)&(+,-,+,-,+,-,+)\\
+\text{zero-mass group}&(0,0,1,1,2,2,3)&(+,-,+,-,+,-,+)
+\end{array}
+\]
+Each map is tested at $\mu\in\{0,10^{-12},1,10^8,10^{12}\}$, for 40 cases across both weight choices.
+The reference promotes the stored binary64 $p,w$ before squaring or aggregating, forms $F=R_0G_0$ as in Section~\ref{supp:model}, and uses 90-digit arithmetic for
+\[
+ C=FF^\top,\quad
+ T=C\Pi^\top(I+\mu\Pi C\Pi^\top)^{-1},\quad
+ C_{\rm out}=TT^\top.
+\]
+Unit projected releases recover every coefficient of the actual binary64 decoder.
+Full covariance uses row blocks of three.
+For three overlapping contrasts, columns of
+\[
+ A=\begin{bmatrix}
+ 1&1&1\\-1&0&-1\\0&1&1\\0&0&-1\\0&-2&1\\0&0&-1\\0&0&0
+ \end{bmatrix},
+\]
+we compare direct contrast covariance and variances against $A^\top C_{\rm out}A$.
+
+Each nonzero comparison requires both maximum absolute error at most $10^{-8}$ and true relative Frobenius error at most $10^{-9}$, without a norm floor.
+Only the analytically zero factor uses the absolute criterion alone.
+All 160 comparisons satisfy these criteria; all zero-factor outputs are zero.
+Table~\ref{tab:signed-numerics-r5} reports maxima over the complete grid.
+
+Relative errors exclude only analytically zero references.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Signed-kernel accuracy against an original-factor 90-digit reference.}
+\label{tab:signed-numerics-r5}
+\begin{tabular}{lrr}
+\toprule
+Output & Max.\ absolute error & Max.\ relative Frobenius error\\
+\midrule
+Coefficients & $6.21\times10^{-17}$ & $7.25\times10^{-10}$\\
+Full covariance & $5.47\times10^{-17}$ & $3.68\times10^{-16}$\\
+Contrast covariance & $1.83\times10^{-16}$ & $5.43\times10^{-16}$\\
+Contrast variances & $1.83\times10^{-16}$ & $5.83\times10^{-16}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The coefficient maximum occurs for signed identity at $\mu=10^8$.
+The four nonzero $\mu=10^{12}$ cases trigger the existing rule $\mu\max_i(d_\Pi)_i>10^{10}$.
+It recomputes the $2\times2$ inverse $G_{\mu,\Pi}$ from original primitives at 90 digits, then converts it to binary64; mode rows and covariance contraction remain binary64.
+There is no regularization, clipping, or mode truncation.
+After imports, total constructor times for these four small cases range from 0.374 to 0.584\,ms (median 0.464\,ms).
+These are complete constructor times, not incremental refinement costs or a large-domain latency result.
+The unsigned representation-sensitive case described above remains separate: its coefficient relative criterion is not relabelled by this signed-grid result.

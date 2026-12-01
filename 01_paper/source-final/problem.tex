@@ -1,0 +1,44 @@
+\section{Problem and Privacy Model}
+\subsection{Association queries}
+Let $X,Y$ be fixed public key and time domains, with $N=|X|$ and $T=|Y|$. Let $H\in\mathbb R_{\ge0}^{N\times T}$ count records, with public totals $t_y=\sum_xH_{xy}$. Writing $e_i$ for a standard basis vector of the required dimension, neighbors satisfy
+\begin{equation}H'=H-e_xe_y^\top+e_{x'}e_y^\top.\label{eq:adj}\end{equation}
+This protects one record's association, not an individual's entire trajectory.
+For half-open intervals, $q_{x,[a,b)}(H)=\sum_{y=a}^{b-1}H_{xy}$.
+Use row-major $h=\operatorname{rvec}(H)=\operatorname{vec}(H^\top)$, with zero-based coordinate $(x,y)$ at $xT+y$.
+For $n_W$ queries, let $Q\in\mathbb R^{n_W\times NT}$ be their coefficient matrix and $\widehat q\in\mathbb R^{n_W}$ their answer estimates.
+A positive semidefinite (PSD) weight $\Omega$ defines loss $(\widehat q-Qh)^\top\Omega(\widehat q-Qh)$.
+The choice $\Omega=I/n_W$ gives mean squared error (MSE); for aggregate weights $a\in\mathbb R^{n_W}$, $\Omega=aa^\top$ gives squared error of $a^\top Qh$.
+
+Selection uses the public workload $(Q_{\rm des},\Omega_{\rm des})$; later batches are separate. We write $(Q,\Omega)$ generically. Under byte budget $M$, the index serves subsequent key--interval answers and complete noise covariance $C^{\rm noise}$. Accuracy depends on measured directions and the public model, including unresolved within-group distinctions.
+
+\subsection{Single-release semantics}
+A public layout $L$ fixes the hierarchy, maps, dimensions, background $H_0$ with $h_0=\operatorname{rvec}(H_0)$, residual second moment $\Gamma$, and noise covariance $\Sigma_L$.
+Execution schedules are chosen publicly.
+Its measurement matrix $S_L\in\mathbb R^{d_{\rm meas}\times NT}$ has $d_{\rm meas}$ outputs. For $r=h-h_0$, release
+\begin{equation}z=S_Lr+\xi,\quad \xi\sim\mathcal N(0,\Sigma_L),\quad\Sigma_L\succ0.\label{eq:release}\end{equation}
+Write $D\in\mathbb R^{n_W\times d_{\rm meas}}$ for a public linear decoder.
+The synopsis pairs public configuration with $z$ or post-processing sufficient for its decoder and interface.
+Background subtraction preserves neighboring differences.
+The ideal Gaussian mechanism has sufficient zero-concentrated differential privacy (zCDP) parameter
+\begin{equation}
+\rho_L=\tfrac12\sup_{\Delta h\ {\rm allowed}}
+(S_L\Delta h)^\top\Sigma_L^{-1}(S_L\Delta h).
+\label{eq:rho}
+\end{equation}
+Independent components compose with the sum of their zCDP bounds.
+For a bound $\rho\ge\rho_L$, setting $\epsilon=\rho+2\sqrt{\rho\log(1/\delta)}$ ensures $(\epsilon,\delta)$ privacy~\cite{zcdp}.
+Adaptive queries preserve privacy as post-processing of the same release.
+The covariance and risk formulas below condition on $Q$, $D$, and $\Omega$ fixed independently of release noise.
+Private reference estimation or layout selection requires additional accounting.
+
+Alternatively, for $\nu^2=2\rho_L$, analytic Gaussian calibration requires
+\begin{equation}
+ \Phi(\nu/2-\epsilon/\nu)
+ -e^\epsilon\Phi(-\nu/2-\epsilon/\nu)\le\delta,
+ \label{eq:analytic-gaussian}
+\end{equation}
+where $\Phi$ is the standard normal cumulative distribution function~\cite{analyticgaussian}.
+Write $\eta=\rho$ for sufficient-zCDP calibration, or $\eta=\eta_{\rm AG}=\nu^2/2$ for this analytic rule.
+Gaussian comparisons share their declared rule.
+
+For neighboring $H^{(0)},H^{(1)}$ with target counts zero and one, let the false positive rate (FPR) and true positive rate (TPR) be positive-test probabilities under $H^{(0)}$ and $H^{(1)}$, respectively. Any randomized index test satisfies $\mathrm{TPR}\le e^\epsilon\mathrm{FPR}+\delta$. Arbitrary zero- and one-count relations need not satisfy (\ref{eq:adj}).

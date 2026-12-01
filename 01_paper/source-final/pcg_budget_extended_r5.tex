@@ -1,0 +1,214 @@
+\subsection{Implicit-PCG service budgets on matched layouts}
+\label{supp:pcg-budget-r5}
+This study holds the measurement layout, decoder, 128-query workload, and complete-output contract fixed while varying the implicit-PCG service plan.
+The three layouts are public Zipf4096 HashTime8 with identity keys or $S_{\rm other}$, and Taxi HDMM-Laplace with identity keys.
+The original public workload contains eight distinct keys.
+It differs from the broader queries used in the scaling study.
+
+For each layout, eager state retains the full fine-domain transformed state.
+Streamed state retains the immutable projected release and reconstructs coefficients for the current batch's unique keys inside the charged scope.
+Neither plan uses a dense key basis or BF's inverse formula.
+Both evaluate factor products through the paired stable expressions below, with the same diagonal-part preconditioner, true relative residual tolerance $2\times10^{-13}$, and maximum 32 iterations.
+We test blocks of 1, 8, 32, and 128, giving 24 public-zero cold cells.
+
+The service charge is
+\[
+ \max\{\text{reachable arrays and Python metadata},
+         \text{scoped allocation peak}\}+256\,\mathrm{KiB}.
+\]
+Tracing begins before input loading and ends after serialization, with 128 answers, full covariance, eight contrast variances, and their covariance all resident.
+Shared storage is counted once; unowned backing storage is disallowed.
+A plan is feasible only when its charge is strictly below the stated budget.
+This charge is distinct from process RSS.
+Instrumented runtimes are not included in the latency plots.
+
+For each layout/state we select the minimum-charge public-zero block, breaking ties by the smaller block.
+The six selected PCG plans and three original BF plans then use common nonzero projected releases generated before tracing with PCG64 seed 1934.
+The BF choices minimize charge over the original two-cache/four-block family for each layout; they are not the minimum of the expanded prepared-BF family.
+These nine additional cells keep the other inputs unchanged.
+For the six selected PCG plans only, the larger of their current public-zero and nonzero charges describes both tested inputs.
+The BF public-zero measurements come from the historical eight-plan study, whose Python version was unrecorded; the direct common-runtime comparison uses the nine current nonzero trials.
+
+Full and contrast covariances, variances, and zero-origin residual means require maximum absolute error $\le10^{-8}$ and true relative Frobenius error $\le10^{-10}$, with exact zero error for a zero reference.
+Complete-answer comparisons additionally use the floating-summation bound stated above; their relative criterion is unchanged.
+The PCG solver separately enforces its true relative residual tolerance.
+All paired methods consume the same saved release and retain the same output arrays.
+The main BF/Generic frontiers retain their original protocol, while Table~\ref{supp:tab:pcg-budget-selected} reports the current common-runtime comparison.
+
+The last column gives the selected query block.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Common-runtime nonzero service charges for matched layouts in MiB.}
+\label{supp:tab:pcg-budget-selected}
+\begin{tabular}{ll@{\hspace{\dimexpr2\tabcolsep+1em\relax}}rr}
+\toprule
+Measurement layout & Execution state & Charge & Block\\
+\midrule
+Zipf identity & BF, uncached & 9.324636 & 32\\
+ & PCG streamed & 11.541392 & 8\\
+ & PCG eager & 16.112000 & 1\\
+Zipf $S_{\rm other}$ & BF, uncached & 3.560305 & 8\\
+ & PCG streamed & 4.935086 & 32\\
+ & PCG eager & 11.670729 & 1\\
+Taxi identity HDMM-L & BF, uncached & 3.079244 & 1\\
+ & PCG streamed & 3.079156 & 1\\
+ & PCG eager & 3.452283 & 1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Complete service and attained layouts.}
+All 33 tested service configurations produce numerically consistent
+complete outputs: 24 public-zero PCG configurations and nine selected
+nonzero configurations, covering 429 within-run and 183 paired
+output comparisons.
+The largest per-worker discrepancy is $6.57\times10^{-10}$ absolute
+and $4.80\times10^{-12}$ relative Frobenius error on an additional
+fine-key covariance check.
+The selected current nonzero comparisons are in
+Table~\ref{supp:tab:pcg-budget-selected}; they use identical projected
+input bytes within each layout.
+Independent recomputation from the saved arrays gives 561 comparisons
+across 21 pairings, satisfying the same numerical thresholds.
+Table~\ref{supp:tab:pcg-budget-zero} lists every public-zero charge, and
+Table~\ref{supp:tab:pcg-budget-qualified} separates the two tested inputs
+for each selected PCG plan.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Complete-service charges in bytes for all 24 public-zero PCG plans.}
+\label{supp:tab:pcg-budget-zero}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrr}
+\toprule
+Layout & State & Block & Retained & Trace peak & Charge\\
+\midrule
+Zipf identity & eager & 1 & 8105101 & 16631517 & 16893661\\
+ &  & 8 & 8105101 & 16631609 & 16893753\\
+ &  & 32 & 8105073 & 16631609 & 16893753\\
+ &  & 128 & 8105073 & 16631560 & 16893704\\
+ & streamed & 1 & 8105187 & 11839924 & 12102068\\
+ &  & 8 & 8105187 & 11839879 & 12102023\\
+ &  & 32 & 8105159 & 11839930 & 12102074\\
+ &  & 128 & 8105159 & 11840114 & 12102258\\
+\midrule
+Zipf $S_{\rm other}$ & eager & 1 & 8039701 & 11975429 & 12237573\\
+ &  & 8 & 8039701 & 11975476 & 12237620\\
+ &  & 32 & 8039673 & 11975429 & 12237573\\
+ &  & 128 & 8039673 & 11975429 & 12237573\\
+ & streamed & 1 & 977451 & 4912999 & 5175143\\
+ &  & 8 & 977451 & 4912909 & 5175053\\
+ &  & 32 & 977423 & 4912752 & 5174896\\
+ &  & 128 & 977423 & 4913369 & 5175513\\
+\midrule
+Taxi identity HDMM-L & eager & 1 & 2036951 & 3356821 & 3618965\\
+ &  & 8 & 2036951 & 3357007 & 3619151\\
+ &  & 32 & 2036923 & 3356821 & 3618965\\
+ &  & 128 & 2036923 & 3584778 & 3846922\\
+ & streamed & 1 & 2036953 & 2966677 & 3228821\\
+ &  & 8 & 2036953 & 2966814 & 3228958\\
+ &  & 32 & 2036925 & 2966814 & 3228958\\
+ &  & 128 & 2036925 & 3608255 & 3870399\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Historical BF zero charges are excluded from this comparison.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Zero and nonzero service charges in bytes for the six selected PCG plans.}
+\label{supp:tab:pcg-budget-qualified}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrr}
+\toprule
+Layout & State & Block & Public zero & Nonzero & Maximum\\
+\midrule
+Zipf identity & streamed & 8 & 12102023 & 12102027 & 12102027\\
+Zipf identity & eager & 1 & 16893661 & 16894656 & 16894656\\
+Zipf $S_{\rm other}$ & eager & 1 & 12237573 & 12237646 & 12237646\\
+Zipf $S_{\rm other}$ & streamed & 32 & 5174896 & 5174813 & 5174896\\
+Taxi identity HDMM-L & eager & 1 & 3618965 & 3619981 & 3619981\\
+Taxi identity HDMM-L & streamed & 1 & 3228821 & 3228729 & 3228821\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+The streamed Zipf identity plan charges 11.541392\,MiB,
+compared with BF's 9.324636\,MiB on the same nonzero input.
+BF reduces this charge by 19.2\%.
+Both are feasible at the prespecified 16, 32, 64, 128, and 256\,MiB
+budgets and attain the identity layout's
+$J_{0.01}=1892.228871$; the grouped layout has $J_{0.01}=2668.668016$.
+Hence the 29.1\% coverage-risk improvement over grouping is also
+available through streamed PCG.
+The eager identity plan charges 16.112000\,MiB and does not fit the
+16\,MiB budget.
+For the grouped layout, BF and streamed PCG charge 3.560305 and
+4.935086\,MiB, respectively.
+
+Taxi's selected original-family BF and streamed-PCG configurations
+both charge approximately 3.079\,MiB; their 92-byte difference is
+negligible.
+The tested configurations exceed 3\,MiB.
+The previously reported prepared-BF admission threshold belongs to
+the expanded plan family and its stated original measurement
+environment.
+These measurements characterize the specified selected configurations;
+the prepared-family frontier is reported under its own protocol.
+The Taxi bundle's recorded $J_{\rm Public128}=381.453821$ is
+not the coverage-weighted $J_{0.01}$ used for the main Taxi frontier.
+
+\paragraph{Stable paired factor products.}
+Let
+\[
+ v^\star=(p_1,\ldots,p_{N-1},1-\sum_{i<N}p_i)^\top,\qquad
+ F^\star=(I-v^\star\mathbf1^\top)\operatorname{diag}(w)
+\]
+denote the original factor in real arithmetic for the stored binary64
+inputs. The implementation forms a stored vector $\widehat v$ whose
+last coordinate uses accurate summation for the tail complement, and
+chooses the public pivot $h=\arg\max_i\widehat v_i$.
+For $a=y-y_h\mathbf1$, it evaluates the transpose as
+\[
+ \operatorname{diag}(w)\{a-(\widehat v^\top a)\mathbf1\}.
+\]
+For $u=\operatorname{diag}(w)x$, the forward action uses
+$u_i-\widehat v_i\sum_j u_j$ for $i\ne h$ and reconstructs coordinate
+$h$ as the negative sum of the remaining coordinates.
+
+In real arithmetic these paired expressions are transposes of the same
+factor $\overline F=(I-\overline v\mathbf1^\top)\operatorname{diag}(w)$,
+where $\overline v_i=\widehat v_i$ for $i\ne h$ and
+$\overline v_h=1-\sum_{i\ne h}\widehat v_i$.
+Thus $\overline F^\top\mathbf1=0$.
+If $h=N$, then $\overline v=v^\star$.
+Otherwise, with $\delta=\widehat v_N-v^\star_N$,
+\[
+ \overline v-v^\star=\delta(e_N-e_h),\qquad
+ \|\overline F-F^\star\|_F
+ =\|\overline F-F^\star\|_2=\sqrt{2}\,|\delta|\,\|w\|_2.
+\]
+Tail rounding can transfer a rounding-sized quantity between coordinates
+$N$ and $h$; it does not refit the public prior.
+The stored input probabilities, preconditioner, true-residual tolerance,
+and iteration cap remain unchanged.
+The additional length-$N$ public vector and pivot metadata are included
+in the service charge.
+
+Four fixed tests compare the factor primitives with the original
+$R_0G_0$ factor at 90-digit precision, using exact conversions of the
+binary64 inputs before reference arithmetic.
+The cases cover proportional and nonproportional weights, a zero
+reference-mass coordinate, and all-zero weights; the zero cases do not
+invoke the positive-weight PCG constructor.
+All 28 factor, transpose, covariance, adjoint, symmetry, and
+constant-null comparisons satisfy both absolute and true relative
+Frobenius bounds of $10^{-13}$; analytic zeros are exactly zero.
+A real 4096-key low-probability-key covariance case uses the normal
+constructor and agrees with BF to $3.28\times10^{-10}$ absolute and
+$1.98\times10^{-14}$ relative Frobenius error.
+Its maximum true relative residual is $1.96\times10^{-13}$, below
+the unchanged $2\times10^{-13}$ target.

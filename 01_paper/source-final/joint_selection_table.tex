@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\caption{Taxi plan choices and complete-output performance at 3\,MiB.}
+\label{tab:joint-selection}
+\begin{tabular}{clllcrrrr}
+\toprule
+$\alpha$ & Policy & Key map & Backend & $b$/cache & Cold MiB & $J_\alpha$ & MSE & Time (ms)\\
+\midrule
+0 & BF & $S_{\rm other}$ & BF & 128/yes & 2.144 & 335.10 & 312.16 & 28.58\\
+0 & Generic, combined & $S_{\rm other}$ & Generic & 32/-- & 2.135 & 335.10 & 312.16 & 12.04\\
+0.01 & BF, combined & Identity & BF & 128/yes & 2.866 & 408.44 & 355.53 & 28.58\\
+0.01 & Generic & $S_{\rm other}$ & Generic & 32/-- & 2.135 & 14279.77 & 312.16 & 12.04\\
+\bottomrule
+\end{tabular}
+\end{table*}
