@@ -1,0 +1,43 @@
+{
+  "as_of": "2026-12-02",
+  "publication_status": "PARTIAL_TEXTS_PUBLISHED_FULL_ARTIFACT_PENDING",
+  "repository": "https://github.com/code-experimenter-alt/sensitive-public-association-index-v414",
+  "full_artifact_uploaded": false,
+  "compiled_pdfs_uploaded": false,
+  "archive": {
+    "filename": "artifact_v414_20261202_story.tar.gz",
+    "bytes": 81470070,
+    "sha256": "1560bc09c2e7184cbdbcfad4f55fd6600bfd034039df29c2aed9a296d94f5ccd",
+    "files": 637
+  },
+  "pdfs": {
+    "main": {
+      "sha256": "f9e21d05cd3cc37224cafb4bdeffb1e9e7c63c2d21b0d97d28fc211d81b29279",
+      "bytes": 1257497,
+      "pages": 15,
+      "undefined_or_errors": [],
+      "overfull": []
+    },
+    "supplementary_methods": {
+      "sha256": "bb5b6f82d59d4aee7ee2b3afd8aaec1f67a5a9d9afb050c59d50db7a6539d4fd",
+      "bytes": 424934,
+      "pages": 37,
+      "undefined_or_errors": [],
+      "overfull": []
+    }
+  },
+  "source_sha256": {
+    "abstract.tex": "0e3d5b61c571c2d9c3224c3e66ee708817b8c9db74f8921f1923b76cb5d359f5",
+    "intro.tex": "e146874f557570989a792585999c13bb4ac78491163918d81f3e3643152fe4aa",
+    "main.tex": "8b97158c0ccab3bc819b8cf337f4458220cb1b3b84663045c8d7ce646937e04b",
+    "experiments_a.tex": "8c1f644b2d5fb4f8d66669a2203dd631e0a7f0886472551f6f569d1af2d763fb"
+  },
+  "manifest_verified": 636,
+  "experiments_rerun": false,
+  "replay_layout": {
+    "default_missing": 12,
+    "relocated_missing": 0,
+    "one_command_reproduction_verified": false
+  },
+  "final_visual_inspection_completed": false
+}

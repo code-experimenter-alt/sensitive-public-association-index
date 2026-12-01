@@ -1,0 +1,38 @@
+\documentclass[sigconf,nonacm]{acmart}
+\usepackage{pvldb}
+\renewcommand\vldbdoi{XX.XX/XXX.XX}
+\renewcommand\vldbpages{XXX-XXX}
+\renewcommand\vldbavailabilityurl{}
+\usepackage{amsmath,amsthm,graphicx,booktabs,array}
+\hypersetup{hidelinks}
+\makeatletter
+\@ifundefined{theorem}{\newtheorem{theorem}{Theorem}}{}
+\@ifundefined{proposition}{\newtheorem{proposition}[theorem]{Proposition}}{}
+\makeatother
+\input{results_macros}
+\begin{document}
+\title{Workload-Aware Private Indexing for Sensitive-Public Associations}
+\author{Chuanliu Liu}
+\affiliation{\institution{Taiyuan University of Technology}\country{China}}
+\email{liuchuanliu0360@link.tyut.edu.cn}
+\author{Yue Fu}
+\affiliation{\institution{Taiyuan University of Technology}\country{China}}
+\email{fuyue@tyut.edu.cn}
+\author{Rong Du}
+\affiliation{\institution{Taiyuan University of Technology}\country{China}}
+\email{durong@tyut.edu.cn}
+\author{Yongle Chen}
+\affiliation{\institution{Taiyuan University of Technology}\country{China}}
+\email{chenyongle@tyut.edu.cn}
+\input{abstract}
+\maketitle
+\vldbtopmatter
+\input{core}
+\input{experiments}
+\input{related}
+\input{conclusion}
+\clearpage
+\balance
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references,references_extra}
+\end{document}

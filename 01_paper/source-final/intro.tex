@@ -1,0 +1,61 @@
+\section{Introduction}
+A mobility statistics service may publish how many trips occur each day while protecting the pickup location associated with each trip. Analysts still need location-specific counts over different periods: a planner may compare activity before and after a change, combine neighboring periods, or revisit an earlier analysis with a new interval. A reusable differentially private index supports these tasks from one noisy release. Its usefulness depends on which distinctions the release preserves and whether the service can afford to reconstruct answers together with the uncertainty of their comparisons.
+
+\paragraph{A running example.}
+Consider the illustrative relation \texttt{Visits}\allowbreak(\texttt{location}, \texttt{day}) in Table~\ref{tab:running-example}. Locations $A$--$D$ and days $0$--$3$ form fixed public domains, and each daily total is public. The sensitive information is the association of a record with its location. Our privacy model allows one record's location to change while its day stays fixed; it protects that record-level association, not a person's entire trajectory. The domain includes $D$ even though it has no visits in this example.
+
+\begin{table}[t]
+\centering
+\caption{Illustrative visit counts for the running example. Daily totals and the location domain are public; the location--day associations are protected. These counts are explanatory, not experimental data.}
+\label{tab:running-example}
+\begin{tabular}{lrrrr}
+\toprule
+Location & Day 0 & Day 1 & Day 2 & Day 3\\
+\midrule
+$A$ & 2 & 1 & 0 & 1\\
+$B$ & 1 & 2 & 1 & 0\\
+$C$ & 1 & 1 & 3 & 3\\
+$D$ & 0 & 0 & 0 & 0\\
+\midrule
+Public total & 4 & 4 & 4 & 4\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+An analyst compares visits to $A$ on days 0--2 with those on days 1--3. We write these intervals as $[0,3)$ and $[1,4)$, excluding the right endpoint. The true answers are $q_1=3$ and $q_2=2$. Their difference is $1$: the shared days cancel, leaving visits on day 0 minus visits on day 3. The service must estimate both counts and the uncertainty of this difference from the same release. Later requests may use another location or interval, so retaining answers only for the initial workload is insufficient.
+
+\paragraph{What existing measurements offer.}
+Releasing a noisy location--day histogram preserves every location's measurement direction, but summing many cells can accumulate substantial noise. Hierarchical measurements share information across intervals, and matrix mechanisms choose measurements to reduce reconstruction error for a workload~\cite{consistency2010,hierarchical2013,matrixmechanism,lowrank2012,convexmechanism2016}. Structured mechanisms make high-dimensional strategy optimization and covariance computation more scalable~\cite{hdmm,fitness2021,residualplanner2023,residualplannerplus,weightedfourier2025,querysmasher}. Public information can also guide reconstruction~\cite{pmwpub,privatepgm2019}. These techniques motivate a service that stores noisy measurements once and uses a public reference to reconstruct subsequent queries.
+
+Reducing the measurement state nevertheless changes what can be learned. Suppose the example stores daily counts for two groups, $\{A,B\}$ and $\{C,D\}$, instead of four separate locations. Moving one day-0 record from $A$ to $B$ leaves every group count and public daily total unchanged, but changes $q_1$ from 3 to 2 and $q_1-q_2$ from 1 to 0. No reconstruction can distinguish these two relations from those group measurements alone. A public reference can supply a fine-location estimate, but the public-model risk must still account for the unmeasured within-group distinction. Signed hashing and compression along the time axis create related tradeoffs between measurement size and the query directions retained.
+
+\paragraph{Why complete query service is difficult.}
+First, the relevant error is joint across queries. To see this in the example, consider the simple histogram release before any prior-aware reconstruction: each location--day cell has independent noise of variance $\sigma^2$. Both interval estimates then have noise variance $3\sigma^2$, but their covariance is $2\sigma^2$ because they reuse two noisy cells. The difference has variance $2\sigma^2$; ignoring covariance would give $6\sigma^2$. More generally, shared sketch collisions and release noise can reinforce a sum or cancel in a contrast. Per-query variances cannot express this behavior.
+
+Second, a small measurement array does not imply an affordable service. Public reconstruction factors, temporary solve vectors, caches, and requested outputs consume memory alongside the private index. A dense $N\times N$ key basis uses $8N^2$ bytes in binary64, regardless of how compactly measurements are stored. A batch of 2048 queries requires 32\,MiB for its full covariance values alone. Blocking can reduce workspace, but it does not remove that output requirement. Consequently, selecting a measurement layout before accounting for its execution plan can exclude useful layouts or admit a layout whose complete service exceeds the budget.
+
+These difficulties are coupled: aggressive grouping saves state by discarding distinctions that later queries may need, whereas an unnecessarily large reconstruction representation can force grouping even when its information loss is avoidable. We therefore ask: \emph{which measurement layout, privacy allocation, and exact execution plan minimize public workload risk while the retained state, workspace, and required outputs fit a common service budget?} This connects private query release to workload-driven physical design and what-if analysis~\cite{indexselection1997,autoadmin1998,ektelo2018}.
+
+\paragraph{Key insight: preserve information through a cheaper execution representation.}
+Measurement information and decoder storage need not have the same granularity. Our separable public residual model represents key variation with a diagonal term and a low-rank correction enforcing fixed daily totals; its factor-defined representation is diagonal plus rank two. When one shared key map assigns each key to one possibly signed bucket, this structure survives identity measurements, disjoint grouping, and signed hashing. In real arithmetic, combining this structure with the public time modes lets us apply the original fine-domain linear decoder and assemble its noise covariance using sparse terms and small shared corrections, without constructing a dense key basis. All time modes required by that decoder are retained.
+
+Returning to the example, this gives the planner another way to execute separate measurements for $A$ and $B$ when a generic representation is too costly. It can preserve their distinction by changing the execution plan. If grouping is still preferable under the budget and workload, the same machinery returns fine-location estimates while accounting for unresolved within-group directions in the public risk. In real arithmetic, the execution transformation preserves the chosen estimator and its release-noise covariance. It changes which measurement choices fit the budget; it cannot recover information that was never measured.
+
+\paragraph{From the insight to an index.}
+Our design starts with a public reference for expected counts and measures deviations from that reference. Candidate layouts allocate measurements across keys and time, with privacy noise calibrated to fixed-time replacement. For canonical product sketches with independently drawn public key and time maps, we separate key collisions, time collisions, joint collisions, and shared release noise to explain their effects on aggregate error. For each fixed layout, a public linear decoder combines its measurements and the reference; its conditional error separates reconstruction bias from release-noise variance.
+
+The physical design stage pairs these layouts with execution plans and charges the memory needed for the specified output interface. Basis-free kernels support release construction, individual answers, full covariance, and direct contrasts. If the requested output is only a fixed number of contrasts, their noise covariance can be accumulated without materializing the entire query-by-query matrix. If full covariance is requested, its quadratic output remains part of the budget. Valid objective intervals support selection with a bounded public-model risk gap over the frozen feasible candidate family.
+
+Reference fitting, layout selection, and execution choices use public inputs before the protected relation is released once. Subsequent queries reuse that release through post-processing. Our covariance and risk formulas condition on queries and decoders fixed independently of release noise, and the selection certificate concerns the stated public model and finite family. These distinctions matter when later queries differ from the design workload.
+
+\paragraph{Contributions and evidence.}
+\begin{itemize}
+\item \textbf{Joint measurement and execution design.}
+We formulate private indexing over measurement--plan pairs under a complete-service memory budget. Residual-based risk enclosures bound the selected candidate's gap within the feasible finite family while retaining error in unmeasured fine-key directions.
+\item \textbf{Exact structured execution.}
+For the stated public model and shared identity, disjoint-group, or signed one-sparse key map, diagonal-plus-rank-two kernels evaluate, in real arithmetic, the same fine-domain decoder and release-noise covariance without a dense key basis. The structure extends to construction and direct aggregate contrasts.
+\item \textbf{Joint error analysis.}
+For canonical two-sided sketches with independent public key and time maps, we derive cross-query key, time, and joint collision covariance together with shared-noise covariance. Fixed-map analysis separates conditional bias from release-noise variance, linking measurement geometry to the error of sums and contrasts.
+\item \textbf{Evidence across workloads and output interfaces.}
+Complete Taxi and Gowalla relations and public scaling workloads expose the tradeoffs among measurement granularity, later-query coverage, and service cost. On a 4096-key coverage workload, basis-free execution admits identity measurements with 29.1\% lower public-model risk than the generic grouped plan at the tested 16--128\,MiB budgets. Streamed iterative execution also admits that layout. For 2048 queries over 4096 keys, warm full-covariance computation is $29.5\times$ faster than forming the same decoder coefficients and their Gram matrices; other plans can be faster for compact grouped layouts or answers alone. These comparisons motivate selecting the plan for the workload and required outputs.
+\end{itemize}
